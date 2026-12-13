@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this research software and identify the experiment, transcription and commit used."
+title: "ASTRA — Voynich Manuscript: Structural Analysis, Generative Models and Information Encoding"
+repository-code: "https://github.com/Valery35/voynich-structure-research"
+type: software
+authors:
+  - name: "Valery35"
+    website: "https://github.com/Valery35"
+version: "0.1.0"
+keywords:
+  - Voynich manuscript
+  - MS 408
+  - computational linguistics
+  - transcription
+  - permutation tests

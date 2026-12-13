@@ -1,0 +1,46 @@
+# ASTRA · Voynich Manuscript Research
+
+**English** · [Русский](README.ru.md)　|　[44 experiments](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
+
+*Preliminary research · v0.1.0 · Beinecke MS 408*
+
+## A note from the author
+
+The Voynich Manuscript has fascinated me for years. I hope to contribute to the study and decipherment of the manuscript and to better understand how and why it was created.
+
+I’ve had good results using artificial intelligence in my work developing applications for geographic information systems (GIS). It has also helped me with database work, design, and data analysis. That experience inspired me to explore how AI might help me study the manuscript.
+
+Can we tell whether the text conveys meaning even before we can read it? That question was the starting point for my research.
+
+## What we found
+
+The last few symbols of a transcription unit help predict how the next one begins. This pattern transfers between scribal hands. A generator using this rule reproduces part of the pattern without knowing the words on the target page. **Whether the manuscript carries a readable message remains open.** No translation, key or identification of its language is proposed here.
+
+![Excess order among adjacent pairs, in percentage points, under two shuffle controls](assets/order-en.svg)
+
+When shuffles preserve length and detailed edge patterns, the residual advantage for adjacent pairs is 0.14 percentage points in ZL and 0.05 in IT. Two texts encoded by fixed word substitution retain much larger effects. The manuscript may use a different unit or encoding. [Read the experiment and its counterexamples](research/en/04-generation.md).
+
+## Four research reports
+
+| Question | Principal result |
+|---|---|
+| [1 · Can we restore missing spaces?](research/en/01-prediction.md) | A two-way model locates 25,864 of 29,166 transcription boundaries on held-out material. |
+| [2 · What do Currier A and B share?](research/en/02-variation.md) | Boundary rules transfer. Spelling preferences and next-symbol predictions differ. |
+| [3 · Do grilles or pen joins reveal a second channel?](research/en/03-grilles.md) | The tests did not recover a stable mask or an independent message. |
+| [4 · Can we tell an encoded text from an imitation?](research/en/04-generation.md) | A mechanical rule can raise the order score. A demonstration encoding can carry a message without raising it reliably. |
+
+## Check the evidence
+
+Read the [chronological guide](research/en/index.md) for all 44 stages. This edition includes four synthesis reports in both languages and [selected result tables](results/README.md). Code for stages 31 and 41–44 rebuilds the principal tables. Earlier exploratory tests are documented at summary level.
+
+Run the offline checks with Python 3.12. To recalculate a stage, install the pinned packages first. The last command retrieves external transcriptions into an ignored directory.
+
+```bash
+python scripts/check.py
+python -m pip install -r requirements.txt
+python scripts/run.py 42
+```
+
+[Full run and sources](data/README.md) · [Change log](CHANGELOG.md) · [Citation](CITATION.cff) · [Rights](NOTICE.md)
+
+**Author** — [Valery35](https://github.com/Valery35). **AI assistance** — Astra 6.3, the project name for an OpenAI assistant. [Roles and limitations](AUTHORS.md).

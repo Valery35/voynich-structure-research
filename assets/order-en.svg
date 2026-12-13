@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="375" viewBox="0 0 960 375" role="img"><title>How much adjacent order remains?</title><rect width="960" height="375" rx="12" fill="#F5F2E9"/><g font-family="DejaVu Sans, sans-serif" fill="#133F3D">
+<text x="30" y="45" text-anchor="start" font-weight="700" font-size="28">How much adjacent order remains?</text>
+<text x="30" y="77" text-anchor="start" font-weight="400" font-size="18">Excess over the mean of 999 shuffles, percentage points</text>
+<rect x="30" y="98" width="18" height="14" rx="2" fill="#A24F30"/>
+<text x="56" y="111" text-anchor="start" font-weight="400" font-size="17">Simple edges</text>
+<rect x="368" y="98" width="18" height="14" rx="2" fill="#09685E"/>
+<text x="394" y="111" text-anchor="start" font-weight="400" font-size="17">Extended edges and length</text>
+<text x="30" y="157" text-anchor="start" font-weight="600" font-size="18">Caesar</text>
+<rect x="194" y="135" width="261.910" height="15" rx="1" fill="#A24F30"/>
+<text x="464" y="148" text-anchor="start" font-weight="400" font-size="16">13.43</text>
+<rect x="194" y="154" width="101.118" height="15" rx="1" fill="#09685E"/>
+<text x="303" y="167" text-anchor="start" font-weight="400" font-size="16">5.19</text>
+<text x="30" y="214" text-anchor="start" font-weight="600" font-size="18">Culpeper</text>
+<rect x="194" y="192" width="674.014" height="15" rx="1" fill="#A24F30"/>
+<text x="876" y="205" text-anchor="start" font-weight="400" font-size="16">34.56</text>
+<rect x="194" y="211" width="276.237" height="15" rx="1" fill="#09685E"/>
+<text x="478" y="224" text-anchor="start" font-weight="400" font-size="16">14.17</text>
+<text x="30" y="271" text-anchor="start" font-weight="600" font-size="18">Voynich · ZL</text>
+<rect x="194" y="249" width="40.152" height="15" rx="1" fill="#A24F30"/>
+<text x="242" y="262" text-anchor="start" font-weight="400" font-size="16">2.06</text>
+<rect x="194" y="268" width="2.659" height="15" rx="1" fill="#09685E"/>
+<text x="205" y="281" text-anchor="start" font-weight="400" font-size="16">0.14</text>
+<text x="30" y="328" text-anchor="start" font-weight="600" font-size="18">Voynich · IT</text>
+<rect x="194" y="306" width="32.395" height="15" rx="1" fill="#A24F30"/>
+<text x="234" y="319" text-anchor="start" font-weight="400" font-size="16">1.66</text>
+<rect x="194" y="325" width="1.055" height="15" rx="1" fill="#09685E"/>
+<text x="203" y="338" text-anchor="start" font-weight="400" font-size="16">0.05</text>
+</g></svg>
