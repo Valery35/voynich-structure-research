@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)　|　[Stages 1–44](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
-*Preliminary research · v0.3.0 · Beinecke MS 408*
+*Preliminary research · v0.3.0 · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
 ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
 

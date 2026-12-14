@@ -1,5 +1,9 @@
 # Rights and scope · Права и границы использования
 
-This first review edition grants no additional licence for redistribution or modification. The author has not yet selected an open-source or content licence. Platform terms and applicable law still apply. The linked scans, transcriptions and control texts have their own rights and attribution terms. They are excluded from this repository. The scripts fetch inputs separately on request.
+Copyright © 2026 Valery35. The [MIT License](LICENSE) covers ASTRA’s original code, documentation, figures and aggregate results to the extent copyright applies. Keep the copyright and permission notices with copies or substantial portions of the work.
 
-Для первой версии автор ещё не выбрал открытую лицензию на программы и тексты. Дополнительного разрешения на распространение или переработку эта версия не предоставляет. Действуют применимое право и условия платформы. Для сканов, транскрипций и контрольных текстов действуют условия соответствующих источников. Эти материалы не входят в репозиторий и загружаются программами при запуске расчётов.
+Third-party manuscript images, transcriptions, control texts and dependencies retain their own terms. See [sources and credits](data/README.md) and [authorship](AUTHORS.md).
+
+Авторские права © 2026 Valery35. [Лицензия MIT](LICENSE) распространяется на оригинальные программы, документацию, иллюстрации и сводные результаты ASTRA в той мере, в которой они охраняются авторским правом. Сохраняйте уведомления об авторских правах и разрешении в копиях работы или её существенных частей.
+
+Для сторонних изображений рукописи, транскрипций, контрольных текстов и программных зависимостей действуют условия правообладателей. См. [источники](data/README.md) и [авторство](AUTHORS.md).
