@@ -51,3 +51,5 @@ Stage 135 separately measured gaps between transcription-aligned signs in A and 
 - **Next test.** Match A and B within one section on bifolio count and evaluate a prespecified rule on unused pages. This would help separate scribal effects from sampling differences.
 
 This selective review covers findings through ASTRA-135 plus a size control. It does not include a separate stage 132 audit. [Authorship](../../AUTHORS.md) · [Rights](../../NOTICE.md)
+
+[Next · Fifth report and ASTRA Memory v2](memory.md)

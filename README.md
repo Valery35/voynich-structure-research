@@ -6,6 +6,16 @@
 
 ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
 
+## Fifth interim report · ASTRA Memory v2
+
+[Findings and limitations](research/en/memory.md) · [Interactive maps and search](memory/README.md) · [Russian catalog](memory/catalog.md) · [GraphML](memory/data/astra.graphml)
+
+Across 1,635 lines, the final sign helped predict the next token onset in three scribal groups. The extra gain from the full token depended on smoothing. Across 452 line pairs, similarity in composition depended strongly on the shuffle baseline.
+
+The map links 135 stage IDs, including one plan without a result, to 20 ASTRA hypotheses and 20 external claims. [Thirty comparisons](memory/data/rivals.txt) suggest ways to distinguish competing explanations. The interactive cards are in Russian.
+
+[![External claims and ASTRA tests](memory/external.png)](memory/README.md)
+
 ## Fourth interim report · Spacing and sign recovery
 
 [Findings through ASTRA-135](research/en/spacing.md) · [Reproduce the A/B comparison](experiments/spacing/README.md)

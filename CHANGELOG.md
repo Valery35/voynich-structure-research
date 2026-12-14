@@ -1,5 +1,11 @@
 # Change log · История версий
 
+## ASTRA Memory v2 · Research update / Обновление исследования
+
+- [Fifth interim report](research/en/memory.md) · [Пятый промежуточный отчёт](research/ru/memory.md)
+- [Maps, search, archive and reproducible tests B01 and X04 · Карты, поиск, архив и воспроизводимые опыты B01 и X04](memory/README.md)
+- Memory v2 identifies the research map. The software release remains v0.3.0. Обозначение v2 относится к карте исследования. Версия программного выпуска остаётся v0.3.0.
+
 ## 0.3.0 · 2026-12-14
 
 - ASTRA is available under the [MIT License](LICENSE). Проект распространяется по [лицензии MIT](LICENSE).
