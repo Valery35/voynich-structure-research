@@ -50,3 +50,5 @@ The entries summarise exploratory work in research order. Linked stage numbers o
 | [42](../../results/42/) [∗](../../experiments/42/) | Almost every q starts a token. Most d occur inside tokens. |
 | [43](../../results/43/) [∗](../../experiments/43/) | The d peak before q is concentrated at the edge. Constant spacing is rare. |
 | [44](../../results/44/) [∗](../../experiments/44/) | Controlled generation and reversible embedding show where order tests can fail. |
+
+[Next · Selected findings from stages 45–71](update.md)

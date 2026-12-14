@@ -69,3 +69,6 @@ for name, num in [("empty", 5), ("message", 7)]:
 print(
     "OK: checksums, tables, bilingual indexes, local links, charts and selected findings"
 )
+
+import runpy
+runpy.run_path(str(root / "scripts/check_update.py"))

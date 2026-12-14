@@ -1,8 +1,14 @@
 # ASTRA · Voynich Manuscript Research
 
-**English** · [Русский](README.ru.md)　|　[44 experiments](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
+**English** · [Русский](README.ru.md)　|　[Stages 1–44](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
-*Preliminary research · v0.1.0 · Beinecke MS 408*
+*Preliminary research · v0.2.0 · Beinecke MS 408*
+
+## Second interim report · 14 December 2026
+
+[Positive and negative findings from stages 45–71](research/en/update.md) · [Reproduce stages 68–71](experiments/update/README.md)
+
+Shuffling nearly all letters of Dante preserved 44,430 marker choices in one synthetic cipher. Sign positions strongly constrain visible manuscript boundaries. Recovery of hypothetical plaintext words remains unconfirmed.
 
 ## A note from the author
 
@@ -31,7 +37,7 @@ When shuffles preserve length and detailed edge patterns, the residual advantage
 
 ## Check the evidence
 
-Read the [chronological guide](research/en/index.md) for all 44 stages. This edition includes four synthesis reports in both languages and [selected result tables](results/README.md). Code for stages 31 and 41–44 rebuilds the principal tables. Earlier exploratory tests are documented at summary level.
+Read the [chronological guide](research/en/index.md) for stages 1–44. The first edition includes four synthesis reports in both languages and [selected result tables](results/README.md). Code for stages 31 and 41–44 rebuilds the principal tables. Earlier exploratory tests are documented at summary level.
 
 Run the offline checks with Python 3.12. To recalculate a stage, install the pinned packages first. The last command retrieves external transcriptions into an ignored directory.
 

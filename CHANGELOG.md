@@ -1,5 +1,10 @@
 # Change log · История версий
 
+## 0.2.0 · 2026-12-14
+
+- Second bilingual report with positive and negative findings through stage 71. Selected tables for stages 60 and 67, code and verification for 68–71.
+- Второй двуязычный отчёт с положительными и отрицательными результатами по этап 71. Выбранные таблицы этапов 60 и 67, программы и проверка для 68–71.
+
 ## 0.1.0
 
 - English and Russian project introductions, authorship disclosure and four research reports.
