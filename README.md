@@ -6,6 +6,12 @@
 
 ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
 
+## Fourth interim report · Spacing and sign recovery
+
+[Findings through ASTRA-135](research/en/spacing.md) · [Reproduce the A/B comparison](experiments/spacing/README.md)
+
+In matched ZL contexts, spacing raised B → A sign recovery from 59.15% to 60.18%. Training size affects the gain. Physical gap width added no consistent benefit beyond the transcribed boundaries.
+
 ## Third interim report · 14 December 2026
 
 [Stages 72–104 and findings by evidence status](research/en/third.md) · [Reproduce stages 103–104](experiments/lines/README.md) · [Collaboration with Voynich Swarm · proposal](collaboration/swarm/README.md)
