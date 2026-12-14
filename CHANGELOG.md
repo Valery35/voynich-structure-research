@@ -1,5 +1,10 @@
 # Change log · История версий
 
+## 0.3.0 · 2026-12-14
+
+- Third bilingual report covering stages 72–104, selected aggregate tables, counter and line-forecast reruns, and an exploratory Voynich Swarm practice comparison. Collaboration is proposed.
+- Третий двуязычный отчёт об этапах 72–104, выбранные итоговые таблицы, пересчёт счётчиков и прогноза строк, предварительное сравнение на тренировочной выборке Voynich Swarm. Сотрудничество предложено в виде проекта для обсуждения.
+
 ## 0.2.0 · 2026-12-14
 
 - Second bilingual report with positive and negative findings through stage 71. Selected tables for stages 60 and 67, code and verification for 68–71.

@@ -21,3 +21,11 @@ UTF-8, tab separated. Fractions use a decimal point. A blank can mean that the s
 These six tables come from the earlier exploratory runs. This edition does not include their full pipelines or independently repeat image annotations. They are excluded from the automated recomputation. Several analyses reuse the same pages. Reported corrections for multiple tests apply only to their stated comparisons.
 
 Эти шесть таблиц взяты из ранних опытов. Программы их полного пересчёта и повторная разметка изображений не входят в выпуск. Автоматический пересчёт их не затрагивает. В ряде опытов повторно используются те же страницы. Поправки на множественные проверки действуют только для указанных сравнений.
+
+## v0.3.0 · [Stages 72–104](../research/en/third.md) · [Этапы 72–104](../research/ru/third.md)
+
+[Selected earlier tables](third/) · [Counter and line tests](lines/) · [Practice pilot](../collaboration/swarm/pilot/results/)
+
+The numbered exports in third/ document selected observations. Stage 82 compares the starting-letter baseline with visibility of the suffix and the rest of the line. Stage 87 changes the shuffle scope from sheet to page. Stage 96 gives an additional fixed-mask run for gaps of at least six binary choices. Its p column does not adjust for selecting mask 9. Stage 100 compares simulations using the main discrepancy measure, where lower is closer. Stage 101 reports direction counts and synthetic ground truth. The flagged positions on real pages have no known truth labels. Stage 102 counts complete products of observed variants by hand. See the [rerun guide](../experiments/lines/README.md) for the seven tables in lines/.
+
+В third/ собраны отдельные результаты ранних опытов. Этап 82 сравнивает базовый прогноз первой буквы с подсказками из остатка записи и строки. На этапе 87 меняется область перестановки с пергамента на страницу. На этапе 96 приведён дополнительный расчёт для промежутков длиной от шести двоичных решений. Столбец p не учитывает выбор маски 9. В таблице этапа 100 меньшая основная ошибка означает большее сходство. На этапе 101 указаны направления чтения и известные ответы для искусственного примера. Для реальных отметок правильные ответы неизвестны. На этапе 102 подсчитаны полные наборы вариантов у разных рук. Семь таблиц в lines/ описаны в [инструкции пересчёта](../experiments/lines/README.md).

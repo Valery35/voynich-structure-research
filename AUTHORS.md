@@ -15,3 +15,9 @@ For reuse of a result, identify the project, version, commit, stage, transcripti
 **Астра 6.3** — имя, которое автор дал ИИ-ассистенту OpenAI в рамках проекта. Число входит в выбранное имя и ничего не говорит о версии модели. Ассистент участвовал в формулировании гипотез, написал и выполнил программы для расчётов и проверок, помог интерпретировать результаты, подготовил и перевёл отчёты и собрал репозиторий. В библиографической записи указан автор-человек. Проект пока не проходил независимое рецензирование.
 
 При ссылке на результат укажите проект, версию, коммит, этап, транскрипцию и первоисточник. Отдельно укажите авторов транскрипций. См. [источники и условия использования](data/README.md).
+
+## v0.3.0
+
+Valery35 directed the research. The assistant prepared and ran the analyses and helped draft both language versions. The lag comparison follows [Voynich Swarm F-021](https://voynichswarm.com/x/F-021.html). The exact-match filter and candidate balancing here are ASTRA’s exploratory extensions. Voynich Swarm has not reviewed or endorsed this release.
+
+Исследованием руководил Valery35. Ассистент подготовил и выполнил расчёты и участвовал в составлении обеих языковых версий. Сравнение расстояний взято из [Voynich Swarm F-021](https://voynichswarm.com/x/F-021.html). Исключение точных совпадений и выравнивание числа кандидатов — дополнительные поисковые проверки ASTRA. Этот выпуск не проходил рецензирования или одобрения Voynich Swarm.

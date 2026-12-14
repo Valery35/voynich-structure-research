@@ -6,7 +6,7 @@ type: software
 authors:
   - name: "Valery35"
     website: "https://github.com/Valery35"
-version: "0.2.0"
+version: "0.3.0"
 keywords:
   - Voynich manuscript
   - MS 408

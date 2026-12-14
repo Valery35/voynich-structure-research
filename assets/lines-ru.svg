@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370" role="img"><title>Снижение ошибки прогноза, %</title><rect width="920" height="370" rx="14" fill="#faf8ef"/><g font-family="DejaVu Sans, sans-serif" fill="#18384a"><text x="25" y="39" font-size="24" font-weight="bold">Снижение ошибки прогноза, %</text>
+<text x="735" y="38" font-size="21" font-weight="bold" fill="#006a68">■ ZL</text>
+<text x="25" y="93" font-size="18">Начало строки → конец</text>
+<rect x="402" y="68" width="158.35" height="16" rx="3" fill="#006a68"/><text x="568.35" y="83" font-size="17">1,91</text>
+<text x="25" y="169" font-size="18">Без двух центральных записей</text>
+<rect x="402" y="144" width="50.29" height="16" rx="3" fill="#006a68"/><text x="460.29" y="159" font-size="17">0,61</text>
+<text x="25" y="245" font-size="18">Строка → следующая строка</text>
+<rect x="402" y="220" width="422.97" height="16" rx="3" fill="#006a68"/><text x="832.97" y="235" font-size="17">5,10</text>
+<text x="25" y="321" font-size="18">С учётом остальных строк страницы</text>
+<rect x="402" y="296" width="293.27" height="16" rx="3" fill="#006a68"/><text x="703.27" y="311" font-size="17">3,53</text>
+<text x="815" y="38" font-size="21" font-weight="bold" fill="#ad4a20">■ IT</text>
+<rect x="402" y="92" width="151.56" height="16" rx="3" fill="#ad4a20"/><text x="561.56" y="107" font-size="17">1,83</text>
+<rect x="402" y="168" width="41.83" height="16" rx="3" fill="#ad4a20"/><text x="451.83" y="183" font-size="17">0,50</text>
+<rect x="402" y="244" width="419.54" height="16" rx="3" fill="#ad4a20"/><text x="829.54" y="259" font-size="17">5,05</text>
+<rect x="402" y="320" width="305.61" height="16" rx="3" fill="#ad4a20"/><text x="715.61" y="335" font-size="17">3,68</text>
+</g></svg>

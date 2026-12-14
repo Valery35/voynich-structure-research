@@ -1,0 +1,1 @@
+Research led by Valery35. AI assistance by OpenAI's assistant, nicknamed Astra 6.3. The comparison of lags 1 and 4 follows Voynich Swarm, F-021. See README.md for source links and methods. No new licence is granted. The data files must be obtained separately under their own terms.

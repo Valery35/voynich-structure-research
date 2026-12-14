@@ -72,3 +72,4 @@ print(
 
 import runpy
 runpy.run_path(str(root / "scripts/check_update.py"))
+runpy.run_path(str(root / "scripts/check_third.py"))

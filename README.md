@@ -2,7 +2,19 @@
 
 **English** · [Русский](README.ru.md)　|　[Stages 1–44](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
-*Preliminary research · v0.2.0 · Beinecke MS 408*
+*Preliminary research · v0.3.0 · Beinecke MS 408*
+
+ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
+
+## Third interim report · 14 December 2026
+
+[Stages 72–104 and findings by evidence status](research/en/third.md) · [Reproduce stages 103–104](experiments/lines/README.md) · [Collaboration with Voynich Swarm · proposal](collaboration/swarm/README.md)
+
+When we held out entire folded sheets, the current line helped predict four features of the following line. The mean squared error fell by 5.10% in ZL and 5.05% in IT. Both transcriptions describe the same manuscript. A four-state counter performed worse than a frequency baseline.
+
+![Relative reductions in prediction error across four tests](assets/lines-en.svg)
+
+The chart compares two tests within lines and two between lines. The final row adds page context outside the tested pair. These numbers measure changes in forecast error. The manuscript remains undeciphered.
 
 ## Second interim report · 14 December 2026
 

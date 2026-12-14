@@ -38,3 +38,11 @@ python scripts/run.py 31 41 43 44
 The offline check needs only the Python standard library. The complete run can take several minutes. Programs write to `work/<stage>` and compare the selected outputs against the published TSV files. Exact matches may depend on library and compiler versions. Stage 44 decodes the constructed example only. [Result guide](../results/README.md).
 
 Для автономной проверки достаточно стандартной библиотеки Python. Полный расчёт может занять несколько минут. Программы записывают данные в `work/<этап>` и сверяют выбранные таблицы с опубликованными TSV. Точное совпадение может зависеть от версий библиотек и компилятора. На этапе 44 декодируется только искусственный пример. [Описание результатов](../results/README.md).
+
+## v0.3.0
+
+[Rebuild stages 103–104 and document exclusions](../experiments/lines/README.md) · [Повторить сравнение Swarm](../collaboration/swarm/README.ru.md) · [Practice split and inputs](../collaboration/swarm/pilot/README.md)
+
+These two analyses use different selections of the same source files. The line study inherits the stage 95 sample. The practice pilot constructs its own IVTFF selection and uses public practice IDs. No private evaluation pages were requested.
+
+Два анализа используют разные выборки из одних исходных файлов. Исследование строк наследует отбор этапа 95. Пилот заново выбирает строки IVTFF и использует идентификаторы открытого тренировочного разбиения. Скрытые проверочные страницы не запрашивались.

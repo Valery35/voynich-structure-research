@@ -1,0 +1,9 @@
+url	algorithm	digest
+https://voynichswarm.com/facts	sha256	6c5a3cc17846429700cced97f2ae47c7820c7dd7bd926854d8bb8ebab8eafa1c
+https://voynichswarm.com/programs	sha256	17ce3378addb9373f0587199853b2bd83af411e58877fd872cecc0caad467f19
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/vs/ivtff.py	git_blob_sha1	39cf13523b6c26ea1dc71e3cb1c327c5197a91a7
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/vs/dsl.py	git_blob_sha1	543b94119ba432de9e4b9b57646c5b241e76e7d8
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/vs/split.py	git_blob_sha1	3ddb9aae82d076898e8474f1b3ee29d8c696eb3c
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/vs/corpus.py	git_blob_sha1	789501de7b5ecffa67cb9ef4dcf2a7bcf591e1f5
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/heldout/COMMITMENT.json	git_blob_sha1	3693b69dfa58ae2165dfde17c3757876309c0335
+https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/main/join.txt	git_blob_sha1	cb27bbf0fcb747d372341488b4862e656b09deed
