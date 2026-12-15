@@ -6,6 +6,12 @@
 
 > The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
 
+**[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword
+
+“How long did it take her to miss those two words?”<br>
+“A fraction of a second.”<br>
+“Dear God,” said Matteo wistfully. “Imagine how many mistakes you could have made by Easter!”
+
 ## ASTRA 1.0 · A fifteenth-century information system
 
 [General hypothesis](research/en/astra-1.md) · [Results of all 264 stages](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
