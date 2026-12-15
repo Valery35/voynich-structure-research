@@ -1,5 +1,13 @@
 # Change log · История версий
 
+## 1.0.1 · 600 years of debugging
+
+- [Manuscript provenance](research/en/astra-1.md#who-sold-the-manuscript-to-whom) · [История владельцев](research/ru/astra-1.md#кто-кому-продал-рукопись)
+- [Essay and scribal exam](docs/essay/en.md) · [Статья и экзамен для писцов](docs/essay/ru.md)
+- [Workshop fiction](stories/startup.md) · [История одного стартапа](stories/startup.ru.md)
+- Bilingual website and Zenodo metadata. The 264-stage research series is unchanged.
+- Двуязычный сайт и метаданные Zenodo. В исследовании по-прежнему 264 этапа.
+
 ## 1.0.0 · 2026-12-15
 
 - [General hypothesis](research/en/astra-1.md) · [Генеральная гипотеза](research/ru/astra-1.md)
