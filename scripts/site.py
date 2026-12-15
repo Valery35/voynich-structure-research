@@ -26,7 +26,8 @@ for ru in [False,True]:
  render('home','600 years of debugging',f"""
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>{tr('The Voynich manuscript','Рукопись Войнича')} &nbsp; / &nbsp; MS 408</div>
 <h1 lang="en">600 years<br><em>of debugging</em></h1>
-<p>{tr('What if the Voynich manuscript was a badly managed software project in the fifteenth century?','Что, если рукопись Войнича — результат плохо организованного IT-проекта XV века?')}</p>
+<p>{tr('The Voynich manuscript. The first IT project in history to outlive its developers, its client and six centuries of attempts to make sense of the documentation.', 'Рукопись Войнича. Первый в истории IT-проект, переживший разработчиков, заказчика и шестьсот лет попыток разобраться в документации.')}</p>
+<p><em>{tr('And punched cards hadn’t even been invented yet.', 'А ведь тогда даже перфокарт ещё не было.')}</em></p>
 <div class="actions"><a class="button" href="{file('report')}">{tr('Explore the hypothesis','Читать гипотезу')} <span>→</span></a><a class="textlink" href="#folio">{tr('Try the experiment','Проверить самим')} ↓</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
 <div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',264,tr('Research stages','Этапа исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('story',1,tr('Unsolved mystery','Неразгаданная тайна'))])+ f"""</div>

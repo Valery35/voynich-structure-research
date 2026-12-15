@@ -8,7 +8,11 @@
 
 [Project website · source files](docs/) · [Visual identity](BRAND.md)
 
-> The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
+**The Voynich manuscript. The first IT project in history to outlive its developers, its client and six centuries of attempts to make sense of the documentation.**
+
+And punched cards hadn’t even been invented yet.
+
+*ASTRA. 600 years of debugging.*
 
 **[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword
 
@@ -25,6 +29,8 @@
 On f76r the same stem s takes two endings. The database holds 721 ZL and 752 IT records from two readings of one manuscript. Numerical values, occupations and a translation remain unknown. The report includes tests that changed our conclusions, including a selection error on f17v.
 
 ### Project history
+
+> The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
 
 > No medieval scribe was interrogated and executed in the course of this study.
 >
