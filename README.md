@@ -14,6 +14,10 @@ And punched cards hadn’t even been invented yet.
 
 *ASTRA. 600 years of debugging.*
 
+## [We deciphered the Voynich manuscript. No need to read it.](docs/essay/en.md)
+
+**We write for food. Since 1423.** An essay and five examination slips for scribes. [Download the interactive essay and printable slips](https://github.com/Valery35/voynich-structure-research/raw/refs/heads/main/docs/essay/ASTRA-exam.zip)
+
 ## [The story of a startup · Bologna, 1423](stories/startup.md)
 
 Nine chapters about five scribes, three originals and the first employee in six centuries to fail the exam. Each chapter links to an ASTRA experiment.
