@@ -6,11 +6,18 @@
 
 ## General hypothesis
 
-**The Voynich manuscript was a collective effort to produce a specialist reference book. Its compiler reduced meaningful source material to a system of notation. Some distinctions between source values disappeared in the process. By the time the book was finished, the transformation had no unique inverse.**
+**The Voynich manuscript was a collective effort to produce an illustrated specialist reference work or teaching manual in the first half of the fifteenth century using an imperfect system of encoding information.**
 
-In this reconstruction the book served a practical purpose. The compiler knew the subject. Scribes shared instructions, divided the work and resolved ambiguities as they arose. An error in the original table recurred across hands. A faulty copy of the instructions affected part of the production. An omitted or extra stroke could remain local. Checking the finished book required someone who could compare it with the source.
+In our reconstruction, a compiler reduced structured material to a system of notation. The subject matter may have included medicine, pharmacology, astronomy and natural history. Scribes divided the work and resolved ambiguities as they arose. Flaws in a shared table, discrepancies between copies of the instructions, differences in training and incomplete checks could have erased distinctions in the source. Even a perfectly copied entry could then admit more than one reading.
 
-A medical handbook illustrates this kind of project. One item can have several properties, two properties can share one grade and a mixture can take several entries to describe. The patron’s profession, the deadline and the number of copies of the instructions are unknown. The epigraph is a joke.
+### Who was learning from the book?
+
+- **The reader.** The book could have served as a manual for aspiring physicians or apothecaries. A student might compare the properties of several preparations made from the same plant by studying a series of entries.
+- **The scribe.** Apprentices could have learnt the notation through repeated practical exercises while making the book. Even a reference work intended for an experienced physician could then bear traces of training.
+
+Both could be true. They call for separate tests. For the first, we looked for recurring [problem-and-solution patterns](../archive/S257.txt) and [numerical regularities](../archive/S256.txt). For the second, we asked whether [one of the five hands stood out as an instructor’s](../archive/S254.txt). Our strict problem template matched no more often than expected when shuffling words within paragraphs. We found neither a stable arithmetic key nor a hand we could confidently assign to an instructor. Both educational hypotheses remain open.
+
+The patron’s profession, the deadline and even the existence of working tables are unknown. The epigraph is a joke.
 
 ## The ASTRA principle
 

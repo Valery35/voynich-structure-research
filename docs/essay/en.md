@@ -209,6 +209,22 @@ Several researchers have managed to explain aspects of the book without any help
 
 What if each scribe had his own way of interpreting the same instructions? When we [gave each hand its own adjustment](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/results/v1/workshop.tsv), accuracy on the test data fell in both transcriptions. On the evidence before us, I can’t recommend disciplinary action against any of the five.
 
+## Who was teaching whom?
+
+In handing out the exam slips I’d overlooked a small detail. We’d put the scribe at the school desk. An apprentice apothecary might have been sitting there too.
+
+**Our general hypothesis is that several scribes working together in the first half of the fifteenth century produced an illustrated reference work or teaching manual using an imperfect system of encoding.** If two different orders came out identical, as they did in our exam, the finished book alone could never tell us which order was right.
+
+Picture a page with five nearly identical entries for mint. In one workshop a physician is showing a pupil how changing the amount of mint affects a preparation. In another the master has told an apprentice to write the same thing five times until he learns where to leave a gap. And if the workshop took an order for an apothecaries’ manual, there could be apprentices on both sides of the counter.
+
+We even [tried a problem about sparrows](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S257.txt). Six on a branch, three more arrive, nine in all. In our Russian example the program picked out the numbers and the word for sparrows. In eleven genuine fifteenth-century problems it found two matches. Both times it mistook grammatical words for numbers.
+
+In the manuscript itself the strict pattern turned up in three of 335 test paragraphs in ZL. Shuffling words within paragraphs gave us about five on average. We couldn’t establish [an arithmetic key](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S256.txt) or [identify one of the five scribes as the instructor](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S254.txt).
+
+Both possibilities remain open. What I like is the question they leave us with.
+
+**We’re trying to decipher a medieval document whose makers may still have been learning how to write it.**
+
 ## The ASTRA principle
 
 **Genius requires proof. The human factor is our control experiment.**
