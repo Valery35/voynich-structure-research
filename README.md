@@ -4,6 +4,10 @@
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
+![ASTRA · 600 years of debugging](docs/cover.png)
+
+[Project website · source files](docs/) · [Visual identity](BRAND.md)
+
 > The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
 
 **[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword

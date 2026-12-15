@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTRA 1.0 · Reverse engineering a fifteenth-century information system · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="A workshop hypothesis, 264 research stages and the two words we missed on folio 17v."><meta property="og:title" content="ASTRA 1.0 · Reverse engineering a fifteenth-century information system · ASTRA"><meta property="og:description" content="A workshop hypothesis, 264 research stages and the two words we missed on folio 17v."><meta property="og:image" content="https://valery35.github.io/voynich-structure-research/cover.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="ru" href="report.ru.html"><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="report.html" aria-current=page>Hypothesis</a><a href="archive.html" >Research</a><a href="story.html" >Stories</a></nav><div class="langs"><a aria-current=page href="report.html">EN</a> / <a  href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
+<main><article><div class="eyebrow">ASTRA / Hypothesis</div><h1>ASTRA 1.0 · Reverse engineering a fifteenth-century information system</h1><blockquote>
+<p>The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.</p>
+</blockquote>
+<h2 id="general-hypothesis">General hypothesis</h2>
+<p><strong>The Voynich manuscript was a collective effort to produce a specialist reference book. Its compiler reduced meaningful source material to a system of notation. Some distinctions between source values disappeared in the process. By the time the book was finished, the transformation had no unique inverse.</strong></p>
+<p>In this reconstruction the book served a practical purpose. The compiler knew the subject. Scribes shared instructions, divided the work and resolved ambiguities as they arose. An error in the original table recurred across hands. A faulty copy of the instructions affected part of the production. An omitted or extra stroke could remain local. Checking the finished book required someone who could compare it with the source.</p>
+<p>A medical handbook illustrates this kind of project. One item can have several properties, two properties can share one grade and a mixture can take several entries to describe. The patron’s profession, the deadline and the number of copies of the instructions are unknown. The epigraph is a joke.</p>
+<p><strong>ASTRA’s principle.</strong> Additional cipher complexity earns its place if it predicts unseen bifolios better than a simple workshop model. An explanation based on errors also needs testing. It loses force if every exception requires a new story.</p>
+<h2 id="what-we-recovered">What we recovered</h2>
+<p>In the <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S264.txt">stage 264 model</a>, transcription, page and paragraph onset identify a record. Each record contains ordered elements. For X + a + a run of i + n we keep the stem X, the number of i signs, neighbors and location. Zero means an is visible. Missing or unreadable data remain unknown. A candidate field can recur.</p>
+<p>Both readings give the following sequence on f76r, lines 51–56.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>EVA</th>
+<th>Stem</th>
+<th style="text-align: right;">Count of i</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>51</td>
+<td>raiin</td>
+<td>r</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>52</td>
+<td>otain</td>
+<td>ot</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>53</td>
+<td>saiin</td>
+<td>s</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>54</td>
+<td>qolaiin</td>
+<td>qol</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>55</td>
+<td>sain</td>
+<td>s</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>55</td>
+<td>ldaiin</td>
+<td>ld</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>56</td>
+<td>qokaiin</td>
+<td>qok</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>The stem s occurs twice, first with two i signs and then with one. This can be checked without assigning s a meaning. Grades and quantities are conjectural. Paragraphs provide convenient observation boundaries. Matching line distances removed the excess of repeated stems with different values in the test split. Matching labels to entries by shared words also failed validation.</p>
+<h2 id="tests-that-shaped-the-conclusion">Tests that shaped the conclusion</h2>
+<ul>
+<li><strong>Shared form.</strong> We obtained 721 records in ZL and 752 in IT, two readings of one manuscript. On 24 test bifolios, excluding the target hand from training, 83.4% and 83.9% of candidates had a previously seen combination of stem and position. Predicting the exact count of i was less accurate than using position alone. Scribal variation supplied no general key. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/validation.tsv">Results by hand</a></li>
+<li><strong>Human factors.</strong> In the <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/workshop.tsv">workshop comparison</a>, adding a hand-specific adjustment reduced accuracy from 69.7% to 67.2% in ZL and from 69.3% to 66.2% in IT. Hands 4 and 5 each had only one test bifolio. These figures cannot establish scribal competence.</li>
+<li><strong>Irreversibility.</strong> Of <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S262.txt">184 formulas from Avicenna</a>, 69 specified two separate grades. They differed in 67 cases. Merging I and II left 25 distinguishable pairs out of 69 (36.2%). Analogous manuscript windows gave 35.3% and 37.6%. The merger was selected after a search. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/direction.tsv">Class frequencies</a> diverged. A <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/models.tsv">generator forbidding repetitions</a> reproduced one feature of meaningful input.</li>
+<li><strong>Attempted reading.</strong> Searching 1,048,320 keys per transcription produced 3 matches in 972 test windows in ZL and 3 in 1,346 in IT. None had separate grades. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S263.txt">trial key</a> produced no validated translation.</li>
+<li><strong>Correcting our own error.</strong> All 82 ZL pairs on f17v agreed because requiring a left neighbor excluded both counterexamples at line starts. Controlling for position removed the excess. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S261.txt">Stage 261 review</a></li>
+</ul>
+<p>These experiments show how structure can survive loss and how a generator can produce similar patterns. Whether the manuscript had recoverable source text remains open. Its language, sign meanings and historical production method remain unidentified. The stages are related and test leaves were reused.</p>
+<h2 id="who-checks-the-whole-book">Who checks the whole book?</h2>
+<p>In our reconstruction everyone could have completed their own assignment competently. Who checked whether another person could read the book? We found a modern counterpart in our own work. An AI assistant can build a table, calculate a result and write a coherent account of it. All three steps can preserve the same selection error. That happened with the 82 pairs on f17v. We publish both the effect and the reason for revising it.</p>
+<p><strong>ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.</strong> The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.</p>
+<a class="button" href="archive.html">Search all stages →</a></article></main>
+<footer><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><span>Valery35 · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Credits & AI assistance</a></span><a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Sources →</a><a href="https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.0">v1.0.0 →</a></footer>
+<script src="site.js"></script></body></html>
