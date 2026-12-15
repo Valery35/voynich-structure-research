@@ -116,6 +116,16 @@ Towards the end of the job I took to using whichever fitted better into the spac
 
 Pietro, as I learnt later, had a different practice.
 
+## On Amendments
+
+Towards the end of February a letter came from the physician explaining how we were to proceed in the cases that had given us pause in October.
+
+Bartolomeo read the letter twice, then asked how many leaves we had finished.
+
+Pietro said thirty-seven.
+
+“In that case,” said Bartolomeo, “we shall take it that the good physician meant the rest.”
+
 ## On Verification
 
 When spring came, Bartolomeo had us gather up the finished quires.
