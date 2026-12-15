@@ -1,5 +1,11 @@
 # Change log · История версий
 
+## 1.0.3 · The ASTRA principle / Принцип ASTRA
+
+- [Two teaching hypotheses](research/en/astra-1.md) · [Две учебные гипотезы](research/ru/astra-1.md)
+- [Recount f17v pairs and check source extraction / Пересчитать пары на f17v и сверить исходные данные](experiments/261/README.md)
+- [Updated essay and exam](docs/essay/en.md) · [Обновленная статья о мастерской и приемке](docs/essay/ru.md)
+
 ## 1.0.2 · Offline verification / Проверка без сети
 
 - [Verify both indexes and recompute the stage 264 weighted accuracy summaries offline / Проверить указатели и пересчитать сводную точность этапа 264 без сети](experiments/264/README.md)

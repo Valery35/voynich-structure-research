@@ -4,7 +4,7 @@
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
-**Cite this release** · [ASTRA 1.0.2 · DOI 10.5281/zenodo.25252700](https://doi.org/10.5281/zenodo.25252700) · [All versions](https://doi.org/10.5281/zenodo.25252699)
+[Check the 82 matches out of 82](experiments/261/README.md) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25252699)
 
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
@@ -38,7 +38,7 @@ Nine chapters about five scribes, three originals and the first employee in six 
 
 [General hypothesis](research/en/astra-1.md) · [Results of all 264 stages](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
 
-**Working hypothesis** — a group of scribes produced a specialist handbook from shared instructions. Some source distinctions were lost in the design and application of the table. ASTRA tests what this simple workshop model can explain.
+**Working hypothesis** — a group of scribes produced an illustrated reference work or teaching manual. Their notation may have erased distinctions in the source. Teaching readers and training scribes are two separate, open questions.
 
 On f76r the same stem s takes two endings. The database holds 721 ZL and 752 IT records from two readings of one manuscript. Numerical values, occupations and a translation remain unknown. The report includes tests that changed our conclusions, including a selection error on f17v.
 

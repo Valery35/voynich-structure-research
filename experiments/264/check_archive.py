@@ -1,4 +1,4 @@
-"""Offline cross-check of the ASTRA 1.0.2 archive, using only Python's standard library."""
+"""Offline cross-check of the ASTRA archive, using only Python's standard library."""
 import csv
 import re
 from pathlib import Path
