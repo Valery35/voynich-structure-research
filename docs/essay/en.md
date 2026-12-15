@@ -209,6 +209,16 @@ Several researchers have managed to explain aspects of the book without any help
 
 What if each scribe had his own way of interpreting the same instructions? When we [gave each hand its own adjustment](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/results/v1/workshop.tsv), accuracy on the test data fell in both transcriptions. On the evidence before us, I can’t recommend disciplinary action against any of the five.
 
+## The ASTRA principle
+
+**Genius requires proof. The human factor is our control experiment.**
+
+Suppose two scribes add an extra stroke in exactly the same place. You say it switches the cipher. I say they shared a badly copied table.
+
+I do, of course, have one considerable advantage. I’ve already worked out what to call the owner of the workshop.
+
+So let’s turn the page. First, though, let’s each write down where we expect that stroke to appear on the next page and where it should be absent. If I pull another hungry apprentice out of my sleeve every time I get it wrong, please count him as an extra parameter in my model.
+
 ## Who bought the result?
 
 More than a century and a half after the book was probably made, the accounts department enters the story. At last, a familiar literary genre.

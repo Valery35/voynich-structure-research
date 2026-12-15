@@ -12,7 +12,15 @@ In this reconstruction the book served a practical purpose. The compiler knew th
 
 A medical handbook illustrates this kind of project. One item can have several properties, two properties can share one grade and a mixture can take several entries to describe. The patron’s profession, the deadline and the number of copies of the instructions are unknown. The epigraph is a joke.
 
-**ASTRA’s principle.** Additional cipher complexity earns its place if it predicts unseen bifolios better than a simple workshop model. An explanation based on errors also needs testing. It loses force if every exception requires a new story.
+## The ASTRA principle
+
+**Before attributing extraordinary intellectual powers to the makers of the manuscript, we should first explore how far ordinary fifteenth-century working practices can account for what we see.**
+
+Start at the scribe’s desk. What can he see as he writes the next sign? Where does he keep an intermediate result? How does he find his place in the exemplar after a line break? [The single-pass experiment](../archive/S145.txt) shows how to turn such questions into constraints on a model.
+
+**Which observation calls for a more complex model?** If a simple rule reproduces a pattern, that pattern alone cannot justify an elaborate cipher. The same test applies to our own hypothesis. Inventing a fresh scribal error for every exception adds complexity too.
+
+Before testing, specify the rules, a measurable prediction and a criterion for success. For example, predict the number of `i` signs in an ending from the part of the line already written. Test both models on the same fresh bifolios, keeping each entire sheet out of rule selection. An extra rule should consistently improve predictions. The workshop serves as a baseline for comparison. Even a successful prediction cannot by itself establish how the manuscript was made.
 
 ## What we recovered
 
