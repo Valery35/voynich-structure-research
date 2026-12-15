@@ -4,6 +4,8 @@
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
+**Cite this release** · [ASTRA 1.0.2 · DOI 10.5281/zenodo.25252700](https://doi.org/10.5281/zenodo.25252700) · [All versions](https://doi.org/10.5281/zenodo.25252699)
+
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
 [Project website · source files](docs/) · [Visual identity](BRAND.md)

@@ -4,6 +4,8 @@
 
 *ASTRA 1.0 · Исследовательская гипотеза · Beinecke MS 408*　|　[Лицензия MIT](LICENSE) · [Условия для сторонних материалов](NOTICE.md)
 
+**Цитировать выпуск** · [ASTRA 1.0.2 · DOI 10.5281/zenodo.25252700](https://doi.org/10.5281/zenodo.25252700) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
+
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
 [Сайт проекта · исходные страницы](docs/) · [Фирменный стиль](BRAND.md)

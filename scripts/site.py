@@ -20,7 +20,7 @@ for ru in [False,True]:
 <title>{title} · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="{desc}"><meta property="og:title" content="{title} · ASTRA"><meta property="og:description" content="{desc}"><meta property="og:image" content="{home}cover.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="{tr('ru','en')}" href="{file(i,True)}"><link rel="stylesheet" href="style.css"></head>
 <body><header>{brand}<nav>{nav}</nav><div class="langs"><a {"aria-current=page" if not ru else ""} href="{file(i,ru)}">EN</a> / <a {"aria-current=page" if ru else ""} href="{file(i,not ru)}">RU</a></div><a class="git" href="{base}">GitHub →</a></header>
 <main>{body}</main>
-<footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{base}/blob/main/data/README.md">{tr('Sources','Источники')} →</a><a href="{base}/releases/tag/v1.0.0">v1.0.0 →</a></footer>
+<footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{base}/blob/main/data/README.md">{tr('Sources','Источники')} →</a><a href="{base}/releases/tag/v1.0.2">v1.0.2 →</a><a href="https://doi.org/10.5281/zenodo.25252700">DOI 10.5281/zenodo.25252700</a></footer>
 <script src="site.js"></script></body></html>"""
   Path('docs/'+file(i)).write_text(out)
  render('home','600 years of debugging',f"""
