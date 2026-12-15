@@ -235,6 +235,32 @@ I do, of course, have one considerable advantage. I’ve already worked out what
 
 So let’s turn the page. First, though, let’s each write down where we expect that stroke to appear on the next page and where it should be absent. If I pull another hungry apprentice out of my sleeve every time I get it wrong, please count him as an extra parameter in my model.
 
+## Signing off on the manuscript
+
+Then I remembered how we sign off on software projects, and the five different hands suddenly made perfect sense.
+
+- The first scribe was a developer.
+- The second was a developer who’d read the specification differently.
+- The third was an intern.
+- The fourth was an information security officer.
+- The fifth was an information security officer assigned to keep an eye on the fourth.
+
+There was no room in the budget for a tester.
+
+*From the imaginary minutes of the acceptance meeting. Bologna, 1423.*
+
+“Can you read it?”<br>
+“No, sir.”<br>
+“Could an outsider?”<br>
+“Even less chance, sir.”<br>
+“Security requirements met. Sign here.”
+
+“Where?”
+
+*The fourth scribe silently points to the spot. The fifth checks where he pointed.*
+
+**Confidentiality guaranteed for six hundred years. We’ve had a few difficulties with availability.**
+
 ## Who bought the result?
 
 More than a century and a half after the book was probably made, the accounts department enters the story. At last, a familiar literary genre.
