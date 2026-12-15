@@ -1,5 +1,9 @@
 # Change log · История версий
 
+## 1.0.2 · Offline verification / Проверка без сети
+
+- [Verify both indexes and recompute the stage 264 weighted accuracy summaries offline / Проверить указатели и пересчитать сводную точность этапа 264 без сети](experiments/264/README.md)
+
 ## 1.0.1 · 600 years of debugging
 
 - [Manuscript provenance](research/en/astra-1.md#who-sold-the-manuscript-to-whom) · [История владельцев](research/ru/astra-1.md#кто-кому-продал-рукопись)

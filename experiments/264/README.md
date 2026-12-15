@@ -2,6 +2,18 @@
 
 [English report](../../research/en/astra-1.md) · [Русский отчёт](../../research/ru/astra-1.md) · [Sources / Источники](../../data/README.md)
 
+## Offline check / Проверка без сети
+
+```bash
+python3 experiments/264/check_archive.py
+```
+
+From the project root, this standard-library check verifies both indexes and the presence of the 264 linked notes. It weights each hand’s accuracy by its observation count in [workshop.tsv](../../results/v1/workshop.tsv). For field → copy the published figures are ZL 69.7% → 67.2% and IT 69.3% → 66.2%. This checks the published summaries. Rebuilding the models from transcriptions requires the steps below.
+
+Запустите команду из корня проекта. Скрипт проверит оба указателя и наличие заметок по 264 этапам. Затем он вычислит среднюю точность с весами по числу наблюдений для каждого почерка. При переходе от field к copy получаем ZL 69,7% → 67,2% и IT 69,3% → 66,2%. Для этой сверки итогов достаточно стандартной библиотеки Python. Полный пересчет этапа по транскрипциям описан ниже.
+
+## Rebuild stage 264 / Пересчет этапа 264
+
 From the repository root / Из корня репозитория
 
 ```bash
