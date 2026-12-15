@@ -22,3 +22,9 @@ The eight-point star serves as the mark. The plant and dial are original illustr
 With Python 3 and Pandoc installed, run `python3 scripts/site.py` from the repository root to rebuild both languages. Publish main → /docs. The pages work offline. To set the GitHub social preview, upload cover.png under Settings → General → Social preview.
 
 Для сборки обеих версий из корня репозитория запустите `python3 scripts/site.py` с установленными Python 3 и Pandoc. Источник GitHub Pages — main → /docs. Сайт работает и локально. Для карточки самого репозитория загрузите cover.png через Settings → General → Social preview.
+
+### Owner setup / Настройка владельцем
+
+Run `bash scripts/publish-pages.sh` from the checkout using GitHub CLI with repository administration and Pages write access. This selects main → /docs, sets the description and website, and adds topics. It stops if an existing site uses a different source.
+
+В локальной копии репозитория запустите `bash scripts/publish-pages.sh` с GitHub CLI от имени администратора с правом записи Pages. Скрипт выбирает main → /docs, задаёт описание и адрес сайта и добавляет темы. При наличии сайта с другим источником скрипт остановится.
