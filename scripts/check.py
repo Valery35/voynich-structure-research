@@ -33,13 +33,18 @@ for lang in ["ru", "en"]:
     ElementTree.parse(root / "assets" / f"order-{lang}.svg")
 for page in [
     *root.glob("*.md"),
+    *root.glob("stories/startup*.md"),
     *root.glob("research/*/*.md"),
     root / "results/README.md",
     root / "data/README.md",
 ]:
     for target in re.findall(r"\]\(([^)]+)\)", page.read_text()):
         if not target.startswith("https://"):
-            assert (page.parent / target).exists(), (page, target)
+            name, _, anchor = target.partition("#")
+            dest = page.parent / name if name else page
+            assert dest.exists(), (page, target)
+            if anchor and dest.name.startswith("startup"):
+                assert dest.read_text().count(f'id="{anchor}"') == 1, (page, target)
 assert int(select("31/spacing", ver="ZL", subset="all", model="state2")["tp"]) == 25864
 assert (
     round(

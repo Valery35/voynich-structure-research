@@ -23,3 +23,11 @@ if (toggle) {
   toggle.addEventListener('change', countPairs);
   countPairs();
 }
+
+if (location.pathname.split('/').pop().startsWith('startup')) {
+  function syncChapter() {
+    document.querySelectorAll('.langs a').forEach(link => link.hash = location.hash);
+  }
+  window.addEventListener('hashchange', syncChapter);
+  syncChapter();
+}

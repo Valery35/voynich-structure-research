@@ -14,6 +14,12 @@ And punched cards hadn’t even been invented yet.
 
 *ASTRA. 600 years of debugging.*
 
+## [The story of a startup · Bologna, 1423](stories/startup.md)
+
+Nine chapters about five scribes, three originals and the first employee in six centuries to fail the exam. Each chapter links to an ASTRA experiment.
+
+[Two and two](stories/startup.md#ch2) · [Nine sparrows](stories/startup.md#ch4) · [Technical support, 1912](stories/startup.md#ch8) · [AI takes the exam](stories/startup.md#ch9)
+
 **[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword
 
 “How long did it take her to miss those two words?”<br>
