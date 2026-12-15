@@ -1,5 +1,12 @@
 # Change log · История версий
 
+## 1.0.0 · 2026-12-15
+
+- [General hypothesis](research/en/astra-1.md) · [Генеральная гипотеза](research/ru/astra-1.md)
+- [264 stage results](research/en/stages.md) · [Итоги 264 этапов](research/ru/stages.md)
+- [Completed audit 132 and research notes 136–264 / Завершённый аудит 132 и отчёты 136–264](research/archive/README.md)
+- [Build the record model and atlas / Сборка модели и атласа](experiments/264/README.md)
+
 ## ASTRA Memory v2 · Research update / Обновление исследования
 
 - [Fifth interim report](research/en/memory.md) · [Пятый промежуточный отчёт](research/ru/memory.md)

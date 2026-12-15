@@ -1,5 +1,7 @@
 # ASTRA · Fifth interim report
 
+> Update for 1.0. The map retains the plan. The release archive includes [completed audit 132](../archive/S132.txt).
+
 [Русский](../ru/memory.md) · [Maps and instructions](../../memory/README.md) · [Catalog in Russian](../../memory/catalog.md) · [Previous report](spacing.md)
 
 > No medieval scribe was interrogated and executed in the course of this study.

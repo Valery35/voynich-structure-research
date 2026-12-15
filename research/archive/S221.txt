@@ -1,0 +1,16 @@
+# ASTRA-221. Минимальные изменения
+
+В окне от −8 до +8 переходов зафиксированы крайние буквы. Проверены 6 865 вариантов одной операции. Это изменение границы, замена знака, вставка с сохранением прежнего разделителя или удаление без слияния двух разделителей. Число включает повторяющиеся результаты разных операций. Для определения точного минимума при фиксированной длине динамическое программирование перебирает замены внутренних знаков и переключения точек. Запятые оставлены. Изменённая пара должна встречаться в обучении, нарушения A/B/C в окне запрещены. alternatives — количество равных по числу изменений способов. Пример с лучшей оценкой переходов выбран лишь для иллюстрации. [Одиночные правки](single.tsv).
+
+| page | line | pos | original | violations | best_one | min_fixed | alternatives | example | unchanged_letters |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| f102r1 | 14 | 15 | eeol.qokeo.daor.Hey.qo | 2 | 1 | 2 | 59 | eeol.qokeodair.Hey.qo | 0 |
+| f83v | 12 | 15 | ckhy.qoeeo.lldar.Ceey | 2 | 1 | 2 | 6 | ckhy.qokeolldar.Ceey | 0 |
+| f104r | 12 | 28 | qoteode.lo.sar.al.octh | 4 | 2 | 3 | 45 | qoteody.losar.al.Ccth | 0 |
+| f104r | 40 | 27 | qcthy.oiinol,al.ly.oee | 3 | 2 | 3 | 6 | qothy.aiin.ol,al.ly.oee | 0 |
+| f112r | 25 | 18 | y.oCor.okCd.ykedy.kedy | 2 | 1 | 2 | 112 | y.otor.okCdykedy.kedy | 0 |
+| f115v | 19 | 25 | xoiin.Coto.keeody.qot | 2 | 1 | 2 | 8 | xaiin.Cotokeeody.qot | 0 |
+| f108r | 8 | 34 | kCy.qokar.C.okeey.qaii | 2 | 1 | 2 | 55 | kCy.qokar.Cokeey.taii | 0 |
+| f103r | 41 | 31 | eedy.Het,Ho.keeo,s,Hey.q | 2 | 1 | 2 | 21 | eedy.Hed,Hokeeo,s,Hey.q | 0 |
+
+[Таблица](summary.tsv) · [Код](run.py) · [Общий отчёт](../phase224/summary.md)

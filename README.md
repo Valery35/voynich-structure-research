@@ -1,10 +1,20 @@
 # ASTRA · Voynich Manuscript Research
 
-**English** · [Русский](README.ru.md)　|　[Stages 1–44](research/en/index.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
+**English** · [Русский](README.ru.md)　|　[Stages 1–264](research/en/stages.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
-*Preliminary research · v0.3.0 · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
+*ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
-ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
+> The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
+
+## ASTRA 1.0 · A fifteenth-century information system
+
+[General hypothesis](research/en/astra-1.md) · [Results of all 264 stages](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
+
+**Working hypothesis** — a group of scribes produced a specialist handbook from shared instructions. Some source distinctions were lost in the design and application of the table. ASTRA tests what this simple workshop model can explain.
+
+On f76r the same stem s takes two endings. The database holds 721 ZL and 752 IT records from two readings of one manuscript. Numerical values, occupations and a translation remain unknown. The report includes tests that changed our conclusions, including a selection error on f17v.
+
+### Project history
 
 > No medieval scribe was interrogated and executed in the course of this study.
 >
@@ -20,7 +30,7 @@ ASTRA investigates how the Voynich manuscript may have been produced and whether
 
 Across 1,635 lines, the final sign helped predict the next token onset in three scribal groups. The extra gain from the full token depended on smoothing. Across 452 line pairs, similarity in composition depended strongly on the shuffle baseline.
 
-The map links 135 stage IDs, including one plan without a result, to 20 ASTRA hypotheses and 20 external claims. [Thirty comparisons](memory/data/rivals.txt) suggest ways to distinguish competing explanations. The interactive cards are in Russian.
+The map links 135 stage IDs, including the original plan for [audit 132, completed later](research/archive/S132.txt), to 20 ASTRA hypotheses and 20 external claims. [Thirty comparisons](memory/data/rivals.txt) suggest ways to distinguish competing explanations. The interactive cards are in Russian.
 
 [![External claims and ASTRA tests](memory/external.png)](memory/README.md)
 

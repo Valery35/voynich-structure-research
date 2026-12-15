@@ -6,9 +6,9 @@ type: software
 authors:
   - name: "Valery35"
     website: "https://github.com/Valery35"
-version: "0.3.0"
+version: "1.0.0"
 license: MIT
-date-released: 2026-12-14
+date-released: 2026-12-15
 keywords:
   - Voynich manuscript
   - MS 408
