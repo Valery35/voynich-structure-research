@@ -42,6 +42,34 @@ The stem s occurs twice, first with two i signs and then with one. This can be c
 
 These experiments show how structure can survive loss and how a generator can produce similar patterns. Whether the manuscript had recoverable source text remains open. Its language, sign meanings and historical production method remain unidentified. The stages are related and test leaves were reused.
 
+## Who sold the manuscript to whom?
+
+*An imaginary scene at the court of Rudolf II*
+
+“Sir, this book is impossible to read!”<br>
+“Precisely why, Your Imperial Majesty, it costs six hundred ducats.”
+
+On stage, all it takes to identify the book is a pointing finger. In the archives we are still looking for the equivalent of that gesture.
+
+### Two sums and a small barrel
+
+In [a letter to Athanasius Kircher](https://www.voynich.nu/letters.html#mm65), Jan Marek Marci recounted what Raphael Mnishovsky had told him. Emperor Rudolf II had owned the manuscript and given **600 ducats** to the person who brought it to him. Marci did not name the bearer. He also mentioned an attribution to Roger Bacon, on which he reserved judgment.
+
+[Stefan Guzy](https://ceur-ws.org/Vol-3313/paper16.pdf) followed a second trail through financial records. In 1599 Karl Widemann, a physician in Augsburg, sold Rudolf II a collection of books for **600 Rhenish gulden**. Zacharias Geizkofler helped arrange the transaction. An [entry dated 25 February 1600](https://www.voynich.nu/sources.html#wide) concerning shipping expenses mentions “a small barrel of all manner of curious books.”
+
+The number 600 matches. The currencies differ, as do the objects of the two accounts. The price of a collection tells us little about the price of any individual volume. Until someone identifies MS 408 among those books, Widemann remains a candidate for the sale of the manuscript. Whether Bacon’s name ever came up in the negotiations is unknown.
+
+### From the first leaf to Yale
+
+- **Prague, 1608–1622.** The name of court apothecary Jakub Horčický of Tepenec survives at the foot of the first leaf. His noble title helps date the inscription. We can compare it with [marks in other books from his library](https://www.voynich.nu/extra/sinapius_books.html).
+- **Prague, 1637–1639.** Georg Baresch sought Kircher’s help. In [a letter dated 21 April 1639](https://www.voynich.nu/letters.html#gb39) he suggested a medical subject on the evidence of plants, stars and what he took to be chemical symbols. We see the same illustrations. The agreement shows how far back this interpretation goes, but offers no independent test of our hypothesis.
+- **Prague to Rome, mid-1660s.** The volume passed from Baresch to Marci, who sent it to Kircher with the letter that preserved the story of the price.
+- **Italy to New York to New Haven, 1912–1969.** Wilfrid Voynich bought the manuscript from the Jesuits. After his death it passed to Ethel Lilian Voynich and then to Anne Nill. In 1961 [Hans Kraus bought it for $24,500](https://www.voynich.nu/history.html#kraus). He found no buyer at $160,000 and [gave it to Yale University](https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript) in 1969.
+
+### How to test the Augsburg lead
+
+[Widemann’s house once belonged to the physician and botanist Leonhard Rauwolf](https://www.voynich.nu/history.html#widemann). Whether the library went with the house is an open question. The place to start is with the other books in the shipment. Independently identifying even one volume would give us old shelfmarks, numbering or ownership inscriptions to compare with MS 408. Even a confirmed sale in 1599 would leave open where the book was made in the fifteenth century and for whom.
+
 ## Who checks the whole book?
 
 In our reconstruction everyone could have completed their own assignment competently. Who checked whether another person could read the book? We found a modern counterpart in our own work. An AI assistant can build a table, calculate a result and write a coherent account of it. All three steps can preserve the same selection error. That happened with the 82 pairs on f17v. We publish both the effect and the reason for revising it.
