@@ -6,6 +6,12 @@
 
 ASTRA investigates how the Voynich manuscript may have been produced and whether its underlying information structure can be recovered before identifying its language.
 
+> No medieval scribe was interrogated and executed in the course of this study.
+>
+> We are therefore unable to verify our findings by the methods customary in the period under review.
+>
+> — [From the short story “It Wasn’t in the Contract”](stories/contract.md)
+
 ## Fifth interim report · ASTRA Memory v2
 
 [Findings and limitations](research/en/memory.md) · [Interactive maps and search](memory/README.md) · [Russian catalog](memory/catalog.md) · [GraphML](memory/data/astra.graphml)

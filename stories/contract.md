@@ -1,0 +1,167 @@
+# It Wasn’t in the Contract
+
+[Русский](contract.ru.md) · [Back to ASTRA](../README.md)
+
+*A short story. Bologna, autumn 1423.*
+
+*From the recollections of Brother Matteo, who in his youth copied books in a workshop near the church of San Domenico.*
+
+---
+
+Now that my eyes have grown dim and my hands no longer do as I bid them, I often think of a book I had a hand in making in the twenty-third year of my life. Whether it survives to this day I cannot say, nor, if I am honest, am I quite sure I wish it to.
+
+Our master was Messer Bartolomeo, a man of great piety on Sundays and a shrewd judge of costs on the other six days of the week.
+
+One day a gentleman came to see him who gave his profession as that of physician. He spoke Latin with a German accent, wore good broadcloth and had a habit of laying his palm over his papers whenever anyone drew near.
+
+He had brought several bundles of written leaves, drawings of plants, astrological tables and a little wooden box whose contents were to give us a good deal of trouble.
+
+From the box he took two folded sheets of parchment, smoothed them out and announced that he had devised a manner of writing beyond the understanding of the uninitiated.
+
+Bartolomeo inquired how many leaves would be required.
+
+The physician replied that he thought a hundred and twenty would do.
+
+Bartolomeo then expressed his sincere admiration for the invention.
+
+## On the Manner of Writing
+
+The following day the five of us were assembled in the front room, where the light was better.
+
+The physician spread his tables on the workbench. Some of the signs in them resembled Latin letters, others the abbreviations used by apothecaries, and others still, so far as I could make out, resembled nothing at all.
+
+“The method is exceedingly simple,” he said.
+
+I have since heard these words many times from men of learning, and on each occasion I have found that the simplicity of which they speak is a blessing bestowed chiefly upon themselves.
+
+We were to find a letter or a group of letters in the table and set down the corresponding figure. Certain words had signs of their own. For others we were to use abbreviations.
+
+If the preceding figure ended in a sign resembling a nine, the next was in certain cases to begin with a loop.
+
+“Which cases, precisely?” asked Pietro.
+
+The physician pointed to the table.
+
+“Those in which a loop is necessary.”
+
+Pietro nodded.
+
+I nodded too, for Pietro was twelve years my senior and reputed to be the finest copyist in the shop.
+
+## On the Division of Labour
+
+Bartolomeo divided the originals among us.
+
+I drew the section on plants. Pietro was given a discourse on waters and the ailments of women. The concluding section fell to Anselmo, who had spent several years in the household of a Venetian merchant and was on that account held to be well versed in foreign affairs.
+
+The other two took the remaining leaves.
+
+A copy of the table was made for each of us.
+
+In time I discovered that in my copy two signs were joined by a stroke which was wanting in Pietro’s.
+
+We spent a long while examining the two pieces of parchment.
+
+“I suppose,” said Pietro, “that here we ought to write them separately.”
+
+“Then why are they joined?”
+
+“Because the man who copied the table did not lift his pen.”
+
+I found the argument convincing.
+
+I continued to join them, having by then covered three leaves of good calfskin in that fashion.
+
+## On Diligence
+
+A fortnight later the physician visited the workshop.
+
+He inspected the drawings closely, took exception to the shape of the root of one plant and asked that the water in several vessels be painted green.
+
+Then he picked up one of my leaves.
+
+I held my breath.
+
+He studied it for a long time, ran a finger along several lines and asked me a question.
+
+“Is this the plant they drew with white flowers?”
+
+“Yes, sir.”
+
+“Excellent.”
+
+He handed me back the leaf.
+
+That evening, for the first time, I wondered whether he could read his own writing.
+
+The thought struck me as sinful, however, for a man who could afford so much parchment must surely have been endowed with an understanding superior to mine.
+
+## On Human Frailty
+
+We worked all winter.
+
+In the mornings the ink grew thick. By evening my eyes ached. Sometimes I had to mend my pen in the middle of a line, and when I took up my work again I could not always remember where I had been in the table.
+
+On such occasions I would look at the last word I had written.
+
+Usually that was enough.
+
+If I was still in doubt, I would find a similar passage a few lines above and follow the precedent I had set there.
+
+So I had been taught by my father, who had copied a great many books in his time and held that it was better to be consistent in one’s errors than disorderly in one’s corrections.
+
+Two signs gave me particular trouble. One had two short strokes and the other three.
+
+Towards the end of the job I took to using whichever fitted better into the space left on the line.
+
+Pietro, as I learnt later, had a different practice.
+
+## On Verification
+
+When spring came, Bartolomeo had us gather up the finished quires.
+
+In the course of this work we discovered that several leaves on plants had found their way into the discourse on the heavenly bodies. There were also a number of drawings of vessels which none of us could confidently assign to any section.
+
+By then the physician had left Bologna.
+
+The binder restored the leaves to their proper order as he understood it.
+
+I asked Bartolomeo whether, before the quires were sewn up for good, we ought to give someone the tables and have him read the book we had made.
+
+He looked at me in some surprise.
+
+“And who is to pay him?”
+
+I did not know.
+
+He took the contract out of a chest, found the passage he wanted and read aloud his undertaking to furnish, by the appointed day, a book on parchment of good quality, in accordance with the specimens supplied and with the requisite number of pictures and ornaments.
+
+Then he folded the contract.
+
+“It wasn’t in the contract, Matteo.”
+
+## On the Fate of the Book
+
+A few days before the feast of Saint John, the physician’s servant came for the book.
+
+He counted the quires, examined the binding, paid Bartolomeo the balance due and took away the little wooden box with the tables in it.
+
+Our master ordered us to scrape our working copies clean, since the parchment was still perfectly serviceable.
+
+Mine, as I recall, was cut into strips to strengthen the spine of a collection of sermons.
+
+I never saw the book again.
+
+Sometimes, when I ponder the vanity of human knowledge, I wonder whether the physician managed to read it when at last it came into his hands.
+
+Then again, perhaps he never tried.
+
+He still had the original.
+
+---
+
+### A Note from the ASTRA Research Group
+
+No medieval scribe was interrogated and executed in the course of this study.
+
+We are therefore unable to verify our findings by the methods customary in the period under review.
