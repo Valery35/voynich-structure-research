@@ -18,6 +18,8 @@ And punched cards hadn’t even been invented yet.
 
 ## [We deciphered the Voynich manuscript. No need to read it.](docs/essay/en.md)
 
+[Read online and take the five-slip exam](https://astra-voynich.burblingblock8.chatgpt.site/#en)
+
 **We write for food. Since 1423.** An essay and five examination slips for scribes. [Download the interactive essay and printable slips](https://github.com/Valery35/voynich-structure-research/raw/refs/heads/main/docs/essay/ASTRA-exam.zip)
 
 ## [The story of a startup · Bologna, 1423](stories/startup.md)

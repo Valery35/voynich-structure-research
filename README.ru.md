@@ -18,6 +18,8 @@
 
 ## [Мы расшифровали рукопись Войнича. Читать ее не нужно.](docs/essay/ru.md)
 
+[Читать онлайн и сдать экзамен за пятерых писцов](https://astra-voynich.burblingblock8.chatgpt.site/#ru)
+
 **Пишем за еду. С 1423 года.** Эссе и пять экзаменационных билетов для писцов. [Скачать интерактивную статью и билеты](https://github.com/Valery35/voynich-structure-research/raw/refs/heads/main/docs/essay/ASTRA-exam.zip)
 
 ## [История одного стартапа · Болонья, 1423](stories/startup.ru.md)
