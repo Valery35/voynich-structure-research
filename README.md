@@ -12,6 +12,8 @@ ASTRA investigates how the Voynich manuscript may have been produced and whether
 >
 > — [From the short story “It Wasn’t in the Contract”](stories/contract.md)
 
+[Reconstructing how the manuscript was made](research/en/production.md) · Six working models and a plan to test whether scribes inherited a common error.
+
 ## Fifth interim report · ASTRA Memory v2
 
 [Findings and limitations](research/en/memory.md) · [Interactive maps and search](memory/README.md) · [Russian catalog](memory/catalog.md) · [GraphML](memory/data/astra.graphml)
@@ -47,6 +49,8 @@ Shuffling nearly all letters of Dante preserved 44,430 marker choices in one syn
 ## A note from the author
 
 The Voynich Manuscript has fascinated me for years. I hope to contribute to the study and decipherment of the manuscript and to better understand how and why it was created.
+
+I was reading other people’s code back in the days of punched cards. Looking at this manuscript, I find myself asking a familiar question. What did the author intend, and what happened along the way to the finished book?
 
 I’ve had good results using artificial intelligence in my work developing applications for geographic information systems (GIS). It has also helped me with database work, design, and data analysis. That experience inspired me to explore how AI might help me study the manuscript.
 

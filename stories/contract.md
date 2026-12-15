@@ -48,6 +48,24 @@ Pietro nodded.
 
 I nodded too, for Pietro was twelve years my senior and reputed to be the finest copyist in the shop.
 
+## On the Handwriting of Learned Men
+
+The physician left us a single copy of the table, drawn up, he assured us, in his own hand and with the greatest of care.
+
+As several of us were to work on the book at once, Bartolomeo ordered three copies to be made.
+
+By evening we had discovered that all three differed slightly from one another.
+
+We appealed to Pietro, who in his youth had copied medical treatises and therefore had some experience in such matters.
+
+He studied the original for a long time, then asked who had drawn it up.
+
+“A physician,” said Bartolomeo.
+
+“That explains it,” said Pietro.
+
+There the discussion ended.
+
 ## On the Division of Labour
 
 Bartolomeo divided the originals among us.
@@ -56,7 +74,7 @@ I drew the section on plants. Pietro was given a discourse on waters and the ail
 
 The other two took the remaining leaves.
 
-A copy of the table was made for each of us.
+The five of us shared the three copies of the table.
 
 In time I discovered that in my copy two signs were joined by a stroke which was wanting in Pietro’s.
 
