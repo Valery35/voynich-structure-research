@@ -20,6 +20,8 @@ Nine chapters about five scribes, three originals and the first employee in six 
 
 [Two and two](stories/startup.md#ch2) · [Nine sparrows](stories/startup.md#ch4) · [Technical support, 1912](stories/startup.md#ch8) · [AI takes the exam](stories/startup.md#ch9)
 
+**[Much Ado About Nothing](stories/play.md)** · A tragicomedy in five acts with a six-century interval.
+
 **[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword
 
 “How long did it take her to miss those two words?”<br>

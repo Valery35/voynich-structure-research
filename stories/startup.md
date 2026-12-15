@@ -6,6 +6,8 @@
 
 Every scene is fictional. Especially the one where we figured it all out. The school exercise uses invented codes. Each chapter ends with a finding from ASTRA and a link to the original research notes in Russian.
 
+[Much Ado About Nothing](play.md) · A tragicomedy in five acts with a six-century interval.
+
 <a id="startup-toc"></a>
 
 ## Contents

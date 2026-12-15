@@ -34,6 +34,7 @@ for lang in ["ru", "en"]:
 for page in [
     *root.glob("*.md"),
     *root.glob("stories/startup*.md"),
+    *root.glob("stories/play*.md"),
     *root.glob("research/*/*.md"),
     root / "results/README.md",
     root / "data/README.md",

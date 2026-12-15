@@ -71,3 +71,7 @@ article .turn{font-size:15px}
 article a[id]{display:block;scroll-margin-top:20px}
 article ol li{padding:4px 0}
 .quote .textlink{display:inline-block;margin:7px 0}
+.play p:has(>em:only-child){color:#5d5445}
+.play p>strong:first-child{color:var(--red)}
+.play p:last-child{text-align:center;font:italic 500 34px var(--serif);margin:2em 0}
+.play h2{border-top:1px solid var(--line);padding-top:.8em}
