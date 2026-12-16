@@ -1,0 +1,9 @@
+tag	page	line	side	neighbor	candidate	label_lines
+ZL	f99r	18	left	okeoly	daiin	25
+ZL	f99r	18	right	okeoly	daiin	25
+ZL	f99v	34	right	doldam	aiin	31
+ZL	f102v2	39	right	cheor	yotaiin	11
+IT	f99r	18	left	okeoly	daiin	25
+IT	f99r	18	right	okeoly	daiin	25
+IT	f99r	51	right	okor	daiin	8
+IT	f102v2	39	right	cheor	yotaiin	11

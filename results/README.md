@@ -1,5 +1,7 @@
 # Result tables · Таблицы результатов
 
+[Stages 265–283 · Этапы 265–283](265-283/)
+
 UTF-8, tab separated. Fractions use a decimal point. A blank can mean that the statistic does not apply. The linked paths are relative to this directory.
 
 Формат UTF-8, разделитель — табуляция. Дробные числа записаны через точку. Пустое поле может означать, что показатель не применяется. Ссылки отсчитываются от этого каталога.

@@ -1,0 +1,13 @@
+tag	hand	tokens	endings	paired
+ZL	all	300	172	30
+ZL	1	66	55	1
+ZL	2	42	33	4
+ZL	4	192	124	23
+IT	all	282	176	30
+IT	1	69	56	2
+IT	2	46	35	5
+IT	4	167	121	19
+both	all	211	131	24
+both	1	54	47	0
+both	2	36	27	4
+both	4	121	86	15

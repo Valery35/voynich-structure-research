@@ -1,6 +1,6 @@
 # ASTRA · Voynich Manuscript Research
 
-**English** · [Русский](README.ru.md)　|　[Stages 1–264](research/en/stages.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
+**English** · [Русский](README.ru.md)　|　[Stages 1–264](research/en/stages.md) · [Stages 265–283](research/en/265-283.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
@@ -15,6 +15,10 @@
 And punched cards hadn’t even been invented yet.
 
 *ASTRA. 600 years of debugging.*
+
+## [Stages 265–283 · How a Voynich entry is put together](research/en/265-283.md)
+
+The label `otaiin otain` recurs in the writing of two other hands. We follow it from a zodiac ring to Quire 20, test two numerical scales and model an error a scribe can repeat without a single slip.
 
 ## [We deciphered the Voynich manuscript. No need to read it.](docs/essay/en.md)
 
@@ -38,7 +42,7 @@ Nine chapters about five scribes, three originals and the first employee in six 
 
 ## ASTRA 1.0 · A fifteenth-century information system
 
-[General hypothesis](research/en/astra-1.md) · [Results of all 264 stages](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
+[General hypothesis](research/en/astra-1.md) · [Results of stages 1–264](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
 
 **Working hypothesis** — a group of scribes produced an illustrated reference work or teaching manual. Their notation may have erased distinctions in the source. Teaching readers and training scribes are two separate, open questions.
 

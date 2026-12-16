@@ -1,0 +1,5 @@
+tag	shuffle	obs_merge	obs_same_table	obs_first_third	obs_equal_pairs	null_merge	null_same_table	null_first_third	null_equal_pairs
+ZL	hand	1	1	1	113	1.0	0.97	0.97	94.865
+ZL	sheet	1	1	1	113	1.0	0.99	0.99	103.724
+IT	hand	1	1	1	112	0.983	0.913	0.945	99.451
+IT	sheet	1	1	1	112	0.994	0.962	0.985	105.723

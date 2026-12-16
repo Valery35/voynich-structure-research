@@ -1,6 +1,6 @@
 # ASTRA 1.0 · Results of all 264 stages
 
-[Русский](../ru/stages.md) · [General hypothesis](astra-1.md)
+[Русский](../ru/stages.md) · [General hypothesis](astra-1.md) · [Stages 265–283](265-283.md)
 
 Each number links to a Russian archival record. Historical paths in text snapshots refer to working directories. Stages include related tests, simulations and revisions. Audit 132 was completed after stage 150.
 
