@@ -48,3 +48,7 @@ Even a stable grouping of variants cannot by itself identify the ancestral form.
 ## Related work
 
 [Torsten Timm](https://arxiv.org/abs/1407.6639) examines similar spellings and copying with modification. [Sterneck, Polish and Bowern](https://arxiv.org/abs/2107.02858) relate page clusters to scribal hands and subject matter. [Michael Greshko’s Naibbe](https://doi.org/10.1080/01611194.2025.2566408) provides an example of enciphering known text. Each suggests a different control for ASTRA. The [comparison of external hypotheses](../../memory/external.md) in Russian outlines questions that can be tested separately.
+
+---
+
+**Literary illustration.** In [“On the Division of Labour”](https://astra-voynich.burblingblock8.chatgpt.site/matteo.html#on-the-division-of-labour), two scribes compare their copies of a table. A fine stroke joins two signs in one copy. A whole series of later entries depends on whether they treat it as part of the sign or a trace of pen movement.

@@ -115,3 +115,7 @@ The number 600 matches. The currencies differ, as do the objects of the two acco
 The original comparison on f17v excluded two tokens by construction. The revised analysis reports the selection criterion and its effect on the result.
 
 **ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.** The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.
+
+---
+
+**Literary parallel.** In [“On version control”](../../stories/startup.md#ch3), the scribes receive a correction and try to establish which of three copies counts as the original. The scene illustrates a question left open by [study 255](../archive/S255.txt). Can shared variants tell us who copied from whom?
