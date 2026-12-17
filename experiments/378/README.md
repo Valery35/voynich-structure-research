@@ -1,5 +1,7 @@
 # ASTRA 376–378 · f96r
 
+[DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921)
+
 [English](article.en.md) · [Русский](article.md) · [Interactive / Интерактив](https://astra-voynich.burblingblock8.chatgpt.site/378.html) · [Offline / Скачать](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5)
 
 ## Reproduction / Проверка

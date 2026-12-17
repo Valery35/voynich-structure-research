@@ -4,7 +4,7 @@
 
 *ASTRA 1.0 · Исследовательская гипотеза · Beinecke MS 408*　|　[Лицензия MIT](LICENSE) · [Условия для сторонних материалов](NOTICE.md)
 
-[Проверить 82 совпадения из 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [1.0.4 · DOI 10.5281/zenodo.25314620](https://doi.org/10.5281/zenodo.25314620) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
+[Проверить 82 совпадения из 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
 
 ![ASTRA · 600 years of debugging](docs/cover.png)
 

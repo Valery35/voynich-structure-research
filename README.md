@@ -4,7 +4,7 @@
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
-[Check the 82 matches out of 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [1.0.4 · DOI 10.5281/zenodo.25314620](https://doi.org/10.5281/zenodo.25314620) · [All versions](https://doi.org/10.5281/zenodo.25252699)
+[Check the 82 matches out of 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [All versions](https://doi.org/10.5281/zenodo.25252699)
 
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
