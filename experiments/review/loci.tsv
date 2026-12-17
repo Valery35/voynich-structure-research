@@ -1,0 +1,55 @@
+reading	stage	locus	hand	sheet	rule	fragment
+ZL	283	f72r1.9	4	K1	contiguous	otaiin otain
+ZL	283	f78v.31	2	M4	contiguous	otaiin otain
+ZL	283	f86v5.3	2	N1	contiguous	otaiin otain
+ZL	283	f106v.29	3	T4	contiguous	otaiin otain
+ZL	314	f76r.12	2	M2	contiguous	keey dain saiin
+ZL	378	f96r.5	1	Q1	contiguous	qokeol okol
+ZL	378	f100v.17	1	S2	contiguous	qokeol okol
+ZL	378	f96r.6	1	Q1	contiguous	chol cholody
+ZL	378	f100r.26	1	S2	contiguous	chol cholody
+ZL	379	f104v.27	3	T2	contiguous	sheol sheol sheol
+ZL	394	f80r.45	2	M5	contiguous	okain shedy qokan chedy qotain
+ZL	394	f103v.25	3	T1	contiguous	sain olkeeey qokan oteedy qotain
+ZL	418	f80r.30	2	M5	contiguous	qokain shedy okaiin shey
+ZL	418	f82v.22	2	M3	contiguous	qokain chedy qolkshey qotal shey
+ZL	418	f111v.39	3	T6	contiguous	qokain chedy lkeey shey
+ZL	388	f83v.8	2	M2	aiin filter	qokaiin okaiin
+ZL	388	f113r.51	3	T4	aiin filter	qokaiin okaiin
+ZL	388	f80v.3	2	M5	aiin filter	qokaiin otaiin
+ZL	388	f105r.21	3	T3	aiin filter	saiin okaiin
+ZL	388	f76v.33	2	M2	aiin filter	saiin otaiin
+ZL	411	f106r.24 f106r.25	3	T4	an/ain/aiin/aiiin filter	otaiin soraiin qokaiin okain qokain ykarain
+ZL	411	f106r.46 f106r.47	3	T4	an/ain/aiin/aiiin filter	sotchdaiin shodaiin qokaiin qokain okain qokain
+ZL	340	f112v.15	3	T5	opening	pchodain yes
+ZL	340	f112v.20	3	T5	opening	pchoraiin yes
+ZL	340	f112v.27	3	T5	opening	pchodain yes
+ZL	340	f115v.18	3	T2	opening	pchodain no
+ZL	283	f104r.45	3	T2	disagreement	otaiin otaiin
+IT	283	f72r1.9	4	K1	contiguous	otaiin otain
+IT	283	f78v.31	2	M4	contiguous	otaiin otain
+IT	283	f86v5.3	2	N1	contiguous	otaiin otain
+IT	283	f106v.29	3	T4	contiguous	otaiin otain
+IT	314	f76r.12	2	M2	contiguous	keey dain saiin
+IT	378	f96r.5	1	Q1	contiguous	qokeol okol
+IT	378	f100v.17	1	S2	contiguous	qokeol okol
+IT	378	f96r.6	1	Q1	contiguous	chol cholody
+IT	378	f100r.26	1	S2	contiguous	chol cholody
+IT	379	f104v.27	3	T2	contiguous	sheol sheol sheol
+IT	394	f80r.45	2	M5	contiguous	okain shedy qokan chedy qotain
+IT	394	f103v.25	3	T1	contiguous	sain olkeeey qokan oteedy qotain
+IT	418	f80r.30	2	M5	contiguous	qokain shedy okaiin shey
+IT	418	f82v.22	2	M3	contiguous	qokain chedy qolkshey qotal shey
+IT	418	f111v.39	3	T6	contiguous	qokain chedy lkeey shey
+IT	388	f83v.8	2	M2	aiin filter	qokaiin okaiin
+IT	388	f113r.51	3	T4	aiin filter	qokaiin okaiin
+IT	388	f80v.3	2	M5	aiin filter	qokaiin otaiin
+IT	388	f105r.21	3	T3	aiin filter	saiin okaiin
+IT	388	f76v.33	2	M2	aiin filter	saiin otaiin
+IT	411	f106r.24 f106r.25	3	T4	an/ain/aiin/aiiin filter	otaiin soraiin qokaiin okain qokain ykarain
+IT	411	f106r.46 f106r.47	3	T4	an/ain/aiin/aiiin filter	sotchdaiin shodaiin qokaiin qokain okain qokain
+IT	340	f112v.15	3	T5	opening	pchodain yes
+IT	340	f112v.20	3	T5	opening	pchoraiin yes
+IT	340	f112v.27	3	T5	opening	pchodain yes
+IT	340	f115v.18	3	T2	opening	pchodain no
+IT	283	f104r.45	3	T2	disagreement	otaiin otain

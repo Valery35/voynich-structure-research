@@ -2,6 +2,65 @@
 
 [Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md)
 
+<a id="findings"></a>
+
+## Findings through stage 421
+
+**ASTRA’s central hypothesis.** The Voynich manuscript is a working document of its time. We propose that its compilers drew on knowledge available to them and ordinary practices of writing, copying and correction. A specialist reference work and a collection for instruction are two hypotheses about its purpose.
+
+[Yale Library](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript) reports that the materials of MS 408 are consistent with those of fifteenth-century manuscripts. Fifteenth- and sixteenth-century sources provide historical comparisons. Resemblance to a later source does not date an entry. Dating the materials cannot establish what the text says.
+
+**Local patterns recur in transcriptions of MS 408.** They help predict some signs and boundaries, locate similar passages on different folios and identify conditions under which similarities disappear. No reading of numbers, plant properties or recipes has been established.
+
+[Reproduce the analysis](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/review) · [Check the loci](../../experiments/review/loci.tsv) · [Stages 1–264](stages.md) · [Stages 265–283](265-283.md) · [Index 284–421](../../experiments/review/stages.tsv)
+
+Stage numbers record the course of the project. We repeatedly selected and revised rules on the same material. These studies do not constitute independent confirmations. The index marks excerpts from working notes without published calculations.
+
+### Predictive results
+
+**Signs and boundaries.** In the [unspaced test](01-prediction.md), two previous EVA characters predicted 49.4% of next characters in ZL. The marginal baseline reached 12.8%. Longer contexts reached 50.2% across 165,182 positions. Combining six EVA sequences into single units gave 45.3% on the changed alphabet. Transcription conventions contribute to predictability.
+
+A bidirectional model recovered 25,864 of 29,166 boundaries and added 2,648 false positives. F1 was 0.897 versus 0.899 with fixed context. Predicting characters across Currier groups reduced accuracy [in both directions](02-variation.md). Conversely, spacing helped [restore masked signs](spacing.md). Within group B, ZL accuracy rose from 75.04% to 76.35% on the 40,228 positions with a match among 43,339 candidates.
+
+**Scale of dependence.** [Line tests](third.md) found 40 ZL lines where over half the tokens contained `ee`, versus a shuffled mean of 18.4. IT gave 50 versus 20.9. Shuffling also breaks local repetitions. The [grille test](03-grilles.md) did not reliably transfer predicted windows to the reverse of a sheet. [Simulations](04-generation.md) reproduced some features without a message.
+
+**The ey/edy choice, stage 346.** The baseline distinguishes the training hand’s ten most frequent stems and pools the rest. The second model also knows the previous ending of this family in the same continuous stretch of line. Training excludes every sheet represented in the target hand.
+
+|Train → test|Reading|Positions|Stem alone|With previous choice|
+|---|---|---:|---:|---:|
+|2 → 3|ZL|2,734|1,478|1,608|
+|2 → 3|IT|3,017|1,624|1,680|
+|3 → 2|ZL|3,054|1,945|1,832|
+|3 → 2|IT|3,343|2,137|2,037|
+
+The final columns count correct answers. At a 0.5 threshold, accuracy improves in one direction only. Mean logarithmic loss improves in all four comparisons. [Data](../../experiments/review/manual.tsv) · [Recalculation](../../experiments/review/memory.py). Repeated phrases could produce this dependence. We cannot distinguish a scribe’s memory from document structure.
+
+### Links between text and drawings
+
+**Labels.** On f72r1.9 hand 4 wrote `otaiin otain` by a zodiac figure. Both transcriptions show the same ordered pair on f78v.31 and f86v5.3 in hand 2 and f106v.29 in hand 3. On f104r.45 IT gives this pair while ZL gives `otaiin otaiin`. We exclude that example.
+
+[Matching sets of at least three forms](../../results/265-283/280-tests.tsv) across 58 label series and 652 paragraphs yielded ten cross-hand links versus a shuffled mean of 11.95. In 248 paragraphs of Quire 20 we found [no exact matches for 18 single-token vessel labels](../../results/265-283/282-vessels.tsv). These data do not establish intentional references.
+
+**Paragraph openings.** All three openings beginning with `pcho` on [f112v](../../experiments/340/report.en.md) include a separate `olkeedy` on lines 15, 20 and 27. It is absent from f115v.18. Outside sheet T5 there were zero hits in 30 such openings in ZL and 34 in IT. We require an entire first token in lowercase EVA letters. Including three additional comma cases in ZL leaves the hit count unchanged.
+
+**Label catalogue.** Of [30 selected forms](../../experiments/378/catalog.tsv), 28 occur in Quire 20. The pair `qokeol okol` on f96r.5 recurs on f100v.17, while `chol cholody` on f96r.6 recurs on f100r.26. On f104v.27 `sheol` occurs three times consecutively. These matches identify locations to compare. They do not identify a plant or product.
+
+### What can be counted
+
+Indices 1–4 stand for `an / ain / aiin / aiiin` in an order chosen by the investigators. The [locus table](../../experiments/review/loci.tsv) specifies the selection rule for each example.
+
+- **Contiguous forms.** Both readings show `keey dain saiin` on f76r.12. On f80r.30, f82v.22 and f111v.39, `qokain` precedes `shedy` or `chedy`, then one or two tokens and `shey`. The middle varies among `okaiin`, `qolkshey qotal` and `lkeey`. A common referent remains unverified.
+- **Filtering by ending.** Five lines by two hands contain all four combinations of `qokaiin/saiin` with `okaiin/otaiin` after removing other endings. On f105r.21 three tokens intervene between `saiin` and `okaiin`.
+- **Replacing forms with indices.** On f106r.24–25 and 46–47 we obtain 3 3 3 2 2 2. After `qokaiin`, the order of `okain` and `qokain` reverses. Matching ending lengths do not establish equal doses or arithmetic operations.
+
+### Simulating errors
+
+[Study 275](../../results/265-283/275-simulation.tsv) used 5,000 simulations per scenario. With 25% independent slips, both splits correctly identified the original scheme in 95.24% of runs. With one fixed substitution out of four in each of three copies, 24.91% of symbols changed and success fell to 53.02%. These rates describe a model. Historical error rates remain unknown.
+
+### Scope of external verification
+
+Use a fixed commit and identify the transcription versions. The [protocol](../../experiments/review/README.md) distinguishes reconstruction from source files, checks on supplied tables and verification of selected passages. Reproducing selected examples does not measure the probability of discovering them in a manuscript-wide search. Prospective tests require advance specification of the sample, alternative model and success criterion.
+
 ## Results and limitations
 
 The analysis uses two transcriptions of Beinecke MS 408. Agreement between IT and ZL helps identify stable readings. Both transcribe the same manuscript.
@@ -44,9 +103,19 @@ Both could be true. They call for separate tests. For the first, we looked for r
 
 The identity of a possible patron and the existence of shared working tables remain unknown.
 
-## The ASTRA principle
+<a id="principle"></a>
 
-**Before attributing extraordinary intellectual powers to the makers of the manuscript, we should first explore how far ordinary fifteenth-century working practices can account for what we see.**
+## The ASTRA principle and human factors
+
+**Working heuristic.** ASTRA adapts Hanlon’s razor to manuscript analysis. The familiar formulation concerns the attribution of malice. Our version addresses the risk of interpreting a persistent error as a deliberate complication of the notation.
+
+**For equal predictive accuracy, we prefer the explanation requiring fewer assumptions.** Before adding an encoding rule, we test whether an ambiguous exemplar, differences in training or a copying error could produce the same effect.
+
+This is our application of [Ockham’s principle of parsimony](https://plato.stanford.edu/entries/simplicity/). In simulation 275, a single incorrectly copied table entry altered a whole series of records. A systematic deviation is compatible with a single error in an exemplar. The simulation cannot establish the skills of the scribes of MS 408.
+
+We compare explanations against cases that could contradict them. For example, f115v.18 refutes the universal claim that every paragraph opening beginning with pcho contains olkeedy on that line. The local observation on f112v stands.
+
+An independent, reproducible reading of new folios that precisely described a later technology would challenge the proposed historical limits. That would require checking the date of the writing, possible additions and ambiguities in the reading.
 
 Start at the scribe’s desk. What can he see as he writes the next sign? Where does he keep an intermediate result? How does he find his place in the exemplar after a line break? [The single-pass experiment](../archive/S145.txt) shows how to turn such questions into constraints on a model.
 
@@ -82,14 +151,7 @@ The stem s occurs twice, first with two i signs and then with one. This can be c
 
 These experiments show how structure can survive loss and how a generator can produce similar patterns. Whether the manuscript had recoverable source text remains open. Its language, sign meanings and historical production method remain unidentified. The stages are related and test leaves were reused.
 
-## Who sold the manuscript to whom?
-
-*An imaginary scene at the court of Rudolf II*
-
-“Sir, this book is impossible to read!”<br>
-“Precisely why, Your Imperial Majesty, it costs six hundred ducats.”
-
-On stage, all it takes to identify the book is a pointing finger. In the archives we are still looking for the equivalent of that gesture.
+## Provenance and limits of attribution
 
 ### Two sums and a small barrel
 

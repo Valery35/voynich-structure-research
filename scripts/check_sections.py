@@ -23,7 +23,7 @@ for lang,suffix,home in [('ru','.ru','ru'),('en','','index')]:
             anchor=note.split("matteo"+suffix+".html#")[1].split(")")[0]
             assert 'id="'+anchor+'"' in read('docs/matteo'+suffix+'.html')
             text=text.replace('matteo'+suffix+'.html#'+anchor,'')
-        assert not re.search(r'перфокарт|punched cards|600 years of debugging|допрошен|interrogated and executed|Пасхе|by Easter|Matteo|Bartolomeo|Пишем за еду|stories/contract',text,re.I),p
+        assert not re.search(r'Воображаемая сцена|An imaginary scene|перфокарт|punched cards|600 years of debugging|допрошен|interrogated and executed|Пасхе|by Easter|Matteo|Bartolomeo|Пишем за еду|stories/contract',text,re.I),p
     for p in [story,f'README{suffix}.md',f'research/{lang}/astra-1.md']:
         for link in re.findall(r'\]\(([^)#]+)',read(p)):
             if ':' not in link:assert (base/p).parent.joinpath(link).exists(),(p,link)

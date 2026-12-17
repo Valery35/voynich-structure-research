@@ -4,6 +4,8 @@
 
 **[Research report](research/en/astra-1.md)** · [Essays and fiction](stories/README.md)
 
+[External verification](experiments/review/README.md) · [IT and ZL loci](experiments/review/loci.tsv) · [Journal 284–421](experiments/review/stages.tsv)
+
 ASTRA studies variation in the Voynich manuscript across scribal hands, sheets and transcriptions. The analysis identifies recurring forms. Their meanings and numerical values remain unknown.
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)

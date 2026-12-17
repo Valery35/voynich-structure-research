@@ -2,6 +2,76 @@
 <title>Structural analysis of the Voynich manuscript · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="A workshop hypothesis, 264 research stages and the two words we missed on folio 17v."><meta property="og:title" content="Structural analysis of the Voynich manuscript · ASTRA"><meta property="og:description" content="A workshop hypothesis, 264 research stages and the two words we missed on folio 17v."><meta property="og:image" content="https://astra-voynich.burblingblock8.chatgpt.site/herb.svg"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="ru" href="report.ru.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="report.html" aria-current=page>Report</a><a href="archive.html" >Research</a><a href="literature.html" >Essays & fiction</a></nav><div class="langs"><a aria-current=page href="report.html">EN</a> / <a  href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
 <main><article><div class="eyebrow">ASTRA / Report</div><h1>ASTRA · Structural analysis of the Voynich manuscript</h1><p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/ru/astra-1.md">Русский</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/stages.md">Results of all 264 stages</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/264/README.md">Reproduction</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Authorship</a></p>
+<p><a id="findings"></a></p>
+<h2 id="findings-through-stage-421">Findings through stage 421</h2>
+<p><strong>ASTRA’s central hypothesis.</strong> The Voynich manuscript is a working document of its time. We propose that its compilers drew on knowledge available to them and ordinary practices of writing, copying and correction. A specialist reference work and a collection for instruction are two hypotheses about its purpose.</p>
+<p><a href="https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript">Yale Library</a> reports that the materials of MS 408 are consistent with those of fifteenth-century manuscripts. Fifteenth- and sixteenth-century sources provide historical comparisons. Resemblance to a later source does not date an entry. Dating the materials cannot establish what the text says.</p>
+<p><strong>Local patterns recur in transcriptions of MS 408.</strong> They help predict some signs and boundaries, locate similar passages on different folios and identify conditions under which similarities disappear. No reading of numbers, plant properties or recipes has been established.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/review">Reproduce the analysis</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/loci.tsv">Check the loci</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/stages.md">Stages 1–264</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/265-283.md">Stages 265–283</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/stages.tsv">Index 284–421</a></p>
+<p>Stage numbers record the course of the project. We repeatedly selected and revised rules on the same material. These studies do not constitute independent confirmations. The index marks excerpts from working notes without published calculations.</p>
+<h3 id="predictive-results">Predictive results</h3>
+<p><strong>Signs and boundaries.</strong> In the <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md">unspaced test</a>, two previous EVA characters predicted 49.4% of next characters in ZL. The marginal baseline reached 12.8%. Longer contexts reached 50.2% across 165,182 positions. Combining six EVA sequences into single units gave 45.3% on the changed alphabet. Transcription conventions contribute to predictability.</p>
+<p>A bidirectional model recovered 25,864 of 29,166 boundaries and added 2,648 false positives. F1 was 0.897 versus 0.899 with fixed context. Predicting characters across Currier groups reduced accuracy <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/02-variation.md">in both directions</a>. Conversely, spacing helped <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/spacing.md">restore masked signs</a>. Within group B, ZL accuracy rose from 75.04% to 76.35% on the 40,228 positions with a match among 43,339 candidates.</p>
+<p><strong>Scale of dependence.</strong> <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/third.md">Line tests</a> found 40 ZL lines where over half the tokens contained <code>ee</code>, versus a shuffled mean of 18.4. IT gave 50 versus 20.9. Shuffling also breaks local repetitions. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/03-grilles.md">grille test</a> did not reliably transfer predicted windows to the reverse of a sheet. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/04-generation.md">Simulations</a> reproduced some features without a message.</p>
+<p><strong>The ey/edy choice, stage 346.</strong> The baseline distinguishes the training hand’s ten most frequent stems and pools the rest. The second model also knows the previous ending of this family in the same continuous stretch of line. Training excludes every sheet represented in the target hand.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Train → test</th>
+<th>Reading</th>
+<th style="text-align: right;">Positions</th>
+<th style="text-align: right;">Stem alone</th>
+<th style="text-align: right;">With previous choice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 → 3</td>
+<td>ZL</td>
+<td style="text-align: right;">2,734</td>
+<td style="text-align: right;">1,478</td>
+<td style="text-align: right;">1,608</td>
+</tr>
+<tr class="even">
+<td>2 → 3</td>
+<td>IT</td>
+<td style="text-align: right;">3,017</td>
+<td style="text-align: right;">1,624</td>
+<td style="text-align: right;">1,680</td>
+</tr>
+<tr class="odd">
+<td>3 → 2</td>
+<td>ZL</td>
+<td style="text-align: right;">3,054</td>
+<td style="text-align: right;">1,945</td>
+<td style="text-align: right;">1,832</td>
+</tr>
+<tr class="even">
+<td>3 → 2</td>
+<td>IT</td>
+<td style="text-align: right;">3,343</td>
+<td style="text-align: right;">2,137</td>
+<td style="text-align: right;">2,037</td>
+</tr>
+</tbody>
+</table>
+<p>The final columns count correct answers. At a 0.5 threshold, accuracy improves in one direction only. Mean logarithmic loss improves in all four comparisons. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/manual.tsv">Data</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/memory.py">Recalculation</a>. Repeated phrases could produce this dependence. We cannot distinguish a scribe’s memory from document structure.</p>
+<h3 id="links-between-text-and-drawings">Links between text and drawings</h3>
+<p><strong>Labels.</strong> On f72r1.9 hand 4 wrote <code>otaiin otain</code> by a zodiac figure. Both transcriptions show the same ordered pair on f78v.31 and f86v5.3 in hand 2 and f106v.29 in hand 3. On f104r.45 IT gives this pair while ZL gives <code>otaiin otaiin</code>. We exclude that example.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/280-tests.tsv">Matching sets of at least three forms</a> across 58 label series and 652 paragraphs yielded ten cross-hand links versus a shuffled mean of 11.95. In 248 paragraphs of Quire 20 we found <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/282-vessels.tsv">no exact matches for 18 single-token vessel labels</a>. These data do not establish intentional references.</p>
+<p><strong>Paragraph openings.</strong> All three openings beginning with <code>pcho</code> on <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/340/report.en.md">f112v</a> include a separate <code>olkeedy</code> on lines 15, 20 and 27. It is absent from f115v.18. Outside sheet T5 there were zero hits in 30 such openings in ZL and 34 in IT. We require an entire first token in lowercase EVA letters. Including three additional comma cases in ZL leaves the hit count unchanged.</p>
+<p><strong>Label catalogue.</strong> Of <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/catalog.tsv">30 selected forms</a>, 28 occur in Quire 20. The pair <code>qokeol okol</code> on f96r.5 recurs on f100v.17, while <code>chol cholody</code> on f96r.6 recurs on f100r.26. On f104v.27 <code>sheol</code> occurs three times consecutively. These matches identify locations to compare. They do not identify a plant or product.</p>
+<h3 id="what-can-be-counted">What can be counted</h3>
+<p>Indices 1–4 stand for <code>an / ain / aiin / aiiin</code> in an order chosen by the investigators. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/loci.tsv">locus table</a> specifies the selection rule for each example.</p>
+<ul>
+<li><strong>Contiguous forms.</strong> Both readings show <code>keey dain saiin</code> on f76r.12. On f80r.30, f82v.22 and f111v.39, <code>qokain</code> precedes <code>shedy</code> or <code>chedy</code>, then one or two tokens and <code>shey</code>. The middle varies among <code>okaiin</code>, <code>qolkshey qotal</code> and <code>lkeey</code>. A common referent remains unverified.</li>
+<li><strong>Filtering by ending.</strong> Five lines by two hands contain all four combinations of <code>qokaiin/saiin</code> with <code>okaiin/otaiin</code> after removing other endings. On f105r.21 three tokens intervene between <code>saiin</code> and <code>okaiin</code>.</li>
+<li><strong>Replacing forms with indices.</strong> On f106r.24–25 and 46–47 we obtain 3 3 3 2 2 2. After <code>qokaiin</code>, the order of <code>okain</code> and <code>qokain</code> reverses. Matching ending lengths do not establish equal doses or arithmetic operations.</li>
+</ul>
+<h3 id="simulating-errors">Simulating errors</h3>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/275-simulation.tsv">Study 275</a> used 5,000 simulations per scenario. With 25% independent slips, both splits correctly identified the original scheme in 95.24% of runs. With one fixed substitution out of four in each of three copies, 24.91% of symbols changed and success fell to 53.02%. These rates describe a model. Historical error rates remain unknown.</p>
+<h3 id="scope-of-external-verification">Scope of external verification</h3>
+<p>Use a fixed commit and identify the transcription versions. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/README.md">protocol</a> distinguishes reconstruction from source files, checks on supplied tables and verification of selected passages. Reproducing selected examples does not measure the probability of discovering them in a manuscript-wide search. Prospective tests require advance specification of the sample, alternative model and success criterion.</p>
 <h2 id="results-and-limitations">Results and limitations</h2>
 <p>The analysis uses two transcriptions of Beinecke MS 408. Agreement between IT and ZL helps identify stable readings. Both transcribe the same manuscript.</p>
 <h3 id="recurrent-forms-on-f80r-and-f103v">Recurrent forms on f80r and f103v</h3>
@@ -44,8 +114,13 @@
 </ul>
 <p>Both could be true. They call for separate tests. For the first, we looked for recurring <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S257.txt">problem-and-solution patterns</a> and <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S256.txt">numerical regularities</a>. For the second, we asked whether <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S254.txt">one of the five hands stood out as an instructor’s</a>. Our strict problem template matched no more often than expected when shuffling words within paragraphs. We found neither a stable arithmetic key nor a hand we could confidently assign to an instructor. Both educational hypotheses remain open.</p>
 <p>The identity of a possible patron and the existence of shared working tables remain unknown.</p>
-<h2 id="the-astra-principle">The ASTRA principle</h2>
-<p><strong>Before attributing extraordinary intellectual powers to the makers of the manuscript, we should first explore how far ordinary fifteenth-century working practices can account for what we see.</strong></p>
+<p><a id="principle"></a></p>
+<h2 id="the-astra-principle-and-human-factors">The ASTRA principle and human factors</h2>
+<p><strong>Working heuristic.</strong> ASTRA adapts Hanlon’s razor to manuscript analysis. The familiar formulation concerns the attribution of malice. Our version addresses the risk of interpreting a persistent error as a deliberate complication of the notation.</p>
+<p><strong>For equal predictive accuracy, we prefer the explanation requiring fewer assumptions.</strong> Before adding an encoding rule, we test whether an ambiguous exemplar, differences in training or a copying error could produce the same effect.</p>
+<p>This is our application of <a href="https://plato.stanford.edu/entries/simplicity/">Ockham’s principle of parsimony</a>. In simulation 275, a single incorrectly copied table entry altered a whole series of records. A systematic deviation is compatible with a single error in an exemplar. The simulation cannot establish the skills of the scribes of MS 408.</p>
+<p>We compare explanations against cases that could contradict them. For example, f115v.18 refutes the universal claim that every paragraph opening beginning with pcho contains olkeedy on that line. The local observation on f112v stands.</p>
+<p>An independent, reproducible reading of new folios that precisely described a later technology would challenge the proposed historical limits. That would require checking the date of the writing, possible additions and ambiguities in the reading.</p>
 <p>Start at the scribe’s desk. What can he see as he writes the next sign? Where does he keep an intermediate result? How does he find his place in the exemplar after a line break? <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S145.txt">The single-pass experiment</a> shows how to turn such questions into constraints on a model.</p>
 <p><strong>Which observation calls for a more complex model?</strong> If a simple rule reproduces a pattern, that pattern alone cannot justify an elaborate cipher. The same test applies to our own hypothesis. Inventing a fresh scribal error for every exception adds complexity too.</p>
 <p>Before testing, specify the rules, a measurable prediction and a criterion for success. For example, predict the number of <code>i</code> signs in an ending from the part of the line already written. Test both models on the same fresh bifolios, keeping each entire sheet out of rule selection. An extra rule should consistently improve predictions. The workshop serves as a baseline for comparison. Even a successful prediction cannot by itself establish how the manuscript was made.</p>
@@ -116,10 +191,7 @@
 <li><strong>Correcting our own error.</strong> All 82 ZL pairs on f17v agreed because requiring a left neighbor excluded both counterexamples at line starts. Controlling for position removed the excess. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S261.txt">Stage 261 review</a></li>
 </ul>
 <p>These experiments show how structure can survive loss and how a generator can produce similar patterns. Whether the manuscript had recoverable source text remains open. Its language, sign meanings and historical production method remain unidentified. The stages are related and test leaves were reused.</p>
-<h2 id="who-sold-the-manuscript-to-whom">Who sold the manuscript to whom?</h2>
-<p><em>An imaginary scene at the court of Rudolf II</em></p>
-<p>“Sir, this book is impossible to read!”<br> “Precisely why, Your Imperial Majesty, it costs six hundred ducats.”</p>
-<p>On stage, all it takes to identify the book is a pointing finger. In the archives we are still looking for the equivalent of that gesture.</p>
+<h2 id="provenance-and-limits-of-attribution">Provenance and limits of attribution</h2>
 <h3 id="two-sums-and-a-small-barrel">Two sums and a small barrel</h3>
 <p>In <a href="https://www.voynich.nu/letters.html#mm65">a letter to Athanasius Kircher</a>, Jan Marek Marci recounted what Raphael Mnishovsky had told him. Emperor Rudolf II had owned the manuscript and given <strong>600 ducats</strong> to the person who brought it to him. Marci did not name the bearer. He also mentioned an attribution to Roger Bacon, on which he reserved judgment.</p>
 <p><a href="https://ceur-ws.org/Vol-3313/paper16.pdf">Stefan Guzy</a> followed a second trail through financial records. In 1599 Karl Widemann, a physician in Augsburg, sold Rudolf II a collection of books for <strong>600 Rhenish gulden</strong>. Zacharias Geizkofler helped arrange the transaction. An <a href="https://www.voynich.nu/sources.html#wide">entry dated 25 February 1600</a> concerning shipping expenses mentions “a small barrel of all manner of curious books.”</p>

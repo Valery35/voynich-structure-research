@@ -225,9 +225,15 @@ Both possibilities remain open. What I like is the question they leave us with.
 
 **We’re trying to decipher a medieval document whose makers may still have been learning how to write it.**
 
-## The ASTRA principle
+## Hanlon’s razor, as adapted by ASTRA
 
-**Genius requires proof. The human factor is our control experiment.**
+My guess is simple. This is an ordinary working document of its time. I would start with what people knew in the fifteenth and sixteenth centuries and what they could do with pen and ink.
+
+I left extraterrestrials off the workshop payroll. So far we have managed to fill every vacancy locally.
+
+I would hang Hanlon’s razor above the scribe’s desk. We wrote our own inscription for the workshop.
+
+**Never credit a master cryptographer with what an apprentice scribe could manage by mistake.**
 
 Suppose two scribes add an extra stroke in exactly the same place. You say it switches the cipher. I say they shared a badly copied table.
 
@@ -274,6 +280,49 @@ I’d dearly love to sit the emperor down opposite the dealer.
 
 On stage, a pointing finger identifies the book. We’ve yet to find the equivalent of that gesture in the archives. The currencies differ, the price covers the entire collection and our book has yet to be placed inside the barrel.
 
+## What can we read while we wait for the dictionary?
+
+Suppose I bring you a book and ask you to put the spaces back. I forgot the dictionary, but I did leave you a few pages with the answers.
+
+Using examples from other sheets, we restored 25,864 of 29,166 spaces. We also supplied 2,648 extras. An examiner marking each space separately might be impressed. Insist on a perfect copy of an entire passage of twenty signs or more and only 29.1% pass.
+
+It works the other way round, too. Show us a space and we can sometimes guess the missing character more accurately. So far we have learnt to agree with the person who transcribed the manuscript into modern notation.
+
+I had another question. If a scribe has just chosen one of two endings, is that choice worth remembering? Applying the second hand’s rule to the third hand’s work gave us 1,608 correct answers instead of 1,478 in one transcription. We swapped their roles and got 1,832 instead of 1,945. The other transcription showed the same reversal. I would hesitate to appoint a teacher on the strength of those marks.
+
+### Where to look next
+
+A figure on a zodiac wheel has the label `otaiin otain`. The same two words turn up in the same order in the work of two other hands. If I were indexing the book, I would already have four references for one entry. I still have no idea what to put under “Subject”.
+
+We made a catalogue of 30 labels. Quire 20 yielded 28 of them. Yet none of 18 single-word vessel labels appeared in exactly the same form in the 248 paragraphs we checked there. It is remarkably easy to mistake a good index for a dictionary.
+
+Two successive lines on f96r send us to the same leaf. For `qokeol okol` go to the back of f100. For `chol cholody` turn it over again. We can check both matches without a translation. Whether the author wanted us to turn that leaf is another question.
+
+Three paragraphs on f112v begin with `pcho`. Each opening line contains `olkeedy`. I was ready to use this as a way to locate entries. Outside that sheet it never worked once.
+
+### Where the six digits came from
+
+On f106r we get the same sequence twice.
+
+**3 3 3 2 2 2**
+
+A good moment to ask who put the numbers there. We did. We kept words with four particular endings and replaced the endings with indices. Some words disappeared in the process. What we can point to is the reversal of the next two fields after `qokaiin` in the two sequences.
+
+On f80r and f103v we could leave every word in place.
+
+|Folio|First five tokens|
+|---|---|
+|f80r.45|okain shedy **qokan** chedy **qotain**|
+|f103v.25|sain olkeeey **qokan** oteedy **qotain**|
+
+We hid the known ending of the last word in the second line. Four examples from another hand suggested `qotain`. All four came from one sheet. Going the other way gave us a one-all draw. Insist on an exact `qokan` on the left and we run out of examples altogether.
+
+In 19 of Avicenna’s 20 explicit descriptions of cold and dry remedies, the second grade was higher. That looked promising. But among 42 transitions from the first grade to the second, 22 remedies were hot and dry and only 18 cold and dry. Shuffling the manuscript markers usually gave us a table of qualities at least as convincing as our own.
+
+One more thing emerged when we simulated three copies of a set of instructions. With nearly the same fraction of altered symbols, we identified the original scheme in both samples about 95 times out of a hundred with random slips and 53 times with a systematic substitution. That is why a single table takes up so much room in this story. We have yet to find the table itself.
+
+[Check the lines, tests and counterexamples](https://astra-voynich.burblingblock8.chatgpt.site/report.html#findings)
+
 ## So why bother?
 
 Give someone who works with geographic information systems two old maps. Cover up the place names. They can still check where the road crosses the river, which bank the village stands on and whether somebody copying the map has moved the bridge half a kilometre downstream.
@@ -282,7 +331,7 @@ That’s the sense in which I don’t need to read the manuscript. I want to fin
 
 On leaf 76r, lines 53 and 55, we find `saiin` and `sain`. We can record the addresses, the shared part, the one-mark difference and the neighbours. If we’ve understood how an entry works, where else should a pair like that turn up? So far, matching the distance between lines has made the excess of repeated stems with different counts disappear in the test sample. We’ve reused test leaves, too. The next convincing trial will need a prediction written down in advance and fresh material set aside to test it.
 
-Our project has 264 stages. We caught ourselves out in one of them. I doubt we caught ourselves every time we should have.
+Our first report covered 264 stages. The journal now reaches stage 421. We caught ourselves out in one of them. I doubt we caught ourselves every time we should have.
 
 If somebody really does read the manuscript tomorrow and it says “take two leaves of mint”, I’ll be delighted. Particularly if there’s a note in the margin in another hand.
 
