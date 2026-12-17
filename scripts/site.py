@@ -71,6 +71,12 @@ for ru in [False,True]:
  assert total==max(late)
  idea,guide,example=overview(lang,home,file)
  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
+<div class="film-links" role="group" aria-label="{tr('Watch the short film','Смотреть короткометражный фильм')}">
+<img src="film/{lang.upper()}.jpg" width="86" height="56" alt="">
+<div><strong>{tr('A medieval startup','Средневековый стартап')}</strong><small>{tr('Short comedy','Короткометражная комедия')} · 1:18</small></div>
+<a href="{file('literature')}#film" hreflang="{lang}"><span aria-hidden="true">▶</span> {tr('English','Русский')}</a>
+<a href="{file('literature',True)}#film" hreflang="{tr('ru','en')}" lang="{tr('ru','en')}"><span aria-hidden="true">▶</span> {tr('Русский','English')}</a>
+</div>
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
 <p>{idea}</p>

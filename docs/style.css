@@ -127,3 +127,20 @@ header nav{flex-wrap:wrap}
 .guide .eyebrow{padding-right:26px}
 header nav{gap:7px;font-size:13px}
 }
+
+.film-links{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);line-height:1.25}
+.film-links img{object-fit:cover;object-position:50% 20%;border-radius:4px}
+.film-links div{margin-right:auto}
+.film-links strong{font:600 26px/1.1 var(--serif)}
+.film-links small{display:block;font-size:14px;margin-top:3px}
+.film-links a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:9px 18px;font-size:15px;font-weight:600;color:var(--red);border:1px solid var(--red);border-radius:4px}
+.film-links a span{font-size:12px}
+.film-links a:first-of-type,.film-links a:hover,.film-links a:focus-visible{background:var(--red);color:var(--paper)}
+.film-links a:first-of-type:is(:hover,:focus-visible){background:var(--ink);border-color:var(--ink)}
+@media(max-width:700px){
+.film-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+.film-links img{position:absolute;top:14px;left:0;width:58px;height:48px}
+.film-links div{grid-column:1/-1;padding-left:68px;min-height:48px}
+.film-links strong{font-size:22px}
+.film-links small{font-size:13px}
+}
