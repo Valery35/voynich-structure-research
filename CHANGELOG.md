@@ -1,5 +1,13 @@
 # Change log · История версий
 
+## 1.0.4 · ASTRA 340 · f112v
+
+Three stars on f112v. All three paragraph openings beginning with `pcho` contain `olkeedy`. The pattern fails on f115v. Compare the scans and rerun the test in two transcriptions.
+
+Три звезды на f112v. Во всех трех начальных строках абзацев на `pcho` есть `olkeedy`. На f115v правило дает сбой. Сверьте сканы и повторите проверку по двум транскрипциям.
+
+[English](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/340/report.en.md) · [Русский](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/340/report.md) · [Code / Код](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/340)
+
 ## 1.0.3 · The ASTRA principle / Принцип ASTRA
 
 - [Two teaching hypotheses](research/en/astra-1.md) · [Две учебные гипотезы](research/ru/astra-1.md)

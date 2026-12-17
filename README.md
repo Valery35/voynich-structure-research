@@ -16,6 +16,10 @@ And punched cards hadn’t even been invented yet.
 
 *ASTRA. 600 years of debugging.*
 
+## [ASTRA 340 · Three stars on f112v](experiments/340/report.en.md)
+
+Three stars on f112v. All three paragraph openings beginning with `pcho` contain `olkeedy`. The pattern fails on f115v. Compare the scans and rerun the test in two transcriptions.
+
 ## [Stages 265–283 · How a Voynich entry is put together](research/en/265-283.md)
 
 The label `otaiin otain` recurs in the writing of two other hands. We follow it from a zodiac ring to Quire 20, test two numerical scales and model an error a scribe can repeat without a single slip.
