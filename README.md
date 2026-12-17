@@ -15,7 +15,7 @@ What stays the same when the scribe changes? On f80r.45 and f103v.25, `qokan` oc
 
 [Instructions](experiments/review/README.md) · [IT and ZL lines](experiments/review/loci.tsv) · [Audit of 82 pairs](experiments/261/README.md) · [Data and methods](data/README.md)
 
-Stages [1–264](research/en/stages.md) · [265–283](research/en/265-283.md) · [284–421](experiments/review/stages.tsv)
+**[Search stages 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.html)** · [1–264](research/en/stages.md) · [265–283](research/en/265-283.md) · [284–421](experiments/review/stages.tsv)
 
 [Credits](AUTHORS.md) · [MIT](LICENSE) · [Third-party materials](NOTICE.md) · [Zenodo versions](https://doi.org/10.5281/zenodo.25252699)
 

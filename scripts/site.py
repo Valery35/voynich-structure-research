@@ -1,6 +1,6 @@
 """Rebuild both static editions from the checked-in bilingual research and fiction."""
 from pathlib import Path
-import os,subprocess,re,html
+import csv,os,subprocess,re,html
 os.chdir(Path(__file__).resolve().parents[1])
 base='https://github.com/Valery35/voynich-structure-research'
 home='https://astra-voynich.burblingblock8.chatgpt.site/'
@@ -33,24 +33,45 @@ for ru in [False,True]:
    legacy="""<script>if(['#en','#ru'].includes(location.hash))location.replace('https://astra-voynich.burblingblock8.chatgpt.site/essay.html'+location.hash)</script>"""
    out=out.replace('</head>',legacy+'</head>')
   Path('docs/'+file(i)).write_text(out)
+ src=Path('research/'+lang+'/stages.md').read_text()
+ items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
+ rows=[]
+ def entry(n,path,title,note=''):
+  assert Path(path).is_file(),path
+  assert int(n)==len(rows)+1,n
+  text=html.escape(title)
+  if note and note!='-':
+   text+=f'<small lang="ru">{tr("Archive note (RU)","Архивная заметка")} · {html.escape(note)}</small>'
+  rows.append(f'<a id="s{int(n)}" class="row" href="{base}/blob/main/{path}"><b>{int(n):03}</b><span>{text}</span>→</a>')
+ for n,url,title in items:
+  entry(n,os.path.normpath("research/"+lang+"/"+url),title)
+ with open('scripts/late-titles.tsv') as titles:
+  late={int(n):names for n,*names in csv.reader(titles,delimiter='\t')}
+ for n in range(265,284):
+  title=late[n][0 if ru else 1]
+  path=re.search(r'\['+str(n)+r'\]\(../../(results/265-283/[^)]+)\)',Path('research/'+lang+'/265-283.md').read_text())[1]
+  entry(n,path,title)
+ ledger='experiments/review/stages.tsv'
+ with open(ledger) as f:
+  for n,title,scope,path,note in list(csv.reader(f,delimiter='\t'))[1:]:
+   entry(n,ledger if path=='-' else path,tr(late[int(n)][0],title),note)
+ total=len(rows)
+ assert total==max(late)
  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
 <p>{tr('What stays the same when the scribe changes? Compare two lines, count the strokes and test a prediction on a new folio in four interactive examples.','Что сохраняется при смене писца? В четырех интерактивных опытах сравните строки, сосчитайте черты и проверьте прогноз на другом листе.')}</p>
 <div class="actions"><a class="button" href="{file('logic')}">{tr('The Logic of the Manuscript','Логика манускрипта')} <span>→</span></a><a class="textlink" href="{file('report')}">{tr('Research report','Научный отчет')} →</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
-<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('logic',4,tr('Interactive examples','Опыта')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
+<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
 {Path('scripts/highlights.'+lang+'.html').read_text()}
 <section class="case" id="folio"><div><div class="eyebrow">ASTRA 261 &nbsp; / &nbsp; f17v</div><h2>{tr('The two words we missed','Два слова, которые мы пропустили')}</h2>
 <p>{tr('Every pair had the same count of i signs. Our rule required a word on the left. What happens when we include the two line starters, qoain and dain?','Во всех парах совпало число знаков i. По нашему правилу слева должно было стоять слово. Что изменится, если вернуть два слова в начале строк, qoain и dain?')}</p>
 <a class="textlink" href="{base}/blob/main/research/archive/S261.txt">{tr('Read the audit (RU)','Разбор ошибки')} →</a></div>
 <div class="demo"><div class="eyebrow">ZL &nbsp; · &nbsp; {tr('Matching pairs','Совпадения в парах')}</div><output aria-live="polite">82 / 82</output><div class="meter"></div><label><input id="toggle" type="checkbox">{tr('Include line starts','Учесть начало строк')}</label>
 <small>{tr('Switch between two published counts. Pairs share words. No numerical meaning has been established.','Переключатель показывает два опубликованных подсчёта. Пары имеют общие слова. Числовой смысл знаков не установлен.')}</small></div></section>
-<section class="tools"><h2>{tr('Open the research notebook','Исследовательский журнал')}</h2><p>{tr('ASTRA tests how a shared set of instructions could produce variations across scribes. No translation has been verified.','ASTRA проверяет, как общая инструкция могла привести к разным написаниям у писцов. Подтверждённого перевода пока нет.')}</p><div class="actions"><a class="button" href="{file('archive')}">{tr('Search 264 stages','Поиск по 264 этапам')} →</a><a class="textlink" href="{base}/tree/main/experiments/264">{tr('Build the atlas & database','Собрать атлас и базу')} →</a></div></section>""")
- src=Path('research/'+lang+'/stages.md').read_text()
- items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
- assert len(items)==264
- render('archive',links['archive'],f"""<article class="archive"><div class="eyebrow">ASTRA 1.0 / 001–264</div><h1>{tr('Research index','Реестр исследований')}</h1><p>{tr('Search summaries by keyword or stage number. Each result links to a Russian research note.','Поиск по номеру этапа или словам в выводах. Каждая строка открывает архивный отчёт.')}</p><div class="search"><input type="search" aria-label="{tr('Search','Поиск')}" placeholder="{tr('Try 261, aiin, line…','Например, 261, aiin, строка…')}"><output aria-live="polite">264 / 264</output></div>"""+''.join(f'<a class="row" href="{base}/blob/main/{os.path.normpath("research/"+lang+"/"+url)}"><b>{int(n):03}</b><span>{html.escape(s)}</span>→</a>' for n,url,s in items)+'</article>')
+<section class="tools"><h2>{tr('Open the research notebook','Исследовательский журнал')}</h2><p>{tr('ASTRA tests how a shared set of instructions could produce variations across scribes. No translation has been verified.','ASTRA проверяет, как общая инструкция могла привести к разным написаниям у писцов. Подтверждённого перевода пока нет.')}</p><div class="actions"><a class="button" href="{file('archive')}">{tr(f'Search stages 1–{total}',f'Поиск по этапам 1–{total}')} →</a><a class="textlink" href="{base}/tree/main/experiments/264">{tr('Build the atlas & database','Собрать атлас и базу')} →</a></div></section>""")
+ render('archive',links['archive'],f"""<article class="archive"><div class="eyebrow">ASTRA / 001–{total}</div><h1>{tr('Research index','Реестр исследований')}</h1><p>{tr('Search by stage number or keyword. Stages 1–264 link to Russian reports, 265–283 to tables. From 284 onward, links open supporting materials or the journal for entries preserved as Russian archival notes.','Ищите по номеру или слову. Этапы 1–264 ведут к отчетам, 265–283 к таблицам. Начиная с 284 ссылки открывают материалы проверки или журнал, если сохранилась только архивная заметка.')}</p><div class="search"><input type="search" aria-label="{tr('Search','Поиск')}" placeholder="{tr('Try 261, aiin, line…','Например, 261, aiin, строка…')}"><output aria-live="polite">{total} / {total}</output></div>"""+''.join(rows)+'</article>')
  paths={'logic':Path('research/'+lang+'/logic.md'),'literature':Path('stories/README'+tr('','.ru')+'.md'),'play':Path('stories/play'+tr('','.ru')+'.md'),'startup':Path('stories/startup'+tr('','.ru')+'.md'),'report':Path('research/'+lang+'/astra-1.md'),'story':Path('stories/first-reading'+tr('','.ru')+'.md'),'matteo':Path('stories/contract'+tr('','.ru')+'.md')}
  for i,path in paths.items():
   md=path.read_text().splitlines();title=md[0][2:]

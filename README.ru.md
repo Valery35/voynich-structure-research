@@ -15,7 +15,7 @@
 
 [Инструкция](experiments/review/README.md) · [Строки IT и ZL](experiments/review/loci.tsv) · [Проверка 82 пар](experiments/261/README.md) · [Данные и методы](data/README.md)
 
-Этапы [1–264](research/ru/stages.md) · [265–283](research/ru/265-283.md) · [284–421](experiments/review/stages.tsv)
+**[Поиск по этапам 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.ru.html)** · [1–264](research/ru/stages.md) · [265–283](research/ru/265-283.md) · [284–421](experiments/review/stages.tsv)
 
 [Авторство](AUTHORS.md) · [MIT](LICENSE) · [Сторонние материалы](NOTICE.md) · [Архив версий Zenodo](https://doi.org/10.5281/zenodo.25252699)
 

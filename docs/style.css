@@ -101,3 +101,4 @@ header nav{flex-wrap:wrap}
 .logic #frame+table{font-size:min(3vw,15px)}
 .switch button{padding:9px 10px;font-size:14px}
 }
+.archive .row small{display:block;font:400 15px/1.5 Plex,sans-serif;margin-top:8px;color:#465647}

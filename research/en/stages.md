@@ -1,6 +1,6 @@
-# ASTRA 1.0 · Results of all 264 stages
+# ASTRA 1.0 · Stages 1–264
 
-[Русский](../ru/stages.md) · [General hypothesis](astra-1.md) · [Stages 265–283](265-283.md)
+[Русский](../ru/stages.md) · [General hypothesis](astra-1.md) · [Stages 265–283](265-283.md) · [Search stages 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.html)
 
 Each number links to a Russian archival record. Historical paths in text snapshots refer to working directories. Stages include related tests, simulations and revisions. Audit 132 was completed after stage 150.
 

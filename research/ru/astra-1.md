@@ -1,6 +1,6 @@
 # ASTRA · Структурный анализ рукописи Войнича
 
-[English](../en/astra-1.md) · [Результаты 264 этапов](stages.md) · [Воспроизведение](../../experiments/264/README.md) · [Авторство](../../AUTHORS.md) · [Логика манускрипта](logic.md)
+[English](../en/astra-1.md) · [Поиск по этапам 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.ru.html) · [Проверка](../../experiments/review/README.md) · [Авторство](../../AUTHORS.md) · [Логика манускрипта](logic.md)
 
 <a id="findings"></a>
 
