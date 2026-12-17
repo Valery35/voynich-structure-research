@@ -4,7 +4,7 @@
 
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
-[Check the 82 matches out of 82](experiments/261/README.md) · [ASTRA 1.0.3 · DOI 10.5281/zenodo.25253520](https://doi.org/10.5281/zenodo.25253520) · [All versions](https://doi.org/10.5281/zenodo.25252699)
+[Check the 82 matches out of 82](experiments/261/README.md) · [ASTRA 1.0.4 · DOI 10.5281/zenodo.25314620](https://doi.org/10.5281/zenodo.25314620) · [All versions](https://doi.org/10.5281/zenodo.25252699)
 
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
@@ -15,6 +15,8 @@
 And punched cards hadn’t even been invented yet.
 
 *ASTRA. 600 years of debugging.*
+
+[Read online](https://astra-voynich.burblingblock8.chatgpt.site/340-en.html)
 
 ## [ASTRA 340 · Three stars on f112v](experiments/340/report.en.md)
 
