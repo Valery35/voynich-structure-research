@@ -6,6 +6,10 @@
 
 [Check the 82 matches out of 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [All versions](https://doi.org/10.5281/zenodo.25252699)
 
+**[ASTRA 421 · Can we read “cold and dry”?](experiments/421/README.md)** · [Compare the mappings](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6)
+
+Two hands share qokan … qotain. Four examples on M5 suggest the missing ending on f103v. The reverse test ties. Eight mappings of Avicenna’s qualities fail to identify stable meanings.
+
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
 [Project website · source files](docs/) · [Visual identity](BRAND.md)

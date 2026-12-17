@@ -1,0 +1,560 @@
+tag	hand	sheet	page	line	span	cell	x	y
+IT	1	A2	f2r	11	ychain dal chy dalor shan	alch	2	1
+IT	1	A4	f5v	5	daiin dal chol chotaiin	alch	3	3
+IT	1	A1	f8r	17	chean cky char chaiin	arch	1	3
+IT	1	A1	f8v	12	cheeotaiin chal daiin	alch	3	3
+IT	1	A1	f8v	17	dain chear daiin	arch	2	3
+IT	1	C1	f17v	17	qoain sar she dol qopchaiin	arsh	2	3
+IT	1	C3	f22r	3	daiin cthol ctholo dar shain	arsh	3	2
+IT	1	C1	f24r	2	qotaiin char odain	arch	3	2
+IT	1	D1	f32v	2	daiin odar chy daiin	arch	3	3
+IT	2	E2	f34v	6	ypchdaiin chedy lr ar chedain	arch	3	2
+IT	1	E3	f35r	6	schaiin char chan	arch	3	1
+IT	1	E3	f35r	9	paiin chear aiin	arch	3	3
+IT	1	E3	f35v	14	tcheain shy tar dain	arsh	2	2
+IT	1	E4	f36r	1	qorain chcfhal soiin cphor shaiin	alch	2	3
+IT	1	E4	f37r	4	daiin cfhol dar chol daiin	arch	3	3
+IT	1	E3	f38v	8	aiin char chshol chokaiin	arch	3	3
+IT	2	E1	f40r	8	orain chefal daiin	alch	2	3
+IT	1	F2	f42r	2	kaiin char cheky otshaiin	arch	3	3
+IT	2	F3	f46r	3	aiin shee ykar daiin	arsh	3	3
+IT	1	F2	f47r	9	chaiin okal chol daiin	alch	3	3
+IT	5	F1	f48r	5	qoekaiin octhey chol kar aiin	arch	3	3
+IT	2	G2	f50r	8	shelain taipar orolkain	arsh	2	2
+IT	1	G3	f54v	2	cphain s ar cheor qodaiin	arch	2	3
+IT	2	G2	f55r	12	okaiin chelal qokaiin	alch	3	3
+IT	3	H2	f58r	18	odaiin chaly dalar aiin	arch	3	3
+IT	3	H2	f58v	6	daiin choly dal ykaiin	alch	3	3
+IT	3	H2	f58v	27	odaiin qokar chos alaiin	arch	3	3
+IT	2	M1	f75r	29	dain chkal dy lolkaiin	alch	2	3
+IT	2	M1	f75r	30	qokain cheky qokal dain	alch	2	2
+IT	2	M1	f75v	13	ocheain cheedy qokal dain	alch	2	2
+IT	2	M2	f76r	47	oraiin sheey qockhey olchdar sheey otedy olain	arsh	3	2
+IT	2	M2	f76v	40	qokaiin cheedy qo char aiin	arch	3	3
+IT	2	M3	f77r	20	qotain sheal qokeedy qoteey qokain	alsh	2	2
+IT	2	M3	f77v	19	qokaiin chal aiiin	alch	3	4
+IT	2	M3	f77v	27	qokain chedal fchedy cheky sain	alch	2	2
+IT	2	M4	f78r	41	ykain chdar chedy qokain	arch	2	2
+IT	2	M5	f79r	19	sain or al shey qokain	alsh	2	2
+IT	2	M5	f80r	15	qokain chey qokechckhy otar cheoltain	arch	2	2
+IT	2	M5	f80r	16	qokain shecthy qokeedy saltar chkain	arch	2	2
+IT	2	M5	f80v	2	olkain otal chckhy qoky daiin	alch	2	3
+IT	2	M5	f80v	10	qokaiin shcthy dolshedy qokal shecthy qotain	alsh	3	2
+IT	2	M5	f80v	27	kain olkar shey qokain	arsh	2	2
+IT	2	M5	f80v	28	qokain or al chain	alch	2	2
+IT	2	M3	f82r	6	shedaiin sheckhy okal sheky qotaiin	alsh	3	3
+IT	2	M3	f82r	19	okain char okain	arch	2	2
+IT	2	M3	f82v	22	qokain chedy qolkshey qotal shey qokain	alsh	2	2
+IT	2	M3	f82v	27	qokain sheal qolchedy qokaiir olkaiin	alsh	2	3
+IT	2	M3	f82v	36	saiin shey qokeedy qokar sheecthey qokaiin	arsh	3	3
+IT	2	M2	f83r	4	daiin shetar shedy qekaiin	arsh	3	3
+IT	2	N1	f85r1	23	shodaiin shofshedy yteody ypar ches aiin	arch	3	3
+IT	2	N1	f86v4	8	aiin okal cheockhy shockhhy daiin	alch	3	3
+IT	2	N1	f86v6	29	ykain chedy dy dal shdaiin	alsh	2	3
+IT	2	N1	f86v6	35	aiin otariin otar cheody qotaiin	arch	3	3
+IT	2	N1	f86v5	9	chaiin ykal ykaiin	alch	3	3
+IT	2	N1	f86v5	13	daiin shar otam ytaiin	arsh	3	3
+IT	2	N1	f86v5	22	ykaiin ykeey ykal chod aiin	alch	3	3
+IT	2	N1	f86v3	6	ykaiin chdar araiin	arch	3	3
+IT	2	N1	f86v3	13	qodaiin olkar chedaiin	arch	3	3
+IT	1	O2	f88v	6	aiin cheokal saldaiin	alch	3	3
+IT	1	O2	f89r2	7	aiin cheodal daiin	alch	3	3
+IT	1	O2	f89v1	11	shodain qokar ain	arsh	2	2
+IT	1	O2	f89v1	11	ain chekal daiin	alch	2	3
+IT	3	Q2	f94r	5	daiin chekar olkaiin	arch	3	3
+IT	3	Q2	f95v2	3	shekain okar or aiin	arsh	2	3
+IT	3	Q2	f95v2	3	aiin chckhy okal otain	alch	3	2
+IT	3	Q2	f95v2	4	qokan shar shekydy dain	arsh	1	2
+IT	3	Q2	f95v1	1	qofchdaiin shoyfar okshy okain	arsh	3	2
+IT	1	S2	f101v	21	dain cheokal ykhody cheeods oraiin	alch	2	3
+IT	3	T1	f103r	25	kain chedal okeeey qoodain	alch	2	2
+IT	3	T1	f103r	31	kaiin chal okaiin	alch	3	3
+IT	3	T1	f103v	19	daiin chey lkeey chalkar cheeey lchealaiin	arch	3	3
+IT	3	T1	f103v	20	okain shaikhy oteal okain	alsh	2	2
+IT	3	T1	f103v	20	okain qotal shedy qokeey lolain	alsh	2	2
+IT	3	T2	f104r	2	cheodaiin cheodar saiin	arch	3	3
+IT	3	T2	f104r	6	aiin lkar cheeo dain	arch	3	2
+IT	3	T2	f104r	13	qodain chokar okcho lkain	arch	2	2
+IT	3	T2	f104r	14	choaiin qokechy qotal cheo lor saiin	alch	3	3
+IT	3	T2	f104r	20	qokaiin chol rar cheody cheekan	arch	3	1
+IT	3	T2	f104r	20	cheekan ar ain	arch	1	2
+IT	3	T2	f104r	21	qokaiin chear olkchedy charaiin	arch	3	3
+IT	3	T2	f104r	27	qotaiin dl ral cheodl cphaiin	alch	3	3
+IT	3	T2	f104r	34	otaiin cheody qokal taiin	alch	3	3
+IT	3	T2	f104r	37	okaiin cheodal qoaiin	alch	3	3
+IT	3	T2	f104r	45	otain ar chedy qokaiin	arch	2	3
+IT	3	T2	f104v	13	qotaiin chedar cheo lkaiin	arch	3	3
+IT	3	T2	f104v	13	lkaiin cheetar aiin	arch	3	3
+IT	3	T3	f105r	1	paiin dar chcphy qokeey qopaiin	arch	3	3
+IT	3	T3	f105r	18	daiin al chedy okeeey chdaiin	alch	3	3
+IT	3	T3	f105v	16	daiin cheey dal chl okair aiin	alch	3	3
+IT	3	T3	f105v	16	aiin okal chodaiin	alch	3	3
+IT	3	T3	f105v	18	okaiin cholkal qolkaiin	alch	3	3
+IT	3	T3	f105v	22	cheodaiin chedal air okaiin	alch	3	3
+IT	3	T3	f105v	34	chedaiin olkal lkl dain	alch	3	2
+IT	3	T3	f105v	36	ytaiin otair chdal dydaim chdaiin	alch	3	3
+IT	3	T4	f106r	5	aiin char okaiin	arch	3	3
+IT	3	T4	f106r	11	raiin chokar cholky okeees aiin	arch	3	3
+IT	3	T4	f106r	19	okain cholkeeey ltal olcheey qotchoraiin	alch	2	3
+IT	3	T4	f106r	25	okain shear qokain	arsh	2	2
+IT	3	T4	f106r	36	aiin okalal shdy otaiin	alsh	3	3
+IT	3	T4	f106r	39	laiiin chekol cheey okchar aiin	arch	4	3
+IT	3	T4	f106r	40	shaiin ar aiin	arsh	3	3
+IT	3	T4	f106v	5	otaiin chepar aiin	arch	3	3
+IT	3	T4	f106v	12	chodain otal chdy qokaiin	alch	2	3
+IT	3	T4	f106v	14	raiin char arshey chedy aiiin	arch	3	4
+IT	3	T4	f106v	19	otaiin otal chedy rain	alch	3	2
+IT	3	T4	f106v	24	chdaiin chdal air odl charain	alch	3	2
+IT	3	T4	f106v	29	otain chotar olos aiin	arch	2	3
+IT	3	T4	f106v	33	choaiin ody qotar chey ol aiin	arch	3	3
+IT	3	T4	f106v	45	cheodain chey tchar oqotaiin	arch	2	3
+IT	3	T5	f107r	13	qokaiin opchal shedy pshedaiin	alsh	3	3
+IT	3	T5	f107r	14	chtaiin otar aiin	arch	3	3
+IT	3	T5	f107r	21	okaiin qotal shaiin	alsh	3	3
+IT	3	T5	f107r	34	cheotain dar okaiin	arch	2	3
+IT	3	T5	f107r	40	qokaiin chal aiin	alch	3	3
+IT	3	T5	f107r	43	chykaiin otal taiin	alch	3	3
+IT	3	T5	f107v	13	qokaiin otal shoeky qokaiin	alsh	3	3
+IT	3	T5	f107v	15	okain chkal otain	alch	2	2
+IT	3	T5	f107v	17	saiin or ykeear chckhy okaiin	arch	3	3
+IT	3	T6	f108v	2	daiin shal qokedy qoeechy okain	alsh	3	2
+IT	3	T6	f108v	22	dain olsar sheeo lkain	arsh	2	2
+IT	3	T6	f108v	24	ain odar sheey daiin	arsh	2	3
+IT	3	T6	f108v	27	ain olcheees ol cheal okaiin	alch	2	3
+IT	3	T6	f108v	39	lkedain chey rar ain	arch	2	2
+IT	3	T6	f111r	11	oteedain sheedy ar aikhy shkaiin	arsh	2	3
+IT	3	T6	f111r	24	dain char lko lchr aiin	arch	2	3
+IT	3	T6	f111r	26	oteodaiin chedy otedar air ykeey shedain	arch	3	2
+IT	3	T6	f111r	27	daiin chedar chedy teedain	arch	3	2
+IT	3	T6	f111r	50	qokeeokain chckhy cheal keel qokain	alch	2	2
+IT	3	T6	f111r	51	cheokeain chl kar r aiin	arch	2	3
+IT	3	T6	f111r	52	qokaiin sheal qokeain	alsh	3	2
+IT	3	T6	f111r	52	sain chckhy char aiin	arch	2	3
+IT	3	T6	f111v	14	qokain chear ol ain	arch	2	2
+IT	3	T6	f111v	15	kain chedy otal lchedy qokain	alch	2	2
+IT	3	T6	f111v	15	qokain chtal otain	alch	2	2
+IT	3	T6	f111v	17	qokain chkal chckhy saiin	alch	2	3
+IT	3	T6	f111v	19	qokaiin cheal tain	alch	3	2
+IT	3	T6	f111v	22	okain al chan	alch	2	1
+IT	3	T6	f111v	24	cheodain qokar otain	arch	2	2
+IT	3	T6	f111v	28	okain chear lkain	arch	2	2
+IT	3	T6	f111v	31	chekain cheal lain	alch	2	2
+IT	3	T6	f111v	32	okain chey lcheey char an	arch	2	1
+IT	3	T6	f111v	43	otain chear alo laiin	arch	2	3
+IT	3	T6	f111v	44	teeodain cheeal olaiin	alch	2	3
+IT	3	T6	f111v	45	okain sheal pchedain	alsh	2	2
+IT	3	T6	f111v	49	chkain chal lor sheey qokain	alch	2	2
+IT	3	T6	f111v	50	okain chees ar ol loeees otain	arch	2	2
+IT	3	T6	f111v	51	sain cheal chckhy okain	alch	2	2
+IT	3	T5	f112r	29	aiin olshedy chokeey sal okaiin	alch	3	3
+IT	3	T5	f112v	13	daiin chedal chedy qokaiin	alch	3	3
+IT	3	T5	f112v	15	qokain sheey qokedar aiin	arsh	2	3
+IT	3	T5	f112v	38	otaiin chedar lkain	arch	3	2
+IT	3	T5	f112v	46	kain chdal okaiin	alch	2	3
+IT	3	T4	f113r	5	osaiin cheoar qokaiin	arch	3	3
+IT	3	T4	f113r	6	otain otal ches aiin	alch	2	3
+IT	3	T4	f113r	18	cheoaiin chal olkaiin	alch	3	3
+IT	3	T4	f113r	29	okaiin chal taiin	alch	3	3
+IT	3	T4	f113r	31	okain okhar chor chky chakain	arch	2	2
+IT	3	T4	f113v	20	lkaiin chckhhy chody otchar or otary olaiin	arch	3	3
+IT	3	T4	f113v	43	chkain olar olchedy qok aiin	arch	2	3
+IT	3	T4	f113v	44	daiin cheal otain	alch	3	2
+IT	3	T3	f114r	26	chodaiin okar olkaiin	arch	3	3
+IT	3	T3	f114r	33	odaiin chedal odain	alch	3	2
+IT	3	T3	f114v	7	otaiin cheedar cheey s aiin	arch	3	3
+IT	3	T3	f114v	12	choaiin chcty chedal daiin	alch	3	3
+IT	3	T3	f114v	15	ochedain chedy okal chaiin	alch	2	3
+IT	3	T3	f114v	16	aiin chedar chdaiin	arch	3	3
+IT	3	T3	f114v	16	chdaiin chdal qokaiin	alch	3	3
+IT	3	T3	f114v	37	cheodaiiin qokar otaiin	arch	4	3
+IT	3	T1	f116r	5	dain sheed qokchdy otal chedy lkain	alch	2	2
+IT	3	T1	f116r	12	qoain ar chol ches okain	arch	2	2
+IT	3	T1	f116r	14	sain chey chear ain	arch	2	2
+IT	3	T1	f116r	21	qokain chal qol chl lrain	alch	2	2
+IT	3	T1	f116r	22	qokain chedy otar okalain	arch	2	2
+IT	3	T1	f116r	25	qokain otal ches ain	alch	2	2
+IT	3	T1	f116r	29	cthan cheey lkeeal lshey chll lkain	alch	1	2
+IT	3	T1	f116r	29	lkain chear aiin	arch	2	3
+IT	3	T1	f116r	30	qokain chcthy okar air ollain	arch	2	2
+IT	3	T1	f116r	48	dain choy qokar chey dain	arch	2	2
+ZL	1	A2	f2r	11	ychain dal chy dalor shan	alch	2	1
+ZL	1	A4	f5v	5	daiin dal chol chotaiin	alch	3	3
+ZL	1	A1	f8v	12	chchotaiin chal daiin	alch	3	3
+ZL	1	A1	f8v	17	dain chear daiin	arch	2	3
+ZL	1	C3	f22r	3	daiin cthol ctholo dar shain	arsh	3	2
+ZL	1	C1	f24r	2	qotaiin char odaiin	arch	3	3
+ZL	1	C1	f24v	11	ydaiin chear qodom okodaiin	arch	3	3
+ZL	1	D1	f32v	2	daiin odar chy daiin	arch	3	3
+ZL	2	E2	f34v	6	ypchdaiin chedy lr ar chedain	arch	3	2
+ZL	1	E3	f35r	6	schaiin char chan	arch	3	1
+ZL	1	E3	f35r	9	paiin chear aiin	arch	3	3
+ZL	1	E3	f35v	14	tcheain shy tar dain	arsh	2	2
+ZL	1	E4	f36r	1	qorain chcfhal soiin cphor shaiin	alch	2	3
+ZL	1	E4	f37r	4	daiin cfholdar chol daiin	arch	3	3
+ZL	1	E3	f38v	8	aiin char chshol chokaiin	arch	3	3
+ZL	2	E1	f40r	8	ain chefal daiin	alch	2	3
+ZL	1	F2	f42r	2	solkaiin char cheky otshaiin	arch	3	3
+ZL	2	F3	f46r	3	aiin shee ykar daiin	arsh	3	3
+ZL	1	F2	f47r	9	chaiin okal chol daiin	alch	3	3
+ZL	5	F1	f48r	5	qoekaiin octhey cholkar aiin	arch	3	3
+ZL	2	G2	f50r	8	shedain taipar orolkain	arsh	2	2
+ZL	1	G3	f54v	2	cphaiin s ar cheor qodaiin	arch	3	3
+ZL	2	G2	f55r	12	okaiin chelal qokaiin	alch	3	3
+ZL	3	H2	f58r	18	odaiin chaly dalar aiin	arch	3	3
+ZL	3	H2	f58v	6	daiin choly dal ykaiin	alch	3	3
+ZL	2	M1	f75r	29	dain chkal dy lo lkaiin	alch	2	3
+ZL	2	M1	f75r	30	qokain cheky qokal dain	alch	2	2
+ZL	2	M1	f75v	13	ocheain cheedy qokal dain	alch	2	2
+ZL	2	M2	f76r	47	aiin sheey qockhey olchdar sheey otedy olain	arsh	3	2
+ZL	2	M2	f76v	40	qokaiin cheedy qo char aiin	arch	3	3
+ZL	2	M3	f77r	20	qotain sheal qokeedy qoteey qokain	alsh	2	2
+ZL	2	M3	f77v	19	qokaiin chal aiiin	alch	3	4
+ZL	2	M3	f77v	27	qokain chedal fchedy cheky sain	alch	2	2
+ZL	2	M4	f78r	41	ykain chdar chedy qokain	arch	2	2
+ZL	2	M5	f79r	19	sain oral shey qokain	alsh	2	2
+ZL	2	M5	f80r	15	qokain chey qokechckhy otar cheoltain	arch	2	2
+ZL	2	M5	f80r	16	qokain shecthy qokeedy saltar chkain	arch	2	2
+ZL	2	M5	f80v	2	olkain otal chckhy qoky daiin	alch	2	3
+ZL	2	M5	f80v	27	kain olkar shey qokain	arsh	2	2
+ZL	2	M5	f80v	28	qokain or al chain	alch	2	2
+ZL	2	M3	f82r	6	shedaiin sheckhy okal sheky qotaiin	alsh	3	3
+ZL	2	M3	f82r	19	okain char okain	arch	2	2
+ZL	2	M3	f82v	22	qokain chedy qolkshey qotal shey qokain	alsh	2	2
+ZL	2	M3	f82v	27	qokain sheal qolchedy qokaiir olkaiin	alsh	2	3
+ZL	2	M3	f82v	36	saiin shey qokeedy qokar sheecthey qokaiin	arsh	3	3
+ZL	2	M2	f83r	4	daiin shetar shedy qekaiin	arsh	3	3
+ZL	2	M2	f83v	17	qokain cheeal qokaiin	alch	2	3
+ZL	2	N1	f85r1	23	shodaiin shofshedy yteody ypar ches aiin	arch	3	3
+ZL	2	N1	f85r1	26	aiin chcphdy dar or daiin	arch	3	3
+ZL	2	N1	f86v6	29	ykaiin chedy dy dal shdaiin	alsh	3	3
+ZL	2	N1	f86v6	35	aiin otar cheody qotaiin	arch	3	3
+ZL	2	N1	f86v6	44	chokaiin qoal kaiin	alch	3	3
+ZL	2	N1	f86v5	13	daiin shar otam ytaiin	arsh	3	3
+ZL	2	N1	f86v5	22	ykaiin ykeey ykal chod aiin	alch	3	3
+ZL	2	N1	f86v3	13	qodaiin olkar chedaiin	arch	3	3
+ZL	2	N1	f86v3	24	qokaiin chdy otar otaiin	arch	3	3
+ZL	1	O2	f88v	6	aiin cheokal saldaiin	alch	3	3
+ZL	1	O2	f89r2	7	aiin cheodal daiin	alch	3	3
+ZL	1	O2	f89r2	25	daiin dal sheol s aiin	alsh	3	3
+ZL	1	O2	f89v2	18	daiin chos chey dar aiin	arch	3	3
+ZL	1	O2	f89v1	11	shodain qokar ain	arsh	2	2
+ZL	1	O2	f89v1	11	ain chekal daiin	alch	2	3
+ZL	3	Q2	f94r	5	daiin chekar olkaiin	arch	3	3
+ZL	3	Q2	f95v2	3	archytaiin shekoiin okar or aiin	arsh	3	3
+ZL	3	Q2	f95v2	3	aiin chckhy okal otain	alch	3	2
+ZL	3	Q2	f95v2	4	qokan shar shekydy dain	arsh	1	2
+ZL	3	Q2	f95v1	1	qofchdaiin shoyfar okshy okain	arsh	3	2
+ZL	3	Q2	f95v1	3	qokaiin y char okain	arch	3	2
+ZL	3	T1	f103r	25	kain chedal okeeey qoodain	alch	2	2
+ZL	3	T1	f103r	31	kaiin chal okaiin	alch	3	3
+ZL	3	T1	f103v	20	okain qotal shedy qokeey lolain	alsh	2	2
+ZL	3	T2	f104r	2	cheedaiin cheodar s aiin	arch	3	3
+ZL	3	T2	f104r	6	aiin lkar cheeo dain	arch	3	2
+ZL	3	T2	f104r	13	qodain chokar okcho lkain	arch	2	2
+ZL	3	T2	f104r	14	choaiin qokechy qotal cheolor saiin	alch	3	3
+ZL	3	T2	f104r	20	qokaiin chol rar cheody cheeekan	arch	3	1
+ZL	3	T2	f104r	20	cheeekan ar ain	arch	1	2
+ZL	3	T2	f104r	21	qokaiin chear olkchedy charaiin	arch	3	3
+ZL	3	T2	f104r	27	qotaiin dl ral cheodl cphaiin	alch	3	3
+ZL	3	T2	f104r	34	otaiin cheody qokal taiin	alch	3	3
+ZL	3	T2	f104r	37	okaiin cheodal qoaiin	alch	3	3
+ZL	3	T2	f104r	44	qoeedaiin qokeey ar cheol olkair qokaiin	arch	3	3
+ZL	3	T2	f104r	45	otain ar chedy qokaiin	arch	2	3
+ZL	3	T2	f104v	13	qotaiin chedar cheo lkaiin	arch	3	3
+ZL	3	T2	f104v	13	lkaiin cheetar aiin	arch	3	3
+ZL	3	T2	f104v	25	qokedaiin ar chcthy daiin	arch	3	3
+ZL	3	T3	f105r	18	daiin al chedy okeeey chdaiin	alch	3	3
+ZL	3	T3	f105v	2	qodaiin oteodair or chkar otaiin	arch	3	3
+ZL	3	T3	f105v	16	daiin cheey dal chl okair aiin	alch	3	3
+ZL	3	T3	f105v	16	aiin okal chodaiin	alch	3	3
+ZL	3	T3	f105v	18	okaiin cholkal qolkaiin	alch	3	3
+ZL	3	T3	f105v	22	cheodaiin chedal air okaiin	alch	3	3
+ZL	3	T3	f105v	34	chedaiin olkal lkldain	alch	3	2
+ZL	3	T3	f105v	36	ytaiin otair chdal dy daim chdaiin	alch	3	3
+ZL	3	T4	f106r	5	aiin char okaiin	arch	3	3
+ZL	3	T4	f106r	11	raiin chokar cholky okeees aiin	arch	3	3
+ZL	3	T4	f106r	19	okain cholkeeey ltal olcheey qotchoraiin	alch	2	3
+ZL	3	T4	f106r	25	okain shear qokain	arsh	2	2
+ZL	3	T4	f106r	36	aiin okalal shdy otaiin	alsh	3	3
+ZL	3	T4	f106r	39	laiiin chekol cheey okchar aiin	arch	4	3
+ZL	3	T4	f106r	40	shaiin ar aiin	arsh	3	3
+ZL	3	T4	f106v	5	otaiin chepar aiin	arch	3	3
+ZL	3	T4	f106v	9	tshodaiin sholkair orainkar aiin	arsh	3	3
+ZL	3	T4	f106v	14	raiin char arshey chedy aiiin	arch	3	4
+ZL	3	T4	f106v	19	otaiin otal chedy r ain	alch	3	2
+ZL	3	T4	f106v	24	chdaiin chdal air odl charain	alch	3	2
+ZL	3	T4	f106v	29	otain chotar olos aiin	arch	2	3
+ZL	3	T4	f106v	33	choaiin ody qotar chey ol aiin	arch	3	3
+ZL	3	T4	f106v	45	cheodain chey tchar oqotaiin	arch	2	3
+ZL	3	T5	f107r	13	qokaiin opchal shedy pshedaiin	alsh	3	3
+ZL	3	T5	f107r	21	okaiin qotal shaiin	alsh	3	3
+ZL	3	T5	f107r	34	cheotain dar okaiin	arch	2	3
+ZL	3	T5	f107r	40	qokaiin chal aiin	alch	3	3
+ZL	3	T5	f107r	43	chykaiin otal taiin	alch	3	3
+ZL	3	T5	f107v	15	okain chkal otain	alch	2	2
+ZL	3	T5	f107v	17	saiin or ykeear chckhy okaiin	arch	3	3
+ZL	3	T6	f108v	22	dain alsar sheeo lkain	arsh	2	2
+ZL	3	T6	f108v	24	ain odar sheey daiin	arsh	2	3
+ZL	3	T6	f108v	39	lkedain chey rar ain	arch	2	2
+ZL	3	T6	f111r	26	oteodaiin chedy otedar air ykeey shedain	arch	3	2
+ZL	3	T6	f111r	27	daiin chedar chedyteedain	arch	3	2
+ZL	3	T6	f111r	51	cheokeain chl kar r aiin	arch	2	3
+ZL	3	T6	f111r	52	qokaiin sheal qokeain	alsh	3	2
+ZL	3	T6	f111r	52	sain chckhy char aiin	arch	2	3
+ZL	3	T6	f111v	15	kain chedy otal lchedy qokain	alch	2	2
+ZL	3	T6	f111v	15	qokain chtal otain	alch	2	2
+ZL	3	T6	f111v	17	qokain chkal chckhy saiin	alch	2	3
+ZL	3	T6	f111v	19	qokaiin cheal tain	alch	3	2
+ZL	3	T6	f111v	22	okain al chan	alch	2	1
+ZL	3	T6	f111v	24	cheodain qokar otain	arch	2	2
+ZL	3	T6	f111v	28	okain chear lkain	arch	2	2
+ZL	3	T6	f111v	31	chekain cheal lain	alch	2	2
+ZL	3	T6	f111v	43	otain chear alo laiin	arch	2	3
+ZL	3	T6	f111v	44	teeodain cheeal olaiin	alch	2	3
+ZL	3	T6	f111v	45	okain sheal pchedain	alsh	2	2
+ZL	3	T6	f111v	49	chkain chal lor sheey qokain	alch	2	2
+ZL	3	T6	f111v	50	okain chees ar ol loeees otain	arch	2	2
+ZL	3	T6	f111v	51	sain cheal chckhy okain	alch	2	2
+ZL	3	T5	f112r	29	aiin olshedy chokeey sal okaiin	alch	3	3
+ZL	3	T5	f112v	13	daiin chedal chedy qokaiin	alch	3	3
+ZL	3	T5	f112v	15	qokain sheey qokedar aiin	arsh	2	3
+ZL	3	T5	f112v	38	otaiin chedar lkain	arch	3	2
+ZL	3	T5	f112v	46	chokain char am chey kain	arch	2	2
+ZL	3	T5	f112v	46	kain chdal okaiin	alch	2	3
+ZL	3	T4	f113r	5	osaiin cheoar qokaiin	arch	3	3
+ZL	3	T4	f113r	6	otain otal ches aiin	alch	2	3
+ZL	3	T4	f113r	18	cheoaiin chal olkaiin	alch	3	3
+ZL	3	T4	f113r	29	okaiin chal taiin	alch	3	3
+ZL	3	T4	f113v	44	daiin cheal otain	alch	3	2
+ZL	3	T3	f114r	26	chodaiin okar olkaiin	arch	3	3
+ZL	3	T3	f114v	15	ochedain chedy okal chaiin	alch	2	3
+ZL	3	T3	f114v	16	aiin chedar chdaiin	arch	3	3
+ZL	3	T3	f114v	16	chdaiin chdal qokaiin	alch	3	3
+ZL	3	T3	f114v	37	cheodaiiin qokar otaiin	arch	4	3
+ZL	3	T2	f115v	35	lkain cheeos al ches kcheo rain	alch	2	2
+ZL	3	T1	f116r	5	dain sheed qokchdy otal chedy lkain	alch	2	2
+ZL	3	T1	f116r	14	sain cheychear ain	arch	2	2
+ZL	3	T1	f116r	22	qokain chedy otar okalain	arch	2	2
+ZL	3	T1	f116r	25	qokain otal ches oin ain	alch	2	2
+ZL	3	T1	f116r	29	lkain chear aiin	arch	2	3
+ZL	3	T1	f116r	30	qokain chcthy okar air ollaiin	arch	2	3
+ZL	3	T1	f116r	48	ain olkeey dainchey qokar chey dain	arch	2	2
+split	1	A2	f2r	11	ychain dal chy dalor shan	alch	2	1
+split	1	A4	f5v	5	daiin dal chol chotaiin	alch	3	3
+split	1	A1	f8v	17	dain chear daiin	arch	2	3
+split	1	C3	f22r	3	daiin cthol ctholo dar shain	arsh	3	2
+split	1	D1	f32v	2	daiin odar chy daiin	arch	3	3
+split	2	E2	f34v	6	ypchdaiin chedy lr ar chedain	arch	3	2
+split	1	E3	f35r	6	schaiin char chan	arch	3	1
+split	1	E3	f35r	9	paiin chear aiin	arch	3	3
+split	1	E3	f35v	14	tcheain shy tar dain	arsh	2	2
+split	1	E4	f36r	1	qorain chcfhal soiin cphor shaiin	alch	2	3
+split	1	E3	f38v	8	aiin char chshol chokaiin	arch	3	3
+split	2	F3	f46r	3	aiin shee ykar daiin	arsh	3	3
+split	1	F2	f47r	9	chaiin okal chol daiin	alch	3	3
+split	2	G2	f55r	12	okaiin chelal qokaiin	alch	3	3
+split	3	H2	f58r	18	odaiin chaly dalar aiin	arch	3	3
+split	3	H2	f58v	6	daiin choly dal ykaiin	alch	3	3
+split	2	M1	f75r	30	qokain cheky qokal dain	alch	2	2
+split	2	M1	f75v	13	ocheain cheedy qokal dain	alch	2	2
+split	2	M2	f76v	40	qokaiin cheedy qo char aiin	arch	3	3
+split	2	M3	f77r	20	qotain sheal qokeedy qoteey qokain	alsh	2	2
+split	2	M3	f77v	19	qokaiin chal aiiin	alch	3	4
+split	2	M3	f77v	27	qokain chedal fchedy cheky sain	alch	2	2
+split	2	M4	f78r	41	ykain chdar chedy qokain	arch	2	2
+split	2	M5	f80r	15	qokain chey qokechckhy otar cheoltain	arch	2	2
+split	2	M5	f80r	16	qokain shecthy qokeedy saltar chkain	arch	2	2
+split	2	M5	f80v	2	olkain otal chckhy qoky daiin	alch	2	3
+split	2	M5	f80v	27	kain olkar shey qokain	arsh	2	2
+split	2	M5	f80v	28	qokain or al chain	alch	2	2
+split	2	M3	f82r	6	shedaiin sheckhy okal sheky qotaiin	alsh	3	3
+split	2	M3	f82r	19	okain char okain	arch	2	2
+split	2	M3	f82v	22	qokain chedy qolkshey qotal shey qokain	alsh	2	2
+split	2	M3	f82v	27	qokain sheal qolchedy qokaiir olkaiin	alsh	2	3
+split	2	M3	f82v	36	saiin shey qokeedy qokar sheecthey qokaiin	arsh	3	3
+split	2	M2	f83r	4	daiin shetar shedy qekaiin	arsh	3	3
+split	2	N1	f85r1	23	shodaiin shofshedy yteody ypar ches aiin	arch	3	3
+split	2	N1	f86v5	13	daiin shar otam ytaiin	arsh	3	3
+split	2	N1	f86v5	22	ykaiin ykeey ykal chod aiin	alch	3	3
+split	2	N1	f86v3	13	qodaiin olkar chedaiin	arch	3	3
+split	1	O2	f88v	6	aiin cheokal saldaiin	alch	3	3
+split	1	O2	f89r2	7	aiin cheodal daiin	alch	3	3
+split	1	O2	f89v1	11	shodain qokar ain	arsh	2	2
+split	1	O2	f89v1	11	ain chekal daiin	alch	2	3
+split	3	Q2	f94r	5	daiin chekar olkaiin	arch	3	3
+split	3	Q2	f95v2	3	aiin chckhy okal otain	alch	3	2
+split	3	Q2	f95v2	4	qokan shar shekydy dain	arsh	1	2
+split	3	Q2	f95v1	1	qofchdaiin shoyfar okshy okain	arsh	3	2
+split	3	T1	f103r	25	kain chedal okeeey qoodain	alch	2	2
+split	3	T1	f103r	31	kaiin chal okaiin	alch	3	3
+split	3	T1	f103v	20	okain qotal shedy qokeey lolain	alsh	2	2
+split	3	T2	f104r	6	aiin lkar cheeo dain	arch	3	2
+split	3	T2	f104r	13	qodain chokar okcho lkain	arch	2	2
+split	3	T2	f104r	21	qokaiin chear olkchedy charaiin	arch	3	3
+split	3	T2	f104r	27	qotaiin dl ral cheodl cphaiin	alch	3	3
+split	3	T2	f104r	34	otaiin cheody qokal taiin	alch	3	3
+split	3	T2	f104r	37	okaiin cheodal qoaiin	alch	3	3
+split	3	T2	f104r	45	otain ar chedy qokaiin	arch	2	3
+split	3	T2	f104v	13	qotaiin chedar cheo lkaiin	arch	3	3
+split	3	T2	f104v	13	lkaiin cheetar aiin	arch	3	3
+split	3	T3	f105r	18	daiin al chedy okeeey chdaiin	alch	3	3
+split	3	T3	f105v	16	daiin cheey dal chl okair aiin	alch	3	3
+split	3	T3	f105v	16	aiin okal chodaiin	alch	3	3
+split	3	T3	f105v	18	okaiin cholkal qolkaiin	alch	3	3
+split	3	T3	f105v	22	cheodaiin chedal air okaiin	alch	3	3
+split	3	T4	f106r	5	aiin char okaiin	arch	3	3
+split	3	T4	f106r	11	raiin chokar cholky okeees aiin	arch	3	3
+split	3	T4	f106r	19	okain cholkeeey ltal olcheey qotchoraiin	alch	2	3
+split	3	T4	f106r	25	okain shear qokain	arsh	2	2
+split	3	T4	f106r	36	aiin okalal shdy otaiin	alsh	3	3
+split	3	T4	f106r	39	laiiin chekol cheey okchar aiin	arch	4	3
+split	3	T4	f106r	40	shaiin ar aiin	arsh	3	3
+split	3	T4	f106v	5	otaiin chepar aiin	arch	3	3
+split	3	T4	f106v	14	raiin char arshey chedy aiiin	arch	3	4
+split	3	T4	f106v	24	chdaiin chdal air odl charain	alch	3	2
+split	3	T4	f106v	29	otain chotar olos aiin	arch	2	3
+split	3	T4	f106v	33	choaiin ody qotar chey ol aiin	arch	3	3
+split	3	T4	f106v	45	cheodain chey tchar oqotaiin	arch	2	3
+split	3	T5	f107r	13	qokaiin opchal shedy pshedaiin	alsh	3	3
+split	3	T5	f107r	21	okaiin qotal shaiin	alsh	3	3
+split	3	T5	f107r	34	cheotain dar okaiin	arch	2	3
+split	3	T5	f107r	40	qokaiin chal aiin	alch	3	3
+split	3	T5	f107r	43	chykaiin otal taiin	alch	3	3
+split	3	T5	f107v	15	okain chkal otain	alch	2	2
+split	3	T5	f107v	17	saiin or ykeear chckhy okaiin	arch	3	3
+split	3	T6	f108v	24	ain odar sheey daiin	arsh	2	3
+split	3	T6	f108v	39	lkedain chey rar ain	arch	2	2
+split	3	T6	f111r	26	oteodaiin chedy otedar air ykeey shedain	arch	3	2
+split	3	T6	f111r	51	cheokeain chl kar r aiin	arch	2	3
+split	3	T6	f111r	52	qokaiin sheal qokeain	alsh	3	2
+split	3	T6	f111r	52	sain chckhy char aiin	arch	2	3
+split	3	T6	f111v	15	kain chedy otal lchedy qokain	alch	2	2
+split	3	T6	f111v	15	qokain chtal otain	alch	2	2
+split	3	T6	f111v	17	qokain chkal chckhy saiin	alch	2	3
+split	3	T6	f111v	19	qokaiin cheal tain	alch	3	2
+split	3	T6	f111v	22	okain al chan	alch	2	1
+split	3	T6	f111v	24	cheodain qokar otain	arch	2	2
+split	3	T6	f111v	28	okain chear lkain	arch	2	2
+split	3	T6	f111v	31	chekain cheal lain	alch	2	2
+split	3	T6	f111v	43	otain chear alo laiin	arch	2	3
+split	3	T6	f111v	44	teeodain cheeal olaiin	alch	2	3
+split	3	T6	f111v	45	okain sheal pchedain	alsh	2	2
+split	3	T6	f111v	49	chkain chal lor sheey qokain	alch	2	2
+split	3	T6	f111v	50	okain chees ar ol loeees otain	arch	2	2
+split	3	T6	f111v	51	sain cheal chckhy okain	alch	2	2
+split	3	T5	f112r	29	aiin olshedy chokeey sal okaiin	alch	3	3
+split	3	T5	f112v	13	daiin chedal chedy qokaiin	alch	3	3
+split	3	T5	f112v	15	qokain sheey qokedar aiin	arsh	2	3
+split	3	T5	f112v	38	otaiin chedar lkain	arch	3	2
+split	3	T5	f112v	46	kain chdal okaiin	alch	2	3
+split	3	T4	f113r	5	osaiin cheoar qokaiin	arch	3	3
+split	3	T4	f113r	6	otain otal ches aiin	alch	2	3
+split	3	T4	f113r	18	cheoaiin chal olkaiin	alch	3	3
+split	3	T4	f113r	29	okaiin chal taiin	alch	3	3
+split	3	T4	f113v	44	daiin cheal otain	alch	3	2
+split	3	T3	f114r	26	chodaiin okar olkaiin	arch	3	3
+split	3	T3	f114v	15	ochedain chedy okal chaiin	alch	2	3
+split	3	T3	f114v	16	aiin chedar chdaiin	arch	3	3
+split	3	T3	f114v	16	chdaiin chdal qokaiin	alch	3	3
+split	3	T3	f114v	37	cheodaiiin qokar otaiin	arch	4	3
+split	3	T1	f116r	5	dain sheed qokchdy otal chedy lkain	alch	2	2
+split	3	T1	f116r	22	qokain chedy otar okalain	arch	2	2
+split	3	T1	f116r	29	lkain chear aiin	arch	2	3
+robust	1	A2	f2r	11	ychain dal chy dalor shan	alch	2	1
+robust	1	A1	f8v	17	dain chear daiin	arch	2	3
+robust	1	C3	f22r	3	daiin cthol ctholo dar shain	arsh	3	2
+robust	1	D1	f32v	2	daiin odar chy daiin	arch	3	3
+robust	1	E3	f35r	6	schaiin char chan	arch	3	1
+robust	1	E3	f35r	9	paiin chear aiin	arch	3	3
+robust	1	E3	f35v	14	tcheain shy tar dain	arsh	2	2
+robust	1	E4	f36r	1	qorain chcfhal soiin cphor shaiin	alch	2	3
+robust	2	F3	f46r	3	aiin shee ykar daiin	arsh	3	3
+robust	1	F2	f47r	9	chaiin okal chol daiin	alch	3	3
+robust	2	G2	f55r	12	okaiin chelal qokaiin	alch	3	3
+robust	3	H2	f58r	18	odaiin chaly dalar aiin	arch	3	3
+robust	3	H2	f58v	6	daiin choly dal ykaiin	alch	3	3
+robust	2	M1	f75r	30	qokain cheky qokal dain	alch	2	2
+robust	2	M1	f75v	13	ocheain cheedy qokal dain	alch	2	2
+robust	2	M3	f77r	20	qotain sheal qokeedy qoteey qokain	alsh	2	2
+robust	2	M3	f77v	27	qokain chedal fchedy cheky sain	alch	2	2
+robust	2	M4	f78r	41	ykain chdar chedy qokain	arch	2	2
+robust	2	M5	f80r	15	qokain chey qokechckhy otar cheoltain	arch	2	2
+robust	2	M5	f80r	16	qokain shecthy qokeedy saltar chkain	arch	2	2
+robust	2	M5	f80v	2	olkain otal chckhy qoky daiin	alch	2	3
+robust	2	M5	f80v	27	kain olkar shey qokain	arsh	2	2
+robust	2	M5	f80v	28	qokain or al chain	alch	2	2
+robust	2	M3	f82r	6	shedaiin sheckhy okal sheky qotaiin	alsh	3	3
+robust	2	M3	f82r	19	okain char okain	arch	2	2
+robust	2	M3	f82v	22	qokain chedy qolkshey qotal shey qokain	alsh	2	2
+robust	2	M3	f82v	27	qokain sheal qolchedy qokaiir olkaiin	alsh	2	3
+robust	2	M3	f82v	36	saiin shey qokeedy qokar sheecthey qokaiin	arsh	3	3
+robust	2	M2	f83r	4	daiin shetar shedy qekaiin	arsh	3	3
+robust	2	N1	f85r1	23	shodaiin shofshedy yteody ypar ches aiin	arch	3	3
+robust	2	N1	f86v5	13	daiin shar otam ytaiin	arsh	3	3
+robust	2	N1	f86v3	13	qodaiin olkar chedaiin	arch	3	3
+robust	1	O2	f88v	6	aiin cheokal saldaiin	alch	3	3
+robust	1	O2	f89v1	11	shodain qokar ain	arsh	2	2
+robust	1	O2	f89v1	11	ain chekal daiin	alch	2	3
+robust	3	Q2	f94r	5	daiin chekar olkaiin	arch	3	3
+robust	3	Q2	f95v2	3	aiin chckhy okal otain	alch	3	2
+robust	3	Q2	f95v2	4	qokan shar shekydy dain	arsh	1	2
+robust	3	Q2	f95v1	1	qofchdaiin shoyfar okshy okain	arsh	3	2
+robust	3	T1	f103r	31	kaiin chal okaiin	alch	3	3
+robust	3	T1	f103v	20	okain qotal shedy qokeey lolain	alsh	2	2
+robust	3	T2	f104r	6	aiin lkar cheeo dain	arch	3	2
+robust	3	T2	f104r	21	qokaiin chear olkchedy charaiin	arch	3	3
+robust	3	T2	f104r	27	qotaiin dl ral cheodl cphaiin	alch	3	3
+robust	3	T2	f104r	34	otaiin cheody qokal taiin	alch	3	3
+robust	3	T2	f104r	37	okaiin cheodal qoaiin	alch	3	3
+robust	3	T2	f104r	45	otain ar chedy qokaiin	arch	2	3
+robust	3	T3	f105v	16	daiin cheey dal chl okair aiin	alch	3	3
+robust	3	T3	f105v	16	aiin okal chodaiin	alch	3	3
+robust	3	T3	f105v	18	okaiin cholkal qolkaiin	alch	3	3
+robust	3	T3	f105v	22	cheodaiin chedal air okaiin	alch	3	3
+robust	3	T4	f106r	5	aiin char okaiin	arch	3	3
+robust	3	T4	f106r	11	raiin chokar cholky okeees aiin	arch	3	3
+robust	3	T4	f106r	25	okain shear qokain	arsh	2	2
+robust	3	T4	f106r	40	shaiin ar aiin	arsh	3	3
+robust	3	T4	f106v	14	raiin char arshey chedy aiiin	arch	3	4
+robust	3	T4	f106v	24	chdaiin chdal air odl charain	alch	3	2
+robust	3	T4	f106v	29	otain chotar olos aiin	arch	2	3
+robust	3	T4	f106v	45	cheodain chey tchar oqotaiin	arch	2	3
+robust	3	T5	f107r	13	qokaiin opchal shedy pshedaiin	alsh	3	3
+robust	3	T5	f107r	34	cheotain dar okaiin	arch	2	3
+robust	3	T5	f107r	40	qokaiin chal aiin	alch	3	3
+robust	3	T5	f107r	43	chykaiin otal taiin	alch	3	3
+robust	3	T5	f107v	15	okain chkal otain	alch	2	2
+robust	3	T5	f107v	17	saiin or ykeear chckhy okaiin	arch	3	3
+robust	3	T6	f108v	24	ain odar sheey daiin	arsh	2	3
+robust	3	T6	f108v	39	lkedain chey rar ain	arch	2	2
+robust	3	T6	f111r	52	qokaiin sheal qokeain	alsh	3	2
+robust	3	T6	f111r	52	sain chckhy char aiin	arch	2	3
+robust	3	T6	f111v	15	kain chedy otal lchedy qokain	alch	2	2
+robust	3	T6	f111v	15	qokain chtal otain	alch	2	2
+robust	3	T6	f111v	17	qokain chkal chckhy saiin	alch	2	3
+robust	3	T6	f111v	19	qokaiin cheal tain	alch	3	2
+robust	3	T6	f111v	22	okain al chan	alch	2	1
+robust	3	T6	f111v	24	cheodain qokar otain	arch	2	2
+robust	3	T6	f111v	28	okain chear lkain	arch	2	2
+robust	3	T6	f111v	31	chekain cheal lain	alch	2	2
+robust	3	T6	f111v	44	teeodain cheeal olaiin	alch	2	3
+robust	3	T6	f111v	45	okain sheal pchedain	alsh	2	2
+robust	3	T6	f111v	50	okain chees ar ol loeees otain	arch	2	2
+robust	3	T6	f111v	51	sain cheal chckhy okain	alch	2	2
+robust	3	T5	f112r	29	aiin olshedy chokeey sal okaiin	alch	3	3
+robust	3	T5	f112v	13	daiin chedal chedy qokaiin	alch	3	3
+robust	3	T5	f112v	15	qokain sheey qokedar aiin	arsh	2	3
+robust	3	T5	f112v	38	otaiin chedar lkain	arch	3	2
+robust	3	T5	f112v	46	kain chdal okaiin	alch	2	3
+robust	3	T4	f113r	5	osaiin cheoar qokaiin	arch	3	3
+robust	3	T4	f113r	6	otain otal ches aiin	alch	2	3
+robust	3	T4	f113r	18	cheoaiin chal olkaiin	alch	3	3
+robust	3	T4	f113r	29	okaiin chal taiin	alch	3	3
+robust	3	T4	f113v	44	daiin cheal otain	alch	3	2
+robust	3	T3	f114r	26	chodaiin okar olkaiin	arch	3	3
+robust	3	T3	f114v	15	ochedain chedy okal chaiin	alch	2	3
+robust	3	T3	f114v	16	chdaiin chdal qokaiin	alch	3	3
+robust	3	T3	f114v	37	cheodaiiin qokar otaiin	arch	4	3
+robust	3	T1	f116r	5	dain sheed qokchdy otal chedy lkain	alch	2	2
+robust	3	T1	f116r	22	qokain chedy otar okalain	arch	2	2
+robust	3	T1	f116r	29	lkain chear aiin	arch	2	3

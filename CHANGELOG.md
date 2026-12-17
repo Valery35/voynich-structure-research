@@ -1,5 +1,13 @@
 # Change log · История версий
 
+## 1.0.6 · f80r / f103v · Avicenna / Авиценна
+
+Two hands share qokan … qotain. Four examples on M5 suggest the missing ending on f103v. The reverse test ties. Eight mappings of Avicenna’s qualities fail to identify stable meanings.
+
+У двух писцов совпадает рамка qokan … qotain. Четыре примера на M5 подсказывают окончание на f103v. Обратная проверка дает ничью. Восемь таблиц по Авиценне не дают устойчивого перевода свойств.
+
+[Interactive / Интерактивная версия](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/421.html?ru) · [Code, tables and report / Код, таблицы и отчет](https://github.com/Valery35/voynich-structure-research/tree/v1.0.6/experiments/421)
+
 ## 1.0.5 · f96r / f100 / f104v
 
 ### ASTRA 376–378 · One plant, two readings
