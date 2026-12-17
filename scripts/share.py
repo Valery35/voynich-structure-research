@@ -1,18 +1,50 @@
-from urllib.parse import quote
+from html import escape
+from urllib.parse import urlencode
 
 def share(tr, home, file):
-    url=home+file('cards')+'#cheody'
-    intro=tr('I’ve been reading other people’s code since the days of punched cards. In the Voynich manuscript, two lines caught my eye.',
-             'Чужой код я читал еще во времена перфокарт. В рукописи Войнича меня зацепили две строки.')
-    ask=tr('The edges stay put. What belongs in the middle? A property, an ingredient, or just a familiar turn of phrase?',
-           'Края остались на месте. Что меняется в середине? Свойство, ингредиент или просто привычный оборот?')
-    end=tr('In ASTRA I put 30 labels alongside the drawings and 541 lines from two transcriptions. You can switch readings, follow the same forms across folios and check where the pattern breaks. I’d love a counterexample. Which folio would you try next?',
-           'В проекте ASTRA я собрал 30 подписей, фрагменты рисунков и 541 строку в двух транскрипциях. Можно переключать чтения и переходить с листа на лист. Особенно интересны контрпримеры. На каком листе вы бы проверили эту догадку?')
-    case='f107v.26　qokain cheody qokain<br>f111v.16　qokain sheol qokain'
-    x=tr('Two Voynich lines, one change.','Две строки рукописи Войнича. Одна замена.')+'\n\n'+case.replace('<br>','\n')+'\n\n'+tr('What goes in the middle? Compare 30 labels and 541 lines in ASTRA. Counterexamples welcome.','Что стоит в середине? В ASTRA можно сопоставить 30 подписей и 541 строку. Ищу контрпримеры.')
-    assert len(x)+24<=280
-    return f"""<article><div class="eyebrow">ASTRA · v1.0.7</div><h1>{tr('Share the illustrated index','Поделиться справочником')}</h1>
-    <h2>Facebook</h2><section id="fb"><p>{intro}</p><p>{case}</p><p>{ask}</p><p>{end}</p><p>{url}</p></section>
-    <div class="actions"><button type="button" class="button" id="copy">{tr('Copy text','Скопировать текст')}</button><a href="https://www.facebook.com/sharer/sharer.php?u={quote(url,safe='')}" target="_blank" rel="noopener">{tr('Open Facebook','Открыть Facebook')} ↗</a></div>
-    <h2 id="x">X / Twitter</h2><p>{x.replace(chr(10),'<br>')}</p><a class="button" href="https://twitter.com/intent/tweet?text={quote(x,safe='')}&amp;url={quote(url,safe='')}" target="_blank" rel="noopener">{tr('Open draft in X','Открыть текст в X')} ↗</a></article>
-    <script>document.getElementById('copy').onclick=async function(){{let el=document.getElementById('fb');try{{await navigator.clipboard.writeText(el.innerText);this.textContent='{tr("Copied","Скопировано")}'}}catch{{window.getSelection().selectAllChildren(el);this.textContent='{tr("Use Ctrl+C","Нажмите Ctrl+C")}'}}}}</script>"""
+    url='https://github.com/Valery35/voynich-structure-research'+tr('', '/blob/main/README.ru.md')
+    slogan=tr('ASTRA. 600 years of debugging.', 'ASTRA. 600 лет отладки.')
+    ending=tr('Will write for food. Since 1423.', 'Пишем за еду. С 1423 года.')
+    facebook=[
+        tr("I've been reading other people's code since the days of punched cards. Now I've made it back to the 15th century.",
+           'Чужой код я читал еще во времена перфокарт. Теперь добрался до XV века.'),
+        tr("The Voynich manuscript. A medieval startup. Hungry young men willing to take on anything. A physician writes the technical specifications in a doctor's handwriting. The scribes implement whatever they can make out.",
+           'Рукопись Войнича. Средневековый стартап. Голодные юноши берутся за все. Лекарь составляет техническое задание почерком врача. Писцы реализуют его в меру своего понимания.'),
+        tr('Then the cybersecurity team gets involved.', 'Потом подключаются специалисты по информационной безопасности.'),
+        tr('Six hundred years of confidentiality. Even the client was locked out.', 'Конфиденциальность обеспечена на 600 лет. Включая заказчика.'),
+        tr("And punched cards hadn't even been invented yet.", 'А ведь даже перфокарт еще не было.'),
+        slogan,ending]
+    x=[
+        tr('The Voynich manuscript. A medieval startup.', 'Рукопись Войнича. Средневековый стартап.'),
+        tr("Specs in a doctor's handwriting. Developers working for food. Security delivered 600 years of confidentiality. Even the client was locked out.",
+           'ТЗ написано почерком врача. Разработчики работают за еду. Безопасники обеспечили конфиденциальность на 600 лет. Даже от заказчика.'),
+        slogan,ending]
+    text='\n\n'.join(x)
+    assert len(text)+2+23<=280
+    def post(key,name,paras,link,action):
+        pieces=[]
+        for i,para in enumerate(paras):
+            body=escape(para)
+            if key=='fb' and i==3:body=f'<strong>{body}</strong>'
+            if para==ending:body=f'<em>{body}</em>'
+            pieces.append(f'<p>{body}</p>')
+        return f"""<h2 id="{key}">{name}</h2><section>{''.join(pieces)}<p><a href="{url}">{url}</a></p></section>
+        <div class="actions"><button type="button" class="button" data-copy="{key}" aria-live="polite">{tr('Copy text and link','Скопировать текст и ссылку')}</button><a href="{escape(link)}" target="_blank" rel="noopener">{action} ↗</a></div>"""
+    fb_link='https://www.facebook.com/sharer/sharer.php?'+urlencode({'u':url})
+    x_link='https://twitter.com/intent/tweet?'+urlencode({'text':text+'\n','url':url})
+    return f"""<article><div class="eyebrow">ASTRA · {tr('Humour','Юмор')}</div>
+    <h1>{tr('Social posts','Тексты для публикаций')}</h1>
+    <a href="#fb">Facebook</a> · <a href="#x">X / Twitter</a>
+    {post('fb','Facebook',facebook,fb_link,tr('Open Facebook','Открыть Facebook'))}
+    <p><small>{tr('Facebook opens the link. Paste the copied text into the post.', 'Facebook откроет ссылку. Вставьте скопированный текст в поле публикации.')}</small></p>
+    {post('x','X / Twitter',x,x_link,tr('Open draft in X','Открыть текст в X'))}</article>
+    <script>
+    for (const b of document.querySelectorAll('[data-copy]')) b.onclick=async()=>{{
+      const section=document.getElementById(b.dataset.copy).nextElementSibling;
+      const text=Array.from(section.children,p=>p.textContent).join('\\n\\n');
+      try{{await navigator.clipboard.writeText(text);b.textContent='{tr("Copied","Скопировано")}'}}
+      catch{{window.getSelection().selectAllChildren(section);b.textContent='{tr("Use Ctrl+C","Нажмите Ctrl+C")}' }}
+    }};
+    function keepPlatform(){{document.querySelectorAll('.langs a').forEach(a=>a.hash=location.hash)}}
+    addEventListener('hashchange',keepPlatform);keepPlatform()
+    </script>"""

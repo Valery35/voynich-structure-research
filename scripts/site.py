@@ -19,6 +19,7 @@ for ru in [False,True]:
   desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
   if i=='logic':desc=tr('A reference entry for f96r, candidate degrees and related folios.','Карточка растения f96r, предполагаемые степени и связи с другими листами.')
   if i=='home':desc=idea
+  if i=='share':desc=tr('A medieval startup. Will write for food. Since 1423.','Средневековый стартап. Пишем за еду. С 1423 года.')
   if i=='cards':desc=tr('30 illustrated entries with transcriptions, candidate numbers and cross-references.','30 карточек с рисунками, транскрипциями, предполагаемыми числами и связями.')
   title=title.removeprefix('ASTRA · ')
   if i in ('literature','play','story','startup','matteo'):
@@ -42,7 +43,7 @@ for ru in [False,True]:
   if i=='cards':
    out=out.replace('</head>','<link rel="stylesheet" href="cards/view.css"></head>')
   Path('docs/'+file(i)).write_text(out)
- render('share',tr('Share the index','Поделиться справочником'),share(tr,home,file))
+ render('share',tr('Social posts','Тексты для публикаций'),share(tr,home,file))
  render('cards',tr('Illustrated index','Иллюстрированный указатель'),'<div id="desk"></div><script src="cards/data.js"></script><script src="cards/view.js"></script>')
  src=Path('research/'+lang+'/stages.md').read_text()
  items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
@@ -76,6 +77,7 @@ for ru in [False,True]:
 <div class="actions"><a class="button" href="#guide">{tr('Three ways in','Три текста проекта')} <span>↓</span></a><a class="textlink" href="{file('logic')}#f96r">{example} →</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
 {guide}
+<p><a class="textlink" href="{file('share')}">{tr('Social posts','Тексты для публикаций')} · Facebook / X →</a></p>
 <div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
 {Path('scripts/highlights.'+lang+'.html').read_text()}
 <section class="case" id="folio"><div><div class="eyebrow">ASTRA 261 &nbsp; / &nbsp; f17v</div><h2>{tr('The two words we missed','Два слова, которые мы пропустили')}</h2>
