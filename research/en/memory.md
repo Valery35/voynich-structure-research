@@ -4,12 +4,6 @@
 
 [Русский](../ru/memory.md) · [Maps and instructions](../../memory/README.md) · [Catalog in Russian](../../memory/catalog.md) · [Previous report](spacing.md)
 
-> No medieval scribe was interrogated and executed in the course of this study.
->
-> We are therefore unable to verify our findings by the methods customary in the period under review.
->
-> — [From the short story “It Wasn’t in the Contract”](../../stories/contract.md)
-
 **Within lines, the final sign of a token helps predict the next onset in all three groups. Across line breaks the evidence is weak.** The full preceding token adds a small, model-sensitive gain beyond its ending. These results leave encryption, copying and rule-based generation open.
 
 ## Research map

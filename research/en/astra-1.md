@@ -1,4 +1,25 @@
-# ASTRA 1.0 · Reverse engineering a fifteenth-century information system
+# ASTRA · Structural analysis of the Voynich manuscript
+
+[Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md)
+
+## Results and limitations
+
+The analysis uses two transcriptions of Beinecke MS 408. Agreement between IT and ZL helps identify stable readings. Both transcribe the same manuscript.
+
+### Recurrent forms on f80r and f103v
+
+| Hand | Line | Five opening tokens |
+|---|---|---|
+| 2 | f80r.45 | okain shedy **qokan** chedy **qotain** |
+| 3 | f103v.25 | sain olkeeey **qokan** oteedy **qotain** |
+
+Both lines contain the same third and fifth tokens. The intervening token differs. The comparison does not establish that the passages describe the same object.
+
+**Retrospective test.** We masked the ending of the fifth token. We excluded both target lines, the test sheet and all entries by the target hand. Four examples following a qok stem support qotain for f103v. All four occur on M5, two in one line. For f80r the two remaining examples disagree. Requiring exact qokan leaves no comparisons.
+
+**Test of the proposed meanings.** We compared 121 manuscript spans with 88 formulas containing two explicit grades in Book II of Avicenna’s Canon. We tested eight assignments of al/ar and ch/sh to four qualities. The best directional fit was common under shuffling within hand and sheet (2,000 permutations, p = 0.936). Adding the markers increased held-out prediction loss from 1.132 to 1.237 bits per span. Neither highlighted frame contains al/ar. The comparison does not identify a sign for cold or dryness.
+
+[Study 421, methods and tables](../../experiments/421/README.md) · [Interactive comparison](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [Archived software v1.0.6](https://doi.org/10.5281/zenodo.25338999)
 
 ## ASTRA 376–378 · One plant, two readings
 
@@ -8,14 +29,9 @@ Two pairs on f96r recur on opposite sides of f100. On f104v, three consecutive s
 
 [Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/378.html) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html#q) · [Study and data](../../experiments/378/article.en.md)
 
-
-[Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md)
-
-> The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
-
 ## General hypothesis
 
-**The Voynich manuscript was a collective effort to produce an illustrated specialist reference work or teaching manual in the first half of the fifteenth century using an imperfect system of encoding information.**
+We test the hypothesis that several scribes produced an illustrated reference work or teaching manual using a shared notation that may have lost distinctions in the source material.
 
 In our reconstruction, a compiler reduced structured material to a system of notation. The subject matter may have included medicine, pharmacology, astronomy and natural history. Scribes divided the work and resolved ambiguities as they arose. Flaws in a shared table, discrepancies between copies of the instructions, differences in training and incomplete checks could have erased distinctions in the source. Even a perfectly copied entry could then admit more than one reading.
 
@@ -26,7 +42,7 @@ In our reconstruction, a compiler reduced structured material to a system of not
 
 Both could be true. They call for separate tests. For the first, we looked for recurring [problem-and-solution patterns](../archive/S257.txt) and [numerical regularities](../archive/S256.txt). For the second, we asked whether [one of the five hands stood out as an instructor’s](../archive/S254.txt). Our strict problem template matched no more often than expected when shuffling words within paragraphs. We found neither a stable arithmetic key nor a hand we could confidently assign to an instructor. Both educational hypotheses remain open.
 
-The patron’s profession, the deadline and even the existence of working tables are unknown. The epigraph is a joke.
+The identity of a possible patron and the existence of shared working tables remain unknown.
 
 ## The ASTRA principle
 
@@ -94,8 +110,8 @@ The number 600 matches. The currencies differ, as do the objects of the two acco
 
 [Widemann’s house once belonged to the physician and botanist Leonhard Rauwolf](https://www.voynich.nu/history.html#widemann). Whether the library went with the house is an open question. The place to start is with the other books in the shipment. Independently identifying even one volume would give us old shelfmarks, numbering or ownership inscriptions to compare with MS 408. Even a confirmed sale in 1599 would leave open where the book was made in the fifteenth century and for whom.
 
-## Who checks the whole book?
+## Selection bias and reproducibility
 
-In our reconstruction everyone could have completed their own assignment competently. Who checked whether another person could read the book? We found a modern counterpart in our own work. An AI assistant can build a table, calculate a result and write a coherent account of it. All three steps can preserve the same selection error. That happened with the 82 pairs on f17v. We publish both the effect and the reason for revising it.
+The original comparison on f17v excluded two tokens by construction. The revised analysis reports the selection criterion and its effect on the result.
 
 **ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.** The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.

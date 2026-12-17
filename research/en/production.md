@@ -10,7 +10,7 @@ This is a research plan. ASTRA’s published results leave open whether there wa
 
 Imagine two signs joined by a fine stroke in an exemplar. One copyist takes the stroke to be part of a sign. Another thinks the pen merely trailed across the page. If two scribes consult the first copy, they may share a distinctive habit. A single decision could account for a hundred occurrences. Those occurrences would hardly constitute a hundred independent pieces of evidence about the origin of the variant.
 
-[Brother Matteo’s story](../../stories/contract.md) illustrates this possibility. The physician, the three copies and the division of labour among five people are fictional. The number of exemplars, if any, remains an open question.
+The number of exemplars, if any, remains unknown.
 
 ## From observation to explanation
 
@@ -24,16 +24,16 @@ Agreement between two transcriptions of one manuscript shows robustness to the c
 
 ## Six working models
 
-The names distinguish possible causes. Several may contribute to a single feature. The last column describes what would weaken each explanation.
+Several may contribute to a single feature. The last column describes what would weaken each explanation.
 
 | Model | How the feature arises | Test and reason to reconsider |
 |---|---|---|
-| **Archetype · Common exemplar** | Several scribes inherit the same rules. | Infer a rule without one hand and predict its variants. A common exemplar has less support if it adds no predictive value after accounting for section and position. |
-| **Medicus · System designer** | Two distinct passages yield the same written form. | Demonstrate two readings of a single encoded passage from a known text. If admissible boundaries and context always resolve the collision, this example of information loss falls away. |
-| **Exemplar · Working copy** | Several users of one table reproduce a single copying error. | Use one set of variants to predict which hands share another rare feature. If the grouping changes with section or transcription, the case for a shared copy weakens. |
-| **Matteo · Writing by analogy** | A scribe consults an earlier passage. | Compare similar forms above and below the target at equal distances, controlling for line composition. Equal predictive value in both directions leaves the direction of copying unresolved. |
-| **Pietro · Interpreting instructions** | A scribe consistently resolves an ambiguity in a particular way. | Test the same hand in another section. A choice that follows the subject and fails to travel with the hand weakens the case for an individual rule. |
-| **Bartolomeo · Workshop practice** | Limited space or a late amendment changes the way a scribe writes. | Check shortening against available space on the scan. For an amendment, look for several rules changing together in an independently established production sequence. Without that chronology, we cannot tell which version came first. |
+| **Common exemplar** | Several scribes inherit the same rules. | Infer a rule without one hand and predict its variants. A common exemplar has less support if it adds no predictive value after accounting for section and position. |
+| **Loss of distinctions during encoding** | Two distinct passages yield the same written form. | Demonstrate two readings of a single encoded passage from a known text. If admissible boundaries and context always resolve the collision, this example of information loss falls away. |
+| **Working copy** | Several users of one table reproduce a single copying error. | Use one set of variants to predict which hands share another rare feature. If the grouping changes with section or transcription, the case for a shared copy weakens. |
+| **Writing by analogy** | A scribe consults an earlier passage. | Compare similar forms above and below the target at equal distances, controlling for line composition. Equal predictive value in both directions leaves the direction of copying unresolved. |
+| **Interpreting instructions** | A scribe consistently resolves an ambiguity in a particular way. | Test the same hand in another section. A choice that follows the subject and fails to travel with the hand weakens the case for an individual rule. |
+| **Workshop practice** | Limited space or a late amendment changes the way a scribe writes. | Check shortening against available space on the scan. For an amendment, look for several rules changing together in an independently established production sequence. Without that chronology, we cannot tell which version came first. |
 
 ## A first experiment with working copies
 

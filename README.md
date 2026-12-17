@@ -2,25 +2,17 @@
 
 **English** · [Русский](README.ru.md)　|　[Stages 1–264](research/en/stages.md) · [Stages 265–283](research/en/265-283.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
 
+**[Research report](research/en/astra-1.md)** · [Essays and fiction](stories/README.md)
+
+ASTRA studies variation in the Voynich manuscript across scribal hands, sheets and transcriptions. The analysis identifies recurring forms. Their meanings and numerical values remain unknown.
+
 *ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
 
 [Check the 82 matches out of 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [All versions](https://doi.org/10.5281/zenodo.25252699)
 
 **[ASTRA 421 · Can we read “cold and dry”?](experiments/421/README.md)** · [Compare the mappings](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6) · [DOI 10.5281/zenodo.25338999](https://doi.org/10.5281/zenodo.25338999)
 
-Two hands share qokan … qotain. Four examples on M5 suggest the missing ending on f103v. The reverse test ties. Eight mappings of Avicenna’s qualities fail to identify stable meanings.
-
-![ASTRA · 600 years of debugging](docs/cover.png)
-
-[Project website · source files](docs/) · [Visual identity](BRAND.md)
-
-**The Voynich manuscript. The first IT project in history to outlive its developers, its client and six centuries of attempts to make sense of the documentation.**
-
-And punched cards hadn’t even been invented yet.
-
-*ASTRA. 600 years of debugging.*
-
-[Read online](https://astra-voynich.burblingblock8.chatgpt.site/340-en.html)
+The ending of qot… on f103v was masked retrospectively. Four examples from a single sheet support qotain. The reverse comparison ties. The test did not establish a correspondence with Avicenna’s four qualities.
 
 ## ASTRA 376–378 · One plant, two readings
 
@@ -32,29 +24,11 @@ Two pairs on f96r recur on opposite sides of f100. On f104v, three consecutive s
 
 Three stars on f112v. All three paragraph openings beginning with `pcho` contain `olkeedy`. The pattern fails on f115v. Compare the scans and rerun the test in two transcriptions.
 
+[Read online](https://astra-voynich.burblingblock8.chatgpt.site/340-en.html)
+
 ## [Stages 265–283 · How a Voynich entry is put together](research/en/265-283.md)
 
 The label `otaiin otain` recurs in the writing of two other hands. We follow it from a zodiac ring to Quire 20, test two numerical scales and model an error a scribe can repeat without a single slip.
-
-## [We deciphered the Voynich manuscript. No need to read it.](docs/essay/en.md)
-
-[Read online and take the five-slip exam](https://astra-voynich.burblingblock8.chatgpt.site/#en)
-
-**We write for food. Since 1423.** An essay and five examination slips for scribes. [Download the interactive essay and printable slips](https://github.com/Valery35/voynich-structure-research/raw/refs/heads/main/docs/essay/ASTRA-exam.zip)
-
-## [The story of a startup · Bologna, 1423](stories/startup.md)
-
-Nine chapters about five scribes, three originals and the first employee in six centuries to fail the exam. Each chapter links to an ASTRA experiment.
-
-[Two and two](stories/startup.md#ch2) · [Nine sparrows](stories/startup.md#ch4) · [Technical support, 1912](stories/startup.md#ch8) · [AI takes the exam](stories/startup.md#ch9)
-
-**[Much Ado About Nothing](stories/play.md)** · A tragicomedy in five acts with a six-century interval.
-
-**[We read the Voynich manuscript](stories/first-reading.md)** · A literary afterword
-
-“How long did it take her to miss those two words?”<br>
-“A fraction of a second.”<br>
-“Dear God,” said Matteo wistfully. “Imagine how many mistakes you could have made by Easter!”
 
 ## ASTRA 1.0 · A fifteenth-century information system
 
@@ -63,16 +37,6 @@ Nine chapters about five scribes, three originals and the first employee in six 
 **Working hypothesis** — a group of scribes produced an illustrated reference work or teaching manual. Their notation may have erased distinctions in the source. Teaching readers and training scribes are two separate, open questions.
 
 On f76r the same stem s takes two endings. The database holds 721 ZL and 752 IT records from two readings of one manuscript. Numerical values, occupations and a translation remain unknown. The report includes tests that changed our conclusions, including a selection error on f17v.
-
-### Project history
-
-> The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.
-
-> No medieval scribe was interrogated and executed in the course of this study.
->
-> We are therefore unable to verify our findings by the methods customary in the period under review.
->
-> — [From the short story “It Wasn’t in the Contract”](stories/contract.md)
 
 [Reconstructing how the manuscript was made](research/en/production.md) · Six working models and a plan to test whether scribes inherited a common error.
 
@@ -111,8 +75,6 @@ Shuffling nearly all letters of Dante preserved 44,430 marker choices in one syn
 ## A note from the author
 
 The Voynich Manuscript has fascinated me for years. I hope to contribute to the study and decipherment of the manuscript and to better understand how and why it was created.
-
-I was reading other people’s code back in the days of punched cards. Looking at this manuscript, I find myself asking a familiar question. What did the author intend, and what happened along the way to the finished book?
 
 I’ve had good results using artificial intelligence in my work developing applications for geographic information systems (GIS). It has also helped me with database work, design, and data analysis. That experience inspired me to explore how AI might help me study the manuscript.
 
