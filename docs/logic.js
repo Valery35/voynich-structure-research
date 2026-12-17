@@ -17,6 +17,14 @@
     box.append(...buttons, note);
     buttons[0].click();
   }
+  const degrees = byId('degrees').nextElementSibling;
+  panel('degrees', ['IT', 'ZL'], mode => {
+    const values = [...degrees.tBodies[0].rows].map(row => {
+      for (const i of [2, 3]) row.cells[i].classList.toggle('hit', i === mode + 2);
+      return row.cells[mode + 2].textContent.trim().split(' ').pop();
+    });
+    return values.join(' · ') + t(' — line 12 gives ', ' — в строке 12 ') + values.at(-1);
+  });
   const lines = [...byId('frame').nextElementSibling.tBodies[0].rows];
   panel('frame', [t('Matches','Совпадения'), t('Differences','Различия')], mode => {
     const hits = [];

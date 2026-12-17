@@ -1,21 +1,26 @@
-# ASTRA · The Logic of the Voynich Manuscript
+# ASTRA · The Voynich Manuscript
 
-**English** · [Русский](README.ru.md)　/　Beinecke MS 408
+**English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/index.html) · Beinecke MS 408
 
-**[Explore the Logic of the Manuscript →](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)**　[Read on GitHub](research/en/logic.md)
+What can we learn about a book before we can read its words? ASTRA proposes that several scribes compiled an illustrated working book for reference and training in the fifteenth century.
 
-**The ASTRA hypothesis.** The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.
+In a reference book, readers can find a property by its place in an entry. Scribes copying a shared exemplar can preserve both that order and a mistake in the original. ASTRA asks which patterns survive a change of hand and which disappear on another sheet.
 
-Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.
+## Three ways into ASTRA
 
-This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
+### 01 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
-The [research report](research/en/astra-1.md#findings) covers boundaries, scribal variation and links between folios. The [three-copy experiment](experiments/275/README.md) shows why a consistent reading can be wrong.
+**How was the book organized?** A reconstructed entry links a plant drawing, repeated labels and proposed numerical values. Switch between two readings to see where II becomes III. [GitHub](research/en/logic.md)
 
-[Compare lines](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#frame) · [Switch transcriptions](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#readings) · [Derive 3 3 3 2 2 2](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#rows) · [Check the scans](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#scans)
+[Plant entry · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [Compare II and III](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#degrees)
 
-- [Research report](research/en/astra-1.md) covers findings, methods, primary sources and limitations. [Web edition](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
-- [Essays and fiction](stories/README.md) imagine the workshop and its scribes. [Web edition](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+### 02 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
+
+**What can we verify?** The evidence behind the reconstruction, from 25,864 recovered spaces to a simulation showing how three faulty tables can yield a consistent wrong answer. Includes sources, data and counterexamples. [GitHub](research/en/astra-1.md)
+
+### 03 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+
+**Who might have made it?** An imagined workshop seen through the eyes of its scribes. Deadlines, pay and an ambiguous instruction give the same task a different meaning for each person. [GitHub](stories/README.md)
 
 ### Independent verification
 

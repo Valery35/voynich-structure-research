@@ -1,5 +1,6 @@
 """Rebuild both static editions from the checked-in bilingual research and fiction."""
 from pathlib import Path
+from overview import overview
 import csv,os,subprocess,re,html
 os.chdir(Path(__file__).resolve().parents[1])
 base='https://github.com/Valery35/voynich-structure-research'
@@ -14,10 +15,13 @@ for ru in [False,True]:
  links={'logic':tr('Logic','Логика'),'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Essays & fiction','Литература')}
  def render(i,title,body):
   desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
+  if i=='logic':desc=tr('A reference entry for f96r, candidate degrees and related folios.','Карточка растения f96r, предполагаемые степени и связи с другими листами.')
+  if i=='home':desc=idea
   title=title.removeprefix('ASTRA · ')
   if i in ('literature','play','story','startup','matteo'):
    desc=tr('Essays and fiction inspired by the Voynich manuscript.','Эссе и художественные тексты по мотивам рукописи Войнича.')
   nav=''.join(f'<a href="{file(k)}" {"aria-current=page" if k==i else ""}>{v}</a>' for k,v in links.items())
+  if i!='home':nav=f'<a href="{root}#guide">{tr("Overview","Обзор")}</a>'+nav
   brand=f'<a class="brand" href="{root}"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a>'
   out=f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="{desc}"><meta property="og:title" content="{title} · ASTRA"><meta property="og:description" content="{desc}"><meta property="og:image" content="{home}cover.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="{tr('ru','en')}" href="{file(i,True)}"><link rel="stylesheet" href="style.css"></head>
@@ -57,12 +61,14 @@ for ru in [False,True]:
    entry(n,ledger if path=='-' else path,tr(late[int(n)][0],title),note)
  total=len(rows)
  assert total==max(late)
+ idea,guide,example=overview(lang,home,file)
  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
-<p>{tr('ASTRA proposes that this illustrated working book from the fifteenth century preserves both a shared order of entries and differences between scribes.','По гипотезе ASTRA, перед нами иллюстрированная рабочая книга XV века. В ней сохранились и общий порядок записи, и различия между писцами.')}</p>
-<div class="actions"><a class="button" href="{file('logic')}">{tr('The Logic of the Manuscript','Логика манускрипта')} <span>→</span></a><a class="textlink" href="{file('report')}">{tr('Research report','Научный отчет')} →</a></div></div>
+<p>{idea}</p>
+<div class="actions"><a class="button" href="#guide">{tr('Three ways in','Три текста проекта')} <span>↓</span></a><a class="textlink" href="{file('logic')}#f96r">{example} →</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
+{guide}
 <div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
 {Path('scripts/highlights.'+lang+'.html').read_text()}
 <section class="case" id="folio"><div><div class="eyebrow">ASTRA 261 &nbsp; / &nbsp; f17v</div><h2>{tr('The two words we missed','Два слова, которые мы пропустили')}</h2>
@@ -86,7 +92,11 @@ for ru in [False,True]:
    body=body.replace(base+'/blob/main/docs/cover.png','cover.png')
   content=subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=body,text=True)
   if i=='logic':
-   content=re.sub(r'<!-- (frame|readings|rows|scans) -->',r'<div class="switch" id="\1"></div>',content)
+   content=content.replace(base+'/blob/main/experiments/378/f96r.jpg','f96r.jpg')
+   content=re.sub(r'<h2 id="f96r--[^"]+">','<h2 id="f96r">',content)
+   content=content.replace('<p><a href="f96r.jpg">','<p class="specimen"><a href="f96r.jpg">')
+   content=content.replace(' /></a></p>', ' /></a><small>Beinecke MS 408 · Yale University Library<br>f96r · 1006244</small></p>',1)
+   content=re.sub(r'<!-- (frame|readings|rows|scans|degrees) -->',r'<div class="switch" id="\1"></div>',content)
    render(i,title,f'<article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>{title}</h1>{content}</article><script defer src="logic.js"></script>')
    continue
   if i=='literature':

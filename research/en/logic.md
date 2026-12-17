@@ -10,16 +10,60 @@ Repetition has a practical use in such a book. When two plant entries follow the
 
 This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
 
+## f96r · Plant with a drooping head
+
+**Herbal · Hand 1 · Currier A · 13 lines**
+
+[![Plant on f96r. Beinecke MS 408, Yale University Library, image 1006244](../../experiments/378/f96r.jpg)](../../experiments/378/f96r.jpg)
+
+**Distinctive features.** The head bends downwards. Eight green rosettes have narrow, curved lobes. A ring marks the stem. Spindle-shaped swellings branch off two underground axes.
+
+**Identification.** The roots suggest a herbaceous peony, the foliage a lupin. The head fits the peony poorly and the roots are hard to explain for a lupin. The entry takes its title from the drawing pending identification.
+
+**Index term — `cpheor`.** Line 1 contains the pair `cpheol cpheor`. The rare second form makes a useful search key. The entry itself opens with `tor`.
+
+### Proposed characteristics and degrees
+
+Line 5 opens with **`daiin chodaiin`**. If the stem names a characteristic and the ending gives its degree, a modern entry would read as follows.
+
+> **Characteristic D — degree III.**<br>
+> **Characteristic CHOD — degree III.**
+
+D and CHOD are provisional names taken from the remaining stems. Another division of `chodaiin` is `cho + daiin`. In that reading the second word repeats the first with a qualifier. The boundary determines how many properties we count.
+
+**All six candidate numerical positions under this model.** We assign I to `an`, II to `ain`, III to `aiin` and IV to `aiiin`. Roman numerals represent our proposed scale. IT and ZL are two transcriptions of the same folio.
+
+<!-- degrees -->
+
+| Line | Stem | IT | ZL |
+|---|---|---|---|
+| 3 | to | `toaiin` III | `toaiin` III |
+| 5 | d | `daiin` III | `daiin` III |
+| 5 | chod | `chodaiin` III | `chodaiin` III |
+| 8 | d | `daiin` III | `daiin` III |
+| 11 | no stem | `aiin` III | `aiin` III |
+| 12 | cheod | `cheodain` II | `cheodaiin` III |
+
+**Reading the entry.** D retains III on lines 5 and 8. Switching from IT to ZL changes only the final value. The standalone `aiin` on line 11 has no clear referent. Three forms intervene between it and `cheody`.
+
+**Comparison with Avicenna.** The Canon assigns lupin heat I and dryness II. Peony is described as “hot, but not intensely.” Neither entry warrants assigning heat and dryness to our III and III.
+
+### Related entries and labels
+
+| Address | What connects the entries |
+|---|---|
+| f88v.3 · f17v.21 | `cpheor` appears as a label on f88v. On f17v it is immediately followed by `daiin`. |
+| f100v.17 · f100r.26 | Line 5 ends in `qokeol okol`, also on the verso of folio 100. The pair `chol cholody` from line 6 occurs on its recto. |
+| f104v.27–28 | On f96r `sheol` occurs on lines 2 and 8 before `cheody` on line 11. On f104v three consecutive instances of `sheol` precede a line ending in `cheody`. |
+| f105v.16 · hand 3 | One line contains `daiin`, then `aiin cpheor aiin`, then `chodaiin`. The two forms from line 5 retain their order but are now separated. |
+
+On f105v the same elements recur in a different phrase. Of the five words ending in `aiin` on that line, two flank our index term. This gives us a location to compare with f96r. Whether the two entries concern the same plant remains open.
+
+[All 13 lines, illustrations and extracts from the Canon](../../experiments/378/article.en.md) · [IT](../../experiments/378/IT.txt) · [ZL](../../experiments/378/ZL.txt) · [Atlas](https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas)
+
 ## What survives in the writing
 
 **First finding. Boundaries can be recovered.** We removed spaces and trained a model on other bifolios. It recovered 25,864 of 29,166 ZL spaces, missed 3,302 and inserted 2,648 extra ones. Among fragments of at least 20 signs, only 29.1% were recovered intact. Finding a single space is much easier than segmenting an entire line correctly. [Spacing experiment](01-prediction.md)
-
-**Second finding. Repeated pairs connect folios.** Two adjacent lines on f96r contain different pairs. One recurs on the front of folio 100 and the other on the back.
-
-| f96r | Pair | Folio 100 |
-|---|---|---|
-| Line 5 | `qokeol okol` | f100v.17 |
-| Line 6 | `chol cholody` | f100r.26 |
 
 Of [30 selected forms](../../experiments/378/catalog.tsv), 28 occur in Quire 20. The resulting index helps readers compare pages. Turning it into a plant glossary would require identifying the referent of each label.
 
