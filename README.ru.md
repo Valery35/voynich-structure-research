@@ -6,7 +6,7 @@
 
 [Проверить 82 совпадения из 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
 
-**[ASTRA 421 · Как прочитать «холодное и сухое»?](experiments/421/README.md)** · [Проверить таблицы](https://astra-voynich.burblingblock8.chatgpt.site/421.html?ru) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6)
+**[ASTRA 421 · Как прочитать «холодное и сухое»?](experiments/421/README.md)** · [Проверить таблицы](https://astra-voynich.burblingblock8.chatgpt.site/421.html?ru) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6) · [DOI 10.5281/zenodo.25338999](https://doi.org/10.5281/zenodo.25338999)
 
 У двух писцов совпадает рамка qokan … qotain. Четыре примера на M5 подсказывают окончание на f103v. Обратная проверка дает ничью. Восемь таблиц по Авиценне не дают устойчивого перевода свойств.
 
