@@ -1,16 +1,25 @@
-# ASTRA · Voynich Manuscript Research
+# ASTRA · The Logic of the Voynich Manuscript
 
-**English** · [Русский](README.ru.md)　|　[Stages 1–264](research/en/stages.md) · [Stages 265–283](research/en/265-283.md) · [Data and methods](data/README.md) · [Authorship](AUTHORS.md)
+**English** · [Русский](README.ru.md)　/　Beinecke MS 408
 
-**[Research report](research/en/astra-1.md)** · [Essays and fiction](stories/README.md)
+**[Explore the Logic of the Manuscript →](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)**　[Read on GitHub](research/en/logic.md)
 
-[External verification](experiments/review/README.md) · [IT and ZL loci](experiments/review/loci.tsv) · [Journal 284–421](experiments/review/stages.tsv)
+What stays the same when the scribe changes? On f80r.45 and f103v.25, `qokan` occupies the third position and `qotain` the fifth. The word between them changes. Four interactive examples take you from a pattern like this to a test on another folio. Word meanings and numerical values remain open questions.
 
-ASTRA studies variation in the Voynich manuscript across scribal hands, sheets and transcriptions. The analysis identifies recurring forms. Their meanings and numerical values remain unknown.
+[Compare lines](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#frame) · [Switch transcriptions](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#readings) · [Derive 3 3 3 2 2 2](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#rows) · [Check the scans](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#scans)
 
-*ASTRA 1.0 · Research hypothesis · Beinecke MS 408*　|　[MIT License](LICENSE) · [Scope and third-party materials](NOTICE.md)
+- [Research report](research/en/astra-1.md) covers findings, methods, primary sources and limitations. [Web edition](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
+- [Essays and fiction](stories/README.md) imagine the workshop and its scribes. [Web edition](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
-[Check the 82 matches out of 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [All versions](https://doi.org/10.5281/zenodo.25252699)
+### Independent verification
+
+[Instructions](experiments/review/README.md) · [IT and ZL lines](experiments/review/loci.tsv) · [Audit of 82 pairs](experiments/261/README.md) · [Data and methods](data/README.md)
+
+Stages [1–264](research/en/stages.md) · [265–283](research/en/265-283.md) · [284–421](experiments/review/stages.tsv)
+
+[Credits](AUTHORS.md) · [MIT](LICENSE) · [Third-party materials](NOTICE.md) · [Zenodo versions](https://doi.org/10.5281/zenodo.25252699)
+
+## ASTRA 421 · Avicenna’s four qualities
 
 **[ASTRA 421 · Can we read “cold and dry”?](experiments/421/README.md)** · [Compare the mappings](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6) · [DOI 10.5281/zenodo.25338999](https://doi.org/10.5281/zenodo.25338999)
 

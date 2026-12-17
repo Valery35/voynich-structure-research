@@ -1,6 +1,6 @@
 # ASTRA · Structural analysis of the Voynich manuscript
 
-[Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md)
+[Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md) · [The Logic of the Manuscript](logic.md)
 
 <a id="findings"></a>
 

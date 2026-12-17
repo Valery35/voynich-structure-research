@@ -1,16 +1,25 @@
-# ASTRA · Исследование рукописи Войнича
+# ASTRA · Логика манускрипта Войнича
 
-[English](README.md) · **Русский**　|　[Этапы 1–264](research/ru/stages.md) · [Этапы 265–283](research/ru/265-283.md) · [Данные и методы](data/README.md) · [Авторство](AUTHORS.md)
+**Русский** · [English](README.md)　/　Beinecke MS 408
 
-**[Научный отчет](research/ru/astra-1.md)** · [Эссе и художественные тексты](stories/README.ru.md)
+**[Открыть «Логику манускрипта» →](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html)**　[Читать на GitHub](research/ru/logic.md)
 
-[Внешняя проверка](experiments/review/README.md) · [Строки в IT и ZL](experiments/review/loci.tsv) · [Журнал 284–421](experiments/review/stages.tsv)
+Что сохраняется при смене писца? На f80r.45 и f103v.25 в третьей позиции стоит `qokan`, в пятой — `qotain`. Между ними меняется одно слово. В четырех опытах можно пройти путь от такого наблюдения до проверки правила на другом листе. Значения слов и числовая шкала остаются гипотезами.
 
-ASTRA исследует различия между записями разных писцов, листами и транскрипциями рукописи Войнича. В тексте выявлены повторяющиеся формы. Их смысл и численные значения пока неизвестны.
+[Сравнить строки](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#frame) · [Сменить транскрипцию](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#readings) · [Получить ряд 3 3 3 2 2 2](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#rows) · [Проверить по снимкам](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#scans)
 
-*ASTRA 1.0 · Исследовательская гипотеза · Beinecke MS 408*　|　[Лицензия MIT](LICENSE) · [Условия для сторонних материалов](NOTICE.md)
+- [Научный отчет](research/ru/astra-1.md) — результаты, методы, первоисточники и ограничения. [На сайте](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html)
+- [Эссе и художественный цикл](stories/README.ru.md) — воображаемая мастерская и ее писцы. [На сайте](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
 
-[Проверить 82 совпадения из 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [DOI 10.5281/zenodo.25322921](https://doi.org/10.5281/zenodo.25322921) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
+### Независимая проверка
+
+[Инструкция](experiments/review/README.md) · [Строки IT и ZL](experiments/review/loci.tsv) · [Проверка 82 пар](experiments/261/README.md) · [Данные и методы](data/README.md)
+
+Этапы [1–264](research/ru/stages.md) · [265–283](research/ru/265-283.md) · [284–421](experiments/review/stages.tsv)
+
+[Авторство](AUTHORS.md) · [MIT](LICENSE) · [Сторонние материалы](NOTICE.md) · [Архив версий Zenodo](https://doi.org/10.5281/zenodo.25252699)
+
+## ASTRA 421 · Четыре свойства у Авиценны
 
 **[ASTRA 421 · Как прочитать «холодное и сухое»?](experiments/421/README.md)** · [Проверить таблицы](https://astra-voynich.burblingblock8.chatgpt.site/421.html?ru) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6) · [DOI 10.5281/zenodo.25338999](https://doi.org/10.5281/zenodo.25338999)
 

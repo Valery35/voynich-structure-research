@@ -1,6 +1,6 @@
 # ASTRA · Essays and fiction
 
-[Русский](README.ru.md) · [Research report](../research/en/astra-1.md)
+[Русский](README.ru.md) · [Research report](../research/en/astra-1.md) · [The Logic of the Manuscript](../research/en/logic.md)
 
 These texts use fictional characters, dialogue and modern analogies. They provide no evidence for the history or content of MS 408.
 

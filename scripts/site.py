@@ -11,9 +11,9 @@ for ru in [False,True]:
   rus=ru!=other
   return (('ru' if rus else 'index') if i=='home' else i+('.ru' if rus else ''))+'.html'
  root=file('home')
- links={'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Essays & fiction','Литература')}
+ links={'logic':tr('Logic','Логика'),'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Essays & fiction','Литература')}
  def render(i,title,body):
-  desc=tr('A workshop hypothesis, 264 research stages and the two words we missed on folio 17v.','Гипотеза мастерской, 264 этапа исследования и два слова, которые мы пропустили на листе 17v.')
+  desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
   title=title.removeprefix('ASTRA · ')
   if i in ('literature','play','story','startup','matteo'):
    desc=tr('Essays and fiction inspired by the Voynich manuscript.','Эссе и художественные тексты по мотивам рукописи Войнича.')
@@ -27,7 +27,7 @@ for ru in [False,True]:
 <script src="site.js"></script></body></html>"""
   if i in ('literature','play','story','startup','matteo'):
    out=out[:out.index('<footer>')]+f"""<footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{file('report')}#sources">{tr('Sources in the report','Источники в отчете')} →</a>"""+out[out.index('</footer>'):]
-  if i in ('home','report','archive'):
+  if i in ('home','report','archive','logic'):
    out=out.replace(home+'cover.png',home+'herb.svg')
   if i=='home':
    legacy="""<script>if(['#en','#ru'].includes(location.hash))location.replace('https://astra-voynich.burblingblock8.chatgpt.site/essay.html'+location.hash)</script>"""
@@ -36,10 +36,10 @@ for ru in [False,True]:
  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
-<p>{tr('We compare two transcriptions to study repeated forms across scribal hands. The meanings of these forms remain unknown.','Мы сопоставляем две транскрипции и изучаем повторяющиеся формы у разных писцов. Значения этих форм пока неизвестны.')}</p>
-<div class="actions"><a class="button" href="{file('report')}">{tr('Read the report','Научный отчет')} <span>→</span></a><a class="textlink" href="#folio">{tr('Try the experiment','Проверить самим')} ↓</a></div></div>
+<p>{tr('What stays the same when the scribe changes? Compare two lines, count the strokes and test a prediction on a new folio in four interactive examples.','Что сохраняется при смене писца? В четырех интерактивных опытах сравните строки, сосчитайте черты и проверьте прогноз на другом листе.')}</p>
+<div class="actions"><a class="button" href="{file('logic')}">{tr('The Logic of the Manuscript','Логика манускрипта')} <span>→</span></a><a class="textlink" href="{file('report')}">{tr('Research report','Научный отчет')} →</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
-<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',264,tr('Research stages','Этапа исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
+<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('logic',4,tr('Interactive examples','Опыта')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
 {Path('scripts/highlights.'+lang+'.html').read_text()}
 <section class="case" id="folio"><div><div class="eyebrow">ASTRA 261 &nbsp; / &nbsp; f17v</div><h2>{tr('The two words we missed','Два слова, которые мы пропустили')}</h2>
 <p>{tr('Every pair had the same count of i signs. Our rule required a word on the left. What happens when we include the two line starters, qoain and dain?','Во всех парах совпало число знаков i. По нашему правилу слева должно было стоять слово. Что изменится, если вернуть два слова в начале строк, qoain и dain?')}</p>
@@ -51,7 +51,7 @@ for ru in [False,True]:
  items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
  assert len(items)==264
  render('archive',links['archive'],f"""<article class="archive"><div class="eyebrow">ASTRA 1.0 / 001–264</div><h1>{tr('Research index','Реестр исследований')}</h1><p>{tr('Search summaries by keyword or stage number. Each result links to a Russian research note.','Поиск по номеру этапа или словам в выводах. Каждая строка открывает архивный отчёт.')}</p><div class="search"><input type="search" aria-label="{tr('Search','Поиск')}" placeholder="{tr('Try 261, aiin, line…','Например, 261, aiin, строка…')}"><output aria-live="polite">264 / 264</output></div>"""+''.join(f'<a class="row" href="{base}/blob/main/{os.path.normpath("research/"+lang+"/"+url)}"><b>{int(n):03}</b><span>{html.escape(s)}</span>→</a>' for n,url,s in items)+'</article>')
- paths={'literature':Path('stories/README'+tr('','.ru')+'.md'),'play':Path('stories/play'+tr('','.ru')+'.md'),'startup':Path('stories/startup'+tr('','.ru')+'.md'),'report':Path('research/'+lang+'/astra-1.md'),'story':Path('stories/first-reading'+tr('','.ru')+'.md'),'matteo':Path('stories/contract'+tr('','.ru')+'.md')}
+ paths={'logic':Path('research/'+lang+'/logic.md'),'literature':Path('stories/README'+tr('','.ru')+'.md'),'play':Path('stories/play'+tr('','.ru')+'.md'),'startup':Path('stories/startup'+tr('','.ru')+'.md'),'report':Path('research/'+lang+'/astra-1.md'),'story':Path('stories/first-reading'+tr('','.ru')+'.md'),'matteo':Path('stories/contract'+tr('','.ru')+'.md')}
  for i,path in paths.items():
   md=path.read_text().splitlines();title=md[0][2:]
   def link(m):
@@ -64,6 +64,10 @@ for ru in [False,True]:
   if i=='literature':
    body=body.replace(base+'/blob/main/docs/cover.png','cover.png')
   content=subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=body,text=True)
+  if i=='logic':
+   content=re.sub(r'<!-- (frame|readings|rows|scans) -->',r'<div class="switch" id="\1"></div>',content)
+   render(i,title,f'<article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>{title}</h1>{content}</article><script defer src="logic.js"></script>')
+   continue
   if i=='literature':
    render(i,title,f'<article><div class="eyebrow">ASTRA / {links[i]}</div><h1>{title}</h1>{content}</article>')
    continue
