@@ -25,6 +25,8 @@ for ru in [False,True]:
 <main>{body}</main>
 <footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{base}/blob/main/data/README.md">{tr('Sources','Источники')} →</a><a href="{base}/releases/tag/v1.0.6">v1.0.6 →</a><a href="https://doi.org/10.5281/zenodo.25338999">DOI 10.5281/zenodo.25338999</a></footer>
 <script src="site.js"></script></body></html>"""
+  if i in ('literature','play','story','startup','matteo'):
+   out=out[:out.index('<footer>')]+f"""<footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{file('report')}#sources">{tr('Sources in the report','Источники в отчете')} →</a>"""+out[out.index('</footer>'):]
   if i in ('home','report','archive'):
    out=out.replace(home+'cover.png',home+'herb.svg')
   if i=='home':

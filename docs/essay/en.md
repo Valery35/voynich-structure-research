@@ -2,11 +2,11 @@
 
 *600 years of debugging*
 
-[Valery35](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/AUTHORS.md) · With AI assistance from Astra 6.3 · An essay based on [ASTRA 1.0](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/en/astra-1.md)
+[Valery35](https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md) · With AI assistance from Astra 6.3 · An essay based on [the ASTRA research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
 
 I’ve been reading other people’s code since the days of punched cards. When somebody tells me that nobody has managed to read the documentation in six hundred years, my first question is whether the client ever tried.
 
-With the [Voynich manuscript](https://collections.library.yale.edu/catalog/2002046) we ran into an early difficulty. We couldn’t find the client.
+With the Voynich manuscript we ran into an early difficulty. We couldn’t find the client.
 
 We did find a volunteer willing to read anything we put in front of it, in any language, including several as yet unknown to science. That was how artificial intelligence joined the project.
 
@@ -26,13 +26,13 @@ Where did the scribe leave his?
 
 **That was when we moved the problem from our computer to his desk.** Picture an open book, a sheet of parchment, a quill and an inkwell. It’s the fifteenth century. From now on, for every operation we asked the scribe to perform, we wanted to know what he’d be doing when he ran out of room on the line.
 
-[The Getty Museum shows](https://www.getty.edu/art/exhibitions/making/) how parchment was prepared, a page ruled and a quill cut. Even the angle of the cut affected the appearance of the script. And here we were, hoping to extract an extra bit of information from the way two strokes joined.
+The Getty Museum shows how parchment was prepared, a page ruled and a quill cut. Even the angle of the cut affected the appearance of the script. And here we were, hoping to extract an extra bit of information from the way two strokes joined.
 
 Suppose the cipher calls for copying out all the words of one length, then those of another, then putting them back in order. A medieval scribe was perfectly clever enough to do it. I wanted to know what he was getting paid. How did he mark the words he’d done? How did he find his place again? How many times did he have to copy the same page?
 
 Let’s try a cheaper version. The last mark he made is still in plain sight. Let it tell him how many letters to take next from the original. He glances at the mark, consults his table and writes the next group. The machine’s memory consists of the last few millimetres of parchment, already paid for.
 
-In [stage 145](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/archive/S145.txt) we worked out which operations a scribe could perform in one pass even when our analysis took three. In [stage 147](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/archive/S147.txt) we sat a simulated scribe down at the desk and handed him Dante. We felt reasonably confident about Dante. His text was known to mean something.
+In stage 145 we worked out which operations a scribe could perform in one pass even when our analysis took three. In stage 147 we sat a simulated scribe down at the desk and handed him Dante. We felt reasonably confident about Dante. His text was known to mean something.
 
 In one model, a final `d` told the scribe to take one letter from the original, an `o` meant two, and most other endings meant three. He assembled the new entry from pieces in a table and started afresh on each line. We wrote these instructions for the experiment. No such document has turned up among Dante’s papers.
 
@@ -75,7 +75,7 @@ Naturally, we don’t have this workshop’s accounts. But whenever I find mysel
 
 ## Five scribes sit an exam
 
-[Lisa Fagin Davis’s palaeographic analysis](https://www.voynich.nu/writing.html#davis) distinguishes five hands in the manuscript. Here’s how we imagined the five men’s first day on the job.
+Lisa Fagin Davis’s palaeographic analysis distinguishes five hands in the manuscript. Here’s how we imagined the five men’s first day on the job.
 
 A physician brings a table to a workshop. The master calls his five scribes together.
 
@@ -156,13 +156,13 @@ For all I know, he was the only one of us who thought to check.
 
 In our little experiment the boundary between the plant and the quantity existed for as long as it took a scribe’s eye to travel from one column of the table to the other. It never reached the parchment. The first man wrote `m + in`, the second `mi + n`. The more faithfully they followed the instructions, the more reliably the distinction disappeared.
 
-Now [divide up the work](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/en/production.md). The physician has supplied one table, in a physician’s handwriting. To save five men crowding round one desk, somebody makes two copies. In one, a hairline stroke gets taken for part of a character. Two scribes share that copy. A week later we find a hundred identical departures from the original in their work and publish a paper on two schools of cryptography. One man’s pen slipped once.
+Now divide up the work. The physician has supplied one table, in a physician’s handwriting. To save five men crowding round one desk, somebody makes two copies. In one, a hairline stroke gets taken for part of a character. Two scribes share that copy. A week later we find a hundred identical departures from the original in their work and publish a paper on two schools of cryptography. One man’s pen slipped once.
 
 It could have happened. We have yet to find a single such table. We do know how one questionable instruction produced dozens of immaculate matches right before our eyes.
 
 ## How we scored a hundred per cent
 
-On the [back of leaf 17](https://www.voynich.nu/q03/index.html#f17v) we picked out entries with a distinctive ending. In a conventional Latin transcription they look like `dain` and `daiin`. You can count the `i` marks between the `a` and the `n`. So far that’s all the arithmetic I’ll vouch for.
+On the back of leaf 17 we picked out entries with a distinctive ending. In a conventional Latin transcription they look like `dain` and `daiin`. You can count the `i` marks between the `a` and the `n`. So far that’s all the arithmetic I’ll vouch for.
 
 We compared entries on different lines in the same paragraph. Would the number of `i` marks agree when the words to the left were different? **Eighty-two matches out of eighty-two.**
 
@@ -181,21 +181,21 @@ We’d required a word on the left.
 
 The fourteen surviving entries supplied all eighty-two pairs, with the same entries doing duty over and over. Let the beginning of a line count as a neighbour and we get **82 out of 107**. On this leaf, shuffling while preserving line position already predicted all 82 matches in the original sample.
 
-I count [the post-mortem in stage 261](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/archive/S261.txt) among our most useful results. We’d set out to show how five people could faithfully carry out one bad instruction. Two of us proved quite sufficient.
+I count [the post-mortem in stage 261](https://astra-voynich.burblingblock8.chatgpt.site/report.html#selection) among our most useful results. We’d set out to show how five people could faithfully carry out one bad instruction. Two of us proved quite sufficient.
 
 ## We did manage to read something
 
 Avicenna.
 
-In Book II of [The Canon of Medicine](https://github.com/OpenITI/0450AH/tree/master/data/0428IbnSina/0428IbnSina.QanunFiTibb), remedies are described in terms of heat, cold, dryness and moisture, among other properties. Each property can have its own degree. For an experiment this is a luxury. We have the original and can damage it to our exact specifications.
+In Book II of The Canon of Medicine, remedies are described in terms of heat, cold, dryness and moisture, among other properties. Each property can have its own degree. For an experiment this is a luxury. We have the original and can damage it to our exact specifications.
 
 Take an invented example, “hot in the first degree, dry in the second”. Imagine the designer of the table assigned the same sign to the first and second degrees. The scribe follows instructions to the letter. The reader sees two identical marks. Whose pay do we dock?
 
-[We selected 184 formulas](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/archive/S262.txt). Of these, 69 specified both degrees separately. In 67 pairs the degrees differed. After merging I and II, 25 of the 69 pairs remained distinguishable, or **36.2%**. In comparable passages of the Voynich manuscript, two transcriptions gave **35.3% and 37.6%**.
+[We selected 184 formulas](https://astra-voynich.burblingblock8.chatgpt.site/report.html#canon). Of these, 69 specified both degrees separately. In 67 pairs the degrees differed. After merging I and II, 25 of the 69 pairs remained distinguishable, or **36.2%**. In comparable passages of the Voynich manuscript, two transcriptions gave **35.3% and 37.6%**.
 
 Lovely. Particularly if you forget that we tried several ways of damaging Avicenna before settling on this one. The frequencies of individual patterns didn’t match up. And both transcriptions were made from the same book. We had no spare Voynich manuscript.
 
-We [tried reading a passage](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/archive/S263.txt) anyway. After a search over 1,048,320 keys per transcription, one of the best tables offered a tempting reading for `chedy qokeey odaiin` on leaf 81r. “Hot and dry, I or II.” We’d supplied the meanings “hot” and “dry” ourselves. On the test leaves we got three matches in 972 passages in one version and three in 1,346 in the other. With separate degrees we got none.
+We tried reading a passage anyway. After a search over 1,048,320 keys per transcription, one of the best tables offered a tempting reading for `chedy qokeey odaiin` on leaf 81r. “Hot and dry, I or II.” We’d supplied the meanings “hot” and “dry” ourselves. On the test leaves we got three matches in 972 passages in one version and three in 1,346 in the other. With separate degrees we got none.
 
 I wouldn’t take that prescription to a chemist.
 
@@ -203,11 +203,11 @@ I wouldn’t take that prescription to a chemist.
 
 Several researchers have managed to explain aspects of the book without any help from our physician.
 
-[Marcelo Montemurro and Damián Zanette](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344) found long-range patterns in word distribution consistent with meaningful text. [Sterneck, Polish and Bowern](https://arxiv.org/abs/2107.02858) grouped pages by their text. The groups corresponded closely to a combination of scribal hand and illustrated subject. That gives us good reason to take a connection between the writing and the pictures seriously.
+Marcelo Montemurro and Damián Zanette found long-range patterns in word distribution consistent with meaningful text. Sterneck, Polish and Bowern grouped pages by their text. The groups corresponded closely to a combination of scribal hand and illustrated subject. That gives us good reason to take a connection between the writing and the pictures seriously.
 
-[Torsten Timm](https://arxiv.org/abs/1407.6639) explored how similar words could arise when a scribe copies nearby writing with small changes. In [our own simulations](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/results/v1/models.tsv), forbidding certain repetitions was enough to reproduce one feature we’d hoped would identify a meaningful source.
+Torsten Timm explored how similar words could arise when a scribe copies nearby writing with small changes. In our own simulations, forbidding certain repetitions was enough to reproduce one feature we’d hoped would identify a meaningful source.
 
-What if each scribe had his own way of interpreting the same instructions? When we [gave each hand its own adjustment](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/results/v1/workshop.tsv), accuracy on the test data fell in both transcriptions. On the evidence before us, I can’t recommend disciplinary action against any of the five.
+What if each scribe had his own way of interpreting the same instructions? When we gave each hand its own adjustment, accuracy on the test data fell in both transcriptions. On the evidence before us, I can’t recommend disciplinary action against any of the five.
 
 ## Who was teaching whom?
 
@@ -217,9 +217,9 @@ In handing out the exam slips I’d overlooked a small detail. We’d put the sc
 
 Picture a page with five nearly identical entries for mint. In one workshop a physician is showing a pupil how changing the amount of mint affects a preparation. In another the master has told an apprentice to write the same thing five times until he learns where to leave a gap. And if the workshop took an order for an apothecaries’ manual, there could be apprentices on both sides of the counter.
 
-We even [tried a problem about sparrows](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S257.txt). Six on a branch, three more arrive, nine in all. In our Russian example the program picked out the numbers and the word for sparrows. In eleven genuine fifteenth-century problems it found two matches. Both times it mistook grammatical words for numbers.
+We even tried a problem about sparrows. Six on a branch, three more arrive, nine in all. In our Russian example the program picked out the numbers and the word for sparrows. In eleven genuine fifteenth-century problems it found two matches. Both times it mistook grammatical words for numbers.
 
-In the manuscript itself the strict pattern turned up in three of 335 test paragraphs in ZL. Shuffling words within paragraphs gave us about five on average. We couldn’t establish [an arithmetic key](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S256.txt) or [identify one of the five scribes as the instructor](https://github.com/Valery35/voynich-structure-research/blob/ca0f2f1185a3a5c205a73c902f9d4dd000c3a9f9/research/archive/S254.txt).
+In the manuscript itself the strict pattern turned up in three of 335 test paragraphs in ZL. Shuffling words within paragraphs gave us about five on average. We couldn’t establish an arithmetic key or identify one of the five scribes as the instructor.
 
 Both possibilities remain open. What I like is the question they leave us with.
 
@@ -265,7 +265,7 @@ There was no room in the budget for a tester.
 
 More than a century and a half after the book was probably made, the accounts department enters the story. At last, a familiar literary genre.
 
-[A letter from Jan Marek Marci](https://www.voynich.nu/letters.html#mm65) preserves a report that Rudolf II gave the person who brought him the manuscript 600 ducats. [Stefan Guzy](https://ceur-ws.org/Vol-3313/paper16.pdf) traced a transaction in 1599. Karl Widemann, a physician, sold the emperor a collection of books for 600 Rhenish gulden. A [shipping record](https://www.voynich.nu/sources.html#wide) mentions a small barrel of curious books.
+A letter from Jan Marek Marci preserves a report that Rudolf II gave the person who brought him the manuscript 600 ducats. Stefan Guzy traced a transaction in 1599. Karl Widemann, a physician, sold the emperor a collection of books for 600 Rhenish gulden. A shipping record mentions a small barrel of curious books.
 
 I’d dearly love to sit the emperor down opposite the dealer.
 
@@ -280,10 +280,14 @@ Give someone who works with geographic information systems two old maps. Cover u
 
 That’s the sense in which I don’t need to read the manuscript. I want to find the bridge.
 
-On [leaf 76r, lines 53 and 55](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/en/astra-1.md), we find `saiin` and `sain`. We can record the addresses, the shared part, the one-mark difference and the neighbours. If we’ve understood how an entry works, where else should a pair like that turn up? So far, matching the distance between lines has made the excess of repeated stems with different counts disappear in the test sample. We’ve reused test leaves, too. The next convincing trial will need a prediction written down in advance and fresh material set aside to test it.
+On leaf 76r, lines 53 and 55, we find `saiin` and `sain`. We can record the addresses, the shared part, the one-mark difference and the neighbours. If we’ve understood how an entry works, where else should a pair like that turn up? So far, matching the distance between lines has made the excess of repeated stems with different counts disappear in the test sample. We’ve reused test leaves, too. The next convincing trial will need a prediction written down in advance and fresh material set aside to test it.
 
-Our project has [264 stages](https://github.com/Valery35/voynich-structure-research/blob/83bde9c3991dbfcea2331432651454c578b2e655/research/en/stages.md). We caught ourselves out in one of them. I doubt we caught ourselves every time we should have.
+Our project has 264 stages. We caught ourselves out in one of them. I doubt we caught ourselves every time we should have.
 
 If somebody really does read the manuscript tomorrow and it says “take two leaves of mint”, I’ll be delighted. Particularly if there’s a note in the margin in another hand.
 
 *“I asked for three.”*
+
+---
+
+[Sources and tests in the research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html#sources)

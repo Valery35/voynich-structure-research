@@ -16,3 +16,9 @@ Build and check / Сборка и проверка
 python scripts/site.py
 python scripts/check_sections.py
 ```
+
+## 02 · Переходы к проверкам / Links to evidence
+
+Ссылки на первоисточники, исследования других авторов и протоколы опытов размещаем в научном отчете. Из художественного текста ведем читателя к конкретной проверке, если она поясняет эпизод. В конце эссе даем одну ссылку на перечень источников.
+
+Keep primary sources, other scholarship and experimental records in the research report. Link a scene to a specific test where it helps the reader. End the essay with a single link to the source list.

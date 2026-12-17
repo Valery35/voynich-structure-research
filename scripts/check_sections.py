@@ -28,3 +28,25 @@ for lang,suffix,home in [('ru','.ru','ru'),('en','','index')]:
         for link in re.findall(r'\]\(([^)#]+)',read(p)):
             if ':' not in link:assert (base/p).parent.joinpath(link).exists(),(p,link)
 print('Editorial checks passed (RU, EN)')
+
+# Literary pages point to the matching report section instead of individual sources.
+from urllib.parse import urlsplit
+for suffix in ('.ru',''):
+    report = 'report'+suffix+'.html'
+    scientific = read('docs/'+report)
+    for section in ('sources','copies','hands','errors','trial','selection','canon'):
+        assert f'id="{section}"' in scientific, section
+    for name in ('literature','play','story','startup','matteo','essay/ASTRA'):
+        page=read('docs/'+name+('' if name=='essay/ASTRA' else suffix)+'.html')
+        assert report+'#sources' in page, name
+        for href in re.findall(r'href="([^"]+)"',page):
+            url=urlsplit(href)
+            if url.netloc:
+                assert url.netloc=='astra-voynich.burblingblock8.chatgpt.site' or (
+                    url.netloc=='github.com' and url.path.endswith(('/Valery35/voynich-structure-research','/AUTHORS.md','/BRAND.md','/docs','/essay/en.md','/essay/ru.md','/ASTRA-exam.zip'))
+                ), (name,href)
+            if url.path.endswith(report) and url.fragment:
+                assert f'id="{url.fragment}"' in scientific,href
+    for url in ('collections.library.yale.edu','getty.edu','voynich.nu/writing','voynich.nu/q03','github.com/OpenITI','journals.plos.org','2107.02858','1407.6639','letters.html#mm65','paper16.pdf','sources.html#wide'):
+        assert url in scientific,url
+print('Source and cross-reference checks passed (RU, EN)')

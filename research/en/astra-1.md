@@ -116,6 +116,70 @@ The original comparison on f17v excluded two tokens by construction. The revised
 
 **ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.** The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.
 
+<a id="sources"></a>
+
+## Sources and supporting tests
+
+### Manuscript and historical documents
+
+- [Beinecke MS 408, Yale University](https://collections.library.yale.edu/catalog/2002046). Compare the lines on [f80r](https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg) and [f103v](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg).
+- [Marci’s letter to Kircher](https://www.voynich.nu/letters.html#mm65) reports a purchase. The [shipping record](https://www.voynich.nu/sources.html#wide) concerns a consignment of books. These documents do not establish that it included MS 408.
+- [Avicenna, Canon of Medicine, OpenITI](https://github.com/OpenITI/0450AH/tree/master/data/0428IbnSina/0428IbnSina.QanunFiTibb). Stage 421 used lines 9048–19629 of the [digital text](https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed).
+
+### Transcriptions and scholarship
+
+- [IT 2a and ZL 3b](https://www.voynich.nu/transcr.html), [Lisa Fagin Davis’s attribution of hands](https://www.voynich.nu/writing.html#davis) and [folio f17v](https://www.voynich.nu/q03/index.html#f17v). The [ASTRA data register](../../data/README.md) lists versions and credits.
+- [The Getty Museum](https://www.getty.edu/art/exhibitions/making/) describes manuscript production. [Stefan Guzy](https://ceur-ws.org/Vol-3313/paper16.pdf) examines records of the 1599 transaction.
+- [Montemurro and Zanette](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344) study word distribution, [Sterneck, Polish and Bowern](https://arxiv.org/abs/2107.02858) compare page clusters and [Timm](https://arxiv.org/abs/1407.6639) examines copying of similar forms.
+
+### ASTRA tests
+
+[Single-pass writing](../archive/S145.txt) and [variation in a single pass](../archive/S147.txt) concern models of text production. See the [methods](production.md), [model comparisons](../../results/v1/models.tsv) and [scribal results](../../results/v1/workshop.tsv). The stage notes are in Russian.
+
+<a id="canon"></a>
+
+**Sampling Avicenna.** [Stage 262](../archive/S262.txt) selected opening formulas in the الطبع section. Of 184 matches, 69 gave two grades. [Stage 421](../../experiments/421/prepare.py) searched across Book II without requiring a section opening but restricted the preposition. Of 222 matches, 88 gave two grades. The proportions are not directly comparable.
+
+<a id="fields"></a>
+
+[246. Record structure](../archive/S246.txt). We found order within paragraphs. A common set of required and optional fields remains unconfirmed.
+
+<a id="hands"></a>
+
+[254. Finding the master](../archive/S254.txt). When we transferred rules among five scribal hands, no hand consistently stood out as the teacher.
+
+<a id="copies"></a>
+
+[242. A family tree of versions](../archive/S242.txt) and [255. Related tables](../archive/S255.txt). Some features grouped together repeatedly. We could establish neither the number of copies nor who copied whom.
+
+<a id="task"></a>
+
+[257. Problem and answer](../archive/S257.txt). We tested the pattern on a modern arithmetic exercise. In the ZL manuscript test split it matched three times against 5.09 expected. See also [stage 256](../archive/S256.txt).
+
+<a id="images"></a>
+
+[249. Counting figures](../archive/S249.txt). A table fitted to figure counts did not transfer reliably to another section.
+
+<a id="errors"></a>
+
+[149. A faulty table and a slip of the pen](../archive/S149.txt) and [262. Merging grades](../archive/S262.txt). In a simulation, a single systematic substitution changed the statistics of an entire set of medicinal formulas.
+
+<a id="limits"></a>
+
+[137. Boundaries and meanings](../archive/S137.txt). We recovered most boundaries in a synthetic cipher. Neighboring signs did not yield a reliable table of meanings.
+
+<a id="common"></a>
+
+[240. A common exemplar](../archive/S240.txt). The study identified 24 candidate shared spelling preferences.
+
+<a id="trial"></a>
+
+[263. A trial key](../archive/S263.txt). After searching 1,048,320 keys per transcription, we found three matches in each test split. No reading was verified.
+
+<a id="selection"></a>
+
+[261. Pair selection on f17v](../../experiments/261/README.md). In ZL the selection rule excluded `qoain` and `dain` at the start of lines 17 and 19. Including the line boundary changed the match rate from 82/82 to 82/107.
+
 ---
 
 **Literary parallel.** In [“On version control”](../../stories/startup.md#ch3), the scribes receive a correction and try to establish which of three copies counts as the original. The scene illustrates a question left open by [study 255](../archive/S255.txt). Can shared variants tell us who copied from whom?

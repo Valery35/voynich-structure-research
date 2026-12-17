@@ -90,6 +90,8 @@ I found the argument convincing.
 
 I continued to join them, having by then covered three leaves of good calfskin in that fashion.
 
+*[How a single error can recur in several copies](../research/en/astra-1.md#copies)*
+
 ## On Diligence
 
 A fortnight later the physician visited the workshop.

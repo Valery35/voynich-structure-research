@@ -136,6 +136,44 @@
 <h2 id="ошибка-отбора-и-воспроизводимость">Ошибка отбора и воспроизводимость</h2>
 <p>В первоначальном сравнении на f17v правило отбора исключило два слова. В исправленном анализе указаны критерий отбора и его влияние на результат.</p>
 <p><strong>Цель ASTRA — восстановить информационную структуру документа и технологию его создания в пределах сохранившейся информации.</strong> Критерий следующего шага — заранее предсказать на новом материале положение поля, его допустимые значения и условия, при которых модель ошибается.</p>
+<p><a id="sources"></a></p>
+<h2 id="источники-и-материалы-проверок">Источники и материалы проверок</h2>
+<h3 id="рукопись-и-исторические-документы">Рукопись и исторические документы</h3>
+<ul>
+<li><a href="https://collections.library.yale.edu/catalog/2002046">Beinecke MS 408, Йельский университет</a>. Для сравнения строк доступны снимки <a href="https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg">f80r</a> и <a href="https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg">f103v</a>.</li>
+<li><a href="https://www.voynich.nu/letters.html#mm65">Письмо Марци Кирхеру</a> передает рассказ о покупке книги. <a href="https://www.voynich.nu/sources.html#wide">Запись о доставке</a> относится к партии книг. Эти документы не устанавливают, что MS 408 входила в эту партию.</li>
+<li><a href="https://github.com/OpenITI/0450AH/tree/master/data/0428IbnSina/0428IbnSina.QanunFiTibb">Авиценна, «Канон врачебной науки», OpenITI</a>. Для этапа 421 использованы строки 9048–19629 <a href="https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed">электронного текста</a>.</li>
+</ul>
+<h3 id="транскрипции-и-исследования">Транскрипции и исследования</h3>
+<ul>
+<li><a href="https://www.voynich.nu/transcr.html">Транскрипции IT 2a и ZL 3b</a>, <a href="https://www.voynich.nu/writing.html#davis">атрибуция почерков Лизы Фейгин Дэвис</a> и <a href="https://www.voynich.nu/q03/index.html#f17v">описание f17v</a>. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Реестр данных ASTRA</a> содержит версии и сведения об авторстве.</li>
+<li><a href="https://www.getty.edu/art/exhibitions/making/">Музей Гетти</a> описывает изготовление рукописных книг. <a href="https://ceur-ws.org/Vol-3313/paper16.pdf">Штефан Гуци</a> анализирует документы о сделке 1599 года.</li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344">Монтемурро и Занетте</a> исследуют распределение слов, <a href="https://arxiv.org/abs/2107.02858">Стернек, Полиш и Боуэрн</a> сравнивают группы страниц, <a href="https://arxiv.org/abs/1407.6639">Тимм</a> рассматривает копирование близких форм.</li>
+</ul>
+<h3 id="проверки-astra">Проверки ASTRA</h3>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S145.txt">Запись за один проход</a> и <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S147.txt">вариативность форм за один проход</a> относятся к моделям производства текста. Для сопоставления доступны <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/ru/production.md">методика</a>, <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/models.tsv">модели</a> и <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/workshop.tsv">результаты по писцам</a>.</p>
+<p><a id="canon"></a></p>
+<p><strong>Как отбирали формулы Авиценны.</strong> На <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S262.txt">этапе 262</a> искали начало фразы в рубрике الطبع. Из 184 совпадений в 69 были указаны две степени. На <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/prepare.py">этапе 421</a> поиск по тексту книги II не требовал начала рубрики, но ограничивал форму предлога. Из 222 совпадений 88 содержали две степени. Доли в этих выборках напрямую несопоставимы.</p>
+<p><a id="fields"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S246.txt">246. Схема записи</a>. Внутри абзацев обнаружен порядок. Общий набор обязательных и необязательных полей подтвердить не удалось.</p>
+<p><a id="hands"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S254.txt">254. Поиск мастера</a>. При переносе правил между пятью руками ни одна рука не оказалась устойчивым кандидатом на роль учителя.</p>
+<p><a id="copies"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S242.txt">242. Дерево редакций</a> и <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S255.txt">255. Родство таблиц</a>. Некоторые группы признаков повторились. Сколько было копий и кто у кого переписывал, неизвестно.</p>
+<p><a id="task"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S257.txt">257. Условие и ответ</a>. Шаблон проверили на современной арифметической задаче. В рукописи на проверке ZL нашлось три совпадения при 5,09 ожидаемых. См. также <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S256.txt">этап 256</a>.</p>
+<p><a id="images"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S249.txt">249. Количество на рисунке</a>. Таблица, подобранная по числу фигур, не перенеслась надёжно в другой раздел.</p>
+<p><a id="errors"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S149.txt">149. Ошибка таблицы и промах писца</a> и <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S262.txt">262. Слияние степеней</a>. В модели одна систематическая замена изменила статистику целой серии рецептурных формул.</p>
+<p><a id="limits"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S137.txt">137. Граница и значение</a>. На искусственном шифре удалось восстановить большинство границ. Надёжную таблицу значений по соседям восстановить не удалось.</p>
+<p><a id="common"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S240.txt">240. Общий образец</a>. Получены 24 кандидата на общие предпочтения в написании.</p>
+<p><a id="trial"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S263.txt">263. Пробный ключ</a>. После перебора 1 048 320 ключей на каждое чтение в проверочной части нашлось по три совпадения. Подтверждённого перевода нет.</p>
+<p><a id="selection"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/261/README.md">261. Отбор пар на f17v</a>. В ZL правило отбора исключило <code>qoain</code> и <code>dain</code> в начале строк 17 и 19. После учета границы строки доля совпадений изменилась с 82/82 до 82/107.</p>
 <hr />
 <p><strong>Литературная параллель.</strong> В главе <a href="startup.ru.html#ch3">«О контроле версий»</a> писцы получают поправку и пытаются выяснить, какая из трех копий считается подлинником. Сцена иллюстрирует вопрос, оставшийся открытым после <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S255.txt">этапа 255</a>. Можно ли по общим вариантам записи установить, кто у кого переписывал?</p>
 <a class="button" href="archive.ru.html">Все этапы →</a></article></main>

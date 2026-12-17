@@ -15,7 +15,9 @@ A tragicomedy in five acts. Bologna, 1423. An interval of six centuries between 
 - **Valery**, a reader nobody expected.
 - **Astra**, an artificial intelligence called in somewhat late.
 
-*The scenes are fictional. We did run the experiments on [five hands](../research/archive/S254.txt), [scribal errors](../research/archive/S149.txt) and [a trial key](../research/archive/S263.txt). The original notes are in Russian.*
+*The scenes are fictional.*
+
+*[Comparing five hands](../research/en/astra-1.md#hands)*
 
 ## I. On the nature of secrecy
 

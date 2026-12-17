@@ -104,4 +104,4 @@ In the morning I reread the title and asked Astra whether we could honestly leav
 
 ---
 
-**From the research log.** On f17v in the ZL transcription, the selection rule did exclude `qoain` and `dain` at the beginnings of lines 17 and 19. Allowing a line edge in place of a left neighbor gives 82 matches in 107 pairs. The meaning of the strokes remains unknown. [Error analysis in Russian](../research/archive/S261.txt) · [Evidence and conjecture](../research/en/astra-1.md) · [Authorship and AI assistance](../AUTHORS.md)
+*[Why the result changed on f17v](../research/en/astra-1.md#selection)*

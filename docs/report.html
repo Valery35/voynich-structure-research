@@ -136,6 +136,44 @@
 <h2 id="selection-bias-and-reproducibility">Selection bias and reproducibility</h2>
 <p>The original comparison on f17v excluded two tokens by construction. The revised analysis reports the selection criterion and its effect on the result.</p>
 <p><strong>ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.</strong> The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.</p>
+<p><a id="sources"></a></p>
+<h2 id="sources-and-supporting-tests">Sources and supporting tests</h2>
+<h3 id="manuscript-and-historical-documents">Manuscript and historical documents</h3>
+<ul>
+<li><a href="https://collections.library.yale.edu/catalog/2002046">Beinecke MS 408, Yale University</a>. Compare the lines on <a href="https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg">f80r</a> and <a href="https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg">f103v</a>.</li>
+<li><a href="https://www.voynich.nu/letters.html#mm65">Marci’s letter to Kircher</a> reports a purchase. The <a href="https://www.voynich.nu/sources.html#wide">shipping record</a> concerns a consignment of books. These documents do not establish that it included MS 408.</li>
+<li><a href="https://github.com/OpenITI/0450AH/tree/master/data/0428IbnSina/0428IbnSina.QanunFiTibb">Avicenna, Canon of Medicine, OpenITI</a>. Stage 421 used lines 9048–19629 of the <a href="https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed">digital text</a>.</li>
+</ul>
+<h3 id="transcriptions-and-scholarship">Transcriptions and scholarship</h3>
+<ul>
+<li><a href="https://www.voynich.nu/transcr.html">IT 2a and ZL 3b</a>, <a href="https://www.voynich.nu/writing.html#davis">Lisa Fagin Davis’s attribution of hands</a> and <a href="https://www.voynich.nu/q03/index.html#f17v">folio f17v</a>. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">ASTRA data register</a> lists versions and credits.</li>
+<li><a href="https://www.getty.edu/art/exhibitions/making/">The Getty Museum</a> describes manuscript production. <a href="https://ceur-ws.org/Vol-3313/paper16.pdf">Stefan Guzy</a> examines records of the 1599 transaction.</li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344">Montemurro and Zanette</a> study word distribution, <a href="https://arxiv.org/abs/2107.02858">Sterneck, Polish and Bowern</a> compare page clusters and <a href="https://arxiv.org/abs/1407.6639">Timm</a> examines copying of similar forms.</li>
+</ul>
+<h3 id="astra-tests">ASTRA tests</h3>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S145.txt">Single-pass writing</a> and <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S147.txt">variation in a single pass</a> concern models of text production. See the <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/production.md">methods</a>, <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/models.tsv">model comparisons</a> and <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/v1/workshop.tsv">scribal results</a>. The stage notes are in Russian.</p>
+<p><a id="canon"></a></p>
+<p><strong>Sampling Avicenna.</strong> <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S262.txt">Stage 262</a> selected opening formulas in the الطبع section. Of 184 matches, 69 gave two grades. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/prepare.py">Stage 421</a> searched across Book II without requiring a section opening but restricted the preposition. Of 222 matches, 88 gave two grades. The proportions are not directly comparable.</p>
+<p><a id="fields"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S246.txt">246. Record structure</a>. We found order within paragraphs. A common set of required and optional fields remains unconfirmed.</p>
+<p><a id="hands"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S254.txt">254. Finding the master</a>. When we transferred rules among five scribal hands, no hand consistently stood out as the teacher.</p>
+<p><a id="copies"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S242.txt">242. A family tree of versions</a> and <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S255.txt">255. Related tables</a>. Some features grouped together repeatedly. We could establish neither the number of copies nor who copied whom.</p>
+<p><a id="task"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S257.txt">257. Problem and answer</a>. We tested the pattern on a modern arithmetic exercise. In the ZL manuscript test split it matched three times against 5.09 expected. See also <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S256.txt">stage 256</a>.</p>
+<p><a id="images"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S249.txt">249. Counting figures</a>. A table fitted to figure counts did not transfer reliably to another section.</p>
+<p><a id="errors"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S149.txt">149. A faulty table and a slip of the pen</a> and <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S262.txt">262. Merging grades</a>. In a simulation, a single systematic substitution changed the statistics of an entire set of medicinal formulas.</p>
+<p><a id="limits"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S137.txt">137. Boundaries and meanings</a>. We recovered most boundaries in a synthetic cipher. Neighboring signs did not yield a reliable table of meanings.</p>
+<p><a id="common"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S240.txt">240. A common exemplar</a>. The study identified 24 candidate shared spelling preferences.</p>
+<p><a id="trial"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S263.txt">263. A trial key</a>. After searching 1,048,320 keys per transcription, we found three matches in each test split. No reading was verified.</p>
+<p><a id="selection"></a></p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/261/README.md">261. Pair selection on f17v</a>. In ZL the selection rule excluded <code>qoain</code> and <code>dain</code> at the start of lines 17 and 19. Including the line boundary changed the match rate from 82/82 to 82/107.</p>
 <hr />
 <p><strong>Literary parallel.</strong> In <a href="startup.html#ch3">“On version control”</a>, the scribes receive a correction and try to establish which of three copies counts as the original. The scene illustrates a question left open by <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/archive/S255.txt">study 255</a>. Can shared variants tell us who copied from whom?</p>
 <a class="button" href="archive.html">Search all stages →</a></article></main>

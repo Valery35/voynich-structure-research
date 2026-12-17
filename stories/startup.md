@@ -52,8 +52,6 @@ He wanted his sons to inherit the whole of his art upon his death. He also wante
 
 I left a space in the contract for the name of the person who was to be able to read the book. Later on it proved just the right size for the seal.
 
-> **From the ASTRA notebook** · [246. Record structure](../research/archive/S246.txt). We found order within paragraphs. A common set of required and optional fields remains unconfirmed.
-
 [Contents](#startup-toc) · [Next →](#ch2)
 
 ---
@@ -100,8 +98,6 @@ Bartolomeo turned the tablets face down.
 
 Staff training was pronounced a success.
 
-> **From the ASTRA notebook** · [254. Finding the master](../research/archive/S254.txt). When we transferred rules among five scribal hands, no hand consistently stood out as the teacher.
-
 [Contents](#startup-toc) · [Next →](#ch3)
 
 ---
@@ -124,7 +120,7 @@ We sent for the original. The physician replied that ever since he’d acquired 
 
 That was how I, the youngest of the five, came to be the author of the original.
 
-> **From the ASTRA notebook** · [242. A family tree of versions](../research/archive/S242.txt) and [255. Related tables](../research/archive/S255.txt). Some features grouped together repeatedly. We could establish neither the number of copies nor who copied whom.
+*[Testing for shared copies](../research/en/astra-1.md#copies)*
 
 [Contents](#startup-toc) · [Next →](#ch4)
 
@@ -152,8 +148,6 @@ While we argued, the physician’s younger son took a tablet and drew nine sparr
 
 The physician went pale.
 
-> **From the ASTRA notebook** · [257. Problem and answer](../research/archive/S257.txt). A pattern picked out the numbers and the sparrows in a modern exercise. In the ZL manuscript test split it matched three times against 5.09 expected.
-
 [Contents](#startup-toc) · [Next →](#ch5)
 
 ---
@@ -179,8 +173,6 @@ By evening they’d agreed on red flowers and a long root. There was room left o
 “Nothing. I had one left over from another job.”
 
 My master told him to put in the other eight.
-
-> **From the ASTRA notebook** · [249. Counting figures](../research/archive/S249.txt). A table fitted to figure counts did not transfer reliably to another section. The nine sparrows live only in this story.
 
 [Contents](#startup-toc) · [Next →](#ch6)
 
@@ -210,7 +202,7 @@ The apothecary weighed the parcel in his palm.
 
 “Which table did you use?”
 
-> **From the ASTRA notebook** · [149. A faulty table and a slip of the pen](../research/archive/S149.txt) and [262. Merging grades](../research/archive/S262.txt). In a simulation, a single systematic substitution changed the statistics of an entire set of medicinal formulas.
+*[Distinguishing an error in the table from a copying error](../research/en/astra-1.md#errors)*
 
 [Contents](#startup-toc) · [Next →](#ch7)
 
@@ -233,8 +225,6 @@ Just in case, I made a list of everything we’d handed over. My ink ran out tow
 I’ve copied a great many books since then. From that first one there’s a line I can still read without hesitation, even with my eyes shut.
 
 “Key to the reading of this book enclosed. One copy only.”
-
-> **From the ASTRA notebook** · [137. Boundaries and meanings](../research/archive/S137.txt). We recovered most boundaries in a synthetic cipher. Neighboring signs did not yield a reliable table of meanings.
 
 [Contents](#startup-toc) · [Next →](#ch8)
 
@@ -265,8 +255,6 @@ I’ve copied a great many books since then. From that first one there’s a lin
 *On the reverse, in pencil, in another hand.*
 
 “Pietro was twelve years older.”
-
-> **From the ASTRA notebook** · [240. A common exemplar](../research/archive/S240.txt). The study identified 24 candidate shared spelling preferences. None of the manuscript hands has been identified with a character in this story.
 
 [Contents](#startup-toc) · [Next →](#ch9)
 
@@ -306,7 +294,7 @@ For the first time in six hundred years, somebody had failed the exam.
 
 I gave her full marks.
 
-> **From the ASTRA notebook** · [263. A trial key](../research/archive/S263.txt). After searching 1,048,320 keys per transcription, we found three matches in each test split. No reading was verified.
+*[Testing the proposed key](../research/en/astra-1.md#trial)*
 
 *The world is alive because it knows how to laugh.*
 
