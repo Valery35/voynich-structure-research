@@ -1,5 +1,17 @@
 # Change log · История версий
 
+## ASTRA 1.0.7 · 30 illustrated entries / 30 карточек с рисунками
+
+On f107v.26 the text reads `qokain cheody qokain`. On f111v.16 it reads `qokain sheol qokain`. What changes when the frame stays the same? Explore 30 label forms, 33 image crops and 541 sampled lines in IT and ZL. Roman numerals encode a proposed scale of endings. The labels do not establish 30 plant identities.
+
+На f107v.26 читается `qokain cheody qokain`, на f111v.16 — `qokain sheol qokain`. Что меняется, когда края записи остаются прежними? В справочнике 30 форм подписей, 33 фрагмента рисунков и 541 строка в двух транскрипциях. Римскими цифрами отмечена предполагаемая шкала окончаний. Число разных растений неизвестно.
+
+[English](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cheody) · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html#cheody) · [f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#f96r) · [Data and checks / Данные и проверка](https://github.com/Valery35/voynich-structure-research/tree/v1.0.7/scripts/cards)
+
+The bilingual index covers stages 1–421, including archival notes. The new stage 275 replay reproduces 35 error scenarios on coded pairs from Avicenna. The historical error rate is unknown.
+
+Двуязычный реестр охватывает этапы 1–421, включая архивные заметки. Для опыта 275 опубликован пересчет 35 сценариев ошибок на парах из «Канона» Авиценны. Историческая частота ошибок неизвестна.
+
 ## 1.0.6 · f80r / f103v · Avicenna / Авиценна
 
 Two hands share qokan … qotain. Four examples on M5 suggest the missing ending on f103v. The reverse test ties. Eight mappings of Avicenna’s qualities fail to identify stable meanings.
