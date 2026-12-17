@@ -110,6 +110,13 @@ for ru in [False,True]:
    render(i,title,f'<article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>{title}</h1>{content}</article><script defer src="logic.js"></script>')
    continue
   if i=='literature':
+   key=lang.upper()
+   other=tr('RU','EN')
+   player=f'''<section id="film" style="scroll-margin-top:6rem;margin:2rem 0">
+<video controls playsinline preload="none" width="720" height="900" aria-label="{tr('ASTRA comedy in English','Комедия ASTRA на русском')}" style="display:block;width:min(100%, 54vh, 480px);height:auto;margin:auto;border-radius:8px;background:#112d2b" poster="film/{key}.jpg" src="film/{key}.mp4"></video>
+<p style="text-align:center"><a download href="film/{key}.mp4">{tr('Download','Скачать')} MP4 · {key}</a> · <a href="{file('literature',True)}#film" hreflang="{other.lower()}">{tr('Смотреть на русском','Watch in English')}</a></p>'''
+   content=content.replace('<!-- film -->',player).replace('<!-- /film -->','</section>')
+   content=re.sub(r'<p><a href="https://astra-voynich[^"]+/literature.ru.html#film">Русский</a> · <a [^>]+>English</a></p>', '', content)
    render(i,title,f'<article><div class="eyebrow">ASTRA / {links[i]}</div><h1>{title}</h1>{content}</article>')
    continue
   if i=='startup':

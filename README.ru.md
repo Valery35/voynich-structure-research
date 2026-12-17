@@ -24,6 +24,8 @@
 
 **Кто мог ее сделать?** Воображаемая мастерская глазами ее обитателей. Сроки, плата за работу и неразборчивая инструкция помогают понять, почему одно поручение каждый мог выполнить по-своему. [GitHub](stories/README.ru.md)
 
+**Короткометражная комедия · 78 секунд** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
+
 [ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
 
 ### Независимая проверка

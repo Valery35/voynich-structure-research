@@ -4,6 +4,18 @@
 
 These texts use fictional characters, dialogue and modern analogies. They provide no evidence for the history or content of MS 408.
 
+<!-- film -->
+
+## Will write for food. Since 1423.
+
+A comedy in five acts · 78 seconds
+
+Our two-week-old startup has centuries of tradition. Stay after the credits for the oldest open ticket in tech support history. Ticket #0001. Please do not submit a duplicate.
+
+[Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
+
+<!-- /film -->
+
 ![ASTRA · 600 years of debugging](../docs/cover.png)
 
 [Project website · source files](../docs/) · [Visual identity](../BRAND.md)

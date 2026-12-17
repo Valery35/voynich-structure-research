@@ -28,6 +28,8 @@ def overview(lang,home,file):
         url=file(name)
         html+=f'<a href="{url}"><span class="eyebrow">0{i} / {heading}</span><h3>{question}</h3><span>{desc}</span><b aria-hidden="true">→</b></a>'
         md.extend([f'### 0{i} · [{heading}]({home}{url})',f'**{question}** {desc} [GitHub]({path})'])
+        if name=='literature':
+            md.append(tr('**Short comedy · 78 seconds**','**Короткометражная комедия · 78 секунд**')+' · [Русский]('+home+'literature.ru.html#film) · [English]('+home+'literature.html#film)')
         if name=='logic':
             md.append(f'['+tr('Explore 30 illustrated entries','Открыть 30 карточек с рисунками')+']('+home+file('cards')+')')
             md.append(f'[{example}]({home}{url}#f96r) · ['+tr('Compare II and III','Сравнить II и III')+f']({home}{url}#degrees)')
