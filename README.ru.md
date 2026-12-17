@@ -12,6 +12,8 @@
 
 **Как устроена книга?** В статье о растении соединены рисунок, повторяющиеся обозначения и предполагаемые числа. Смена транскрипции показывает, где II превращается в III. [GitHub](research/ru/logic.md)
 
+[Открыть 30 карточек с рисунками](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html)
+
 [Карточка растения · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#f96r) · [Сравнить II и III](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#degrees)
 
 ### 02 · [Научный отчет](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html)

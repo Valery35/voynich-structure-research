@@ -12,6 +12,8 @@ In a reference book, readers can find a property by its place in an entry. Scrib
 
 **How was the book organized?** A reconstructed entry links a plant drawing, repeated labels and proposed numerical values. Switch between two readings to see where II becomes III. [GitHub](research/en/logic.md)
 
+[Explore 30 illustrated entries](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)
+
 [Plant entry · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [Compare II and III](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#degrees)
 
 ### 02 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)

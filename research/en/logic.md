@@ -10,6 +10,8 @@ Repetition has a practical use in such a book. When two plant entries follow the
 
 This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
 
+**[30 illustrated entries →](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)** · [cpheor](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cpheor) · [sheol](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#sheol) · [cheody](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cheody) · [oky](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#oky)
+
 ## f96r · Plant with a drooping head
 
 **Herbal · Hand 1 · Currier A · 13 lines**

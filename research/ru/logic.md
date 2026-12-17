@@ -10,6 +10,8 @@
 
 Отсюда и главный риск для расшифровки. **Писец мог безошибочно воспроизводить чужую ошибку.** Если два обозначения слились еще в его образце, сотня аккуратных копий закрепит потерю различия. По одной повторяемости уже нельзя решить, что перед нами — авторское правило или дефект передачи.
 
+**[30 карточек с рисунками →](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html)** · [cpheor](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html#cpheor) · [sheol](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html#sheol) · [cheody](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html#cheody) · [oky](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html#oky)
+
 ## f96r · Растение с поникшей верхушкой
 
 **Травник · Писец 1 · Currier A · 13 строк**

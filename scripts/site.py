@@ -5,6 +5,7 @@ import csv,os,subprocess,re,html
 os.chdir(Path(__file__).resolve().parents[1])
 base='https://github.com/Valery35/voynich-structure-research'
 home='https://astra-voynich.burblingblock8.chatgpt.site/'
+subprocess.run(['python3','scripts/cards/build.py'],check=True)
 for ru in [False,True]:
  def tr(en,rus):return rus if ru else en
  lang=tr('en','ru')
@@ -17,6 +18,7 @@ for ru in [False,True]:
   desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
   if i=='logic':desc=tr('A reference entry for f96r, candidate degrees and related folios.','Карточка растения f96r, предполагаемые степени и связи с другими листами.')
   if i=='home':desc=idea
+  if i=='cards':desc=tr('30 illustrated entries with transcriptions, candidate numbers and cross-references.','30 карточек с рисунками, транскрипциями, предполагаемыми числами и связями.')
   title=title.removeprefix('ASTRA · ')
   if i in ('literature','play','story','startup','matteo'):
    desc=tr('Essays and fiction inspired by the Voynich manuscript.','Эссе и художественные тексты по мотивам рукописи Войнича.')
@@ -36,7 +38,10 @@ for ru in [False,True]:
   if i=='home':
    legacy="""<script>if(['#en','#ru'].includes(location.hash))location.replace('https://astra-voynich.burblingblock8.chatgpt.site/essay.html'+location.hash)</script>"""
    out=out.replace('</head>',legacy+'</head>')
+  if i=='cards':
+   out=out.replace('</head>','<link rel="stylesheet" href="cards/view.css"></head>')
   Path('docs/'+file(i)).write_text(out)
+ render('cards',tr('Illustrated index','Иллюстрированный указатель'),'<div id="desk"></div><script src="cards/data.js"></script><script src="cards/view.js"></script>')
  src=Path('research/'+lang+'/stages.md').read_text()
  items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
  rows=[]
@@ -92,6 +97,7 @@ for ru in [False,True]:
    body=body.replace(base+'/blob/main/docs/cover.png','cover.png')
   content=subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=body,text=True)
   if i=='logic':
+   content=content.replace(home+file('cards'),file('cards'))
    content=content.replace(base+'/blob/main/experiments/378/f96r.jpg','f96r.jpg')
    content=re.sub(r'<h2 id="f96r--[^"]+">','<h2 id="f96r">',content)
    content=content.replace('<p><a href="f96r.jpg">','<p class="specimen"><a href="f96r.jpg">')

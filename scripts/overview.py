@@ -29,8 +29,9 @@ def overview(lang,home,file):
         html+=f'<a href="{url}"><span class="eyebrow">0{i} / {heading}</span><h3>{question}</h3><span>{desc}</span><b aria-hidden="true">→</b></a>'
         md.extend([f'### 0{i} · [{heading}]({home}{url})',f'**{question}** {desc} [GitHub]({path})'])
         if name=='logic':
+            md.append(f'['+tr('Explore 30 illustrated entries','Открыть 30 карточек с рисунками')+']('+home+file('cards')+')')
             md.append(f'[{example}]({home}{url}#f96r) · ['+tr('Compare II and III','Сравнить II и III')+f']({home}{url}#degrees)')
-    html+='</div></section>'
+    html+='</div><a class="button" href="'+file('cards')+'">'+tr('Explore 30 illustrated entries','Открыть 30 карточек с рисунками')+' →</a></section>'
     page=Path(f'README{suffix}.md')
     tail=page.read_text().split('### '+tr('Independent verification','Независимая проверка'),1)[1]
     result='\n\n'.join(md)+'\n\n### '+tr('Independent verification','Независимая проверка')+tail
