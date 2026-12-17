@@ -2,7 +2,42 @@
 
 [Русский](../ru/logic.md) · [Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
-What stays in place when a scribe changes an entry?
+A fifteenth-century working book
+
+**The ASTRA hypothesis.** The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.
+
+Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.
+
+This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
+
+## What survives in the writing
+
+**First finding. Boundaries can be recovered.** We removed spaces and trained a model on other bifolios. It recovered 25,864 of 29,166 ZL spaces, missed 3,302 and inserted 2,648 extra ones. Among fragments of at least 20 signs, only 29.1% were recovered intact. Finding a single space is much easier than segmenting an entire line correctly. [Spacing experiment](01-prediction.md)
+
+**Second finding. Repeated pairs connect folios.** Two adjacent lines on f96r contain different pairs. One recurs on the front of folio 100 and the other on the back.
+
+| f96r | Pair | Folio 100 |
+|---|---|---|
+| Line 5 | `qokeol okol` | f100v.17 |
+| Line 6 | `chol cholody` | f100r.26 |
+
+Of [30 selected forms](../../experiments/378/catalog.tsv), 28 occur in Quire 20. The resulting index helps readers compare pages. Turning it into a plant glossary would require identifying the referent of each label.
+
+## Why two scribes might make the same mistake
+
+Suppose a scribe copies one sign incorrectly into a table. Everything he writes afterward follows the table perfectly. Every check against his copy confirms the error.
+
+We tested this mechanism on 299 entries from Avicenna’s Canon. We know the oppositions in advance. Hot contrasts with cold, dry with moist. We hid the names, randomly assigned entries to three simulated scribes and recovered the pairs separately from samples of 161 and 138 entries. Each scenario ran for 5,000 trials.
+
+| Source of variation | Signs altered | Both samples correct | Same wrong pairing in both |
+|---|---:|---:|---:|
+| No errors | 0% | 100% | 0% |
+| Independent slips | 24.97% | 95.24% | 0.10% |
+| One wrong cell out of four per scribe | 24.91% | 53.02% | 33.06% |
+
+**Almost identical rates of alteration produced 5 consistently wrong answers in one case and 1,653 in the other.** Both samples passed through the same three tables. This is why we vary both hand and bifolio when testing the manuscript. We set the error conditions in the experiment. Without an original, we cannot count historical scribal errors. [Reproduce all 35 scenarios](../../experiments/275/README.md)
+
+## A shared pattern across hands
 
 Open two folios. On one, the writing runs between human figures. On the other, stars mark paragraphs. Compare the first five words of two lines. Here a word is whatever the transcription separates with spaces. The Latin letters of EVA record written forms. We do not know how the signs sounded.
 
@@ -89,8 +124,12 @@ In the `ey/edy` test we added one predictor to the word stem, the previous endin
 
 Repeated phrases in the exemplar could also produce this dependence. We have yet to separate a scribe’s habits from the structure of the document.
 
-## How far can we read?
+## What we can read today
 
-We can show where to look for a repetition, what changed and which operation made two entries look identical. The next step is to predict the label for an independently identified object on a new folio before seeing its inscription.
+On f80r.30, f82v.22 and f111v.39 we can read the order of the parts. After `qokain` comes one of two variants, then a variable slot of one or two words, then `shey`. These three passages let readers inspect the reconstruction directly.
+
+We tested meaning separately. [Stage 421](../../experiments/421/README.md) compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. We leave the attribute unnamed. Assigning “cold” or “dry” would cost us accuracy.
+
+The practical conclusion of ASTRA is to establish what scribes repeated, what they changed and which rules they could have inherited along with an exemplar. This lets us study the organization of a working book before translating its words.
 
 [Research report and methods](astra-1.md#findings) · [Locus table](../../experiments/review/loci.tsv) · [Essay](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en) · [Literary cycle](../../stories/README.md)

@@ -4,7 +4,13 @@
 
 **[Explore the Logic of the Manuscript →](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)**　[Read on GitHub](research/en/logic.md)
 
-What stays the same when the scribe changes? On f80r.45 and f103v.25, `qokan` occupies the third position and `qotain` the fifth. The word between them changes. Four interactive examples take you from a pattern like this to a test on another folio. Word meanings and numerical values remain open questions.
+**The ASTRA hypothesis.** The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.
+
+Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.
+
+This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
+
+The [research report](research/en/astra-1.md#findings) covers boundaries, scribal variation and links between folios. The [three-copy experiment](experiments/275/README.md) shows why a consistent reading can be wrong.
 
 [Compare lines](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#frame) · [Switch transcriptions](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#readings) · [Derive 3 3 3 2 2 2](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#rows) · [Check the scans](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#scans)
 

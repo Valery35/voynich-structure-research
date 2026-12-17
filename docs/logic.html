@@ -1,7 +1,70 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Logic of the Voynich Manuscript · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans."><meta property="og:title" content="The Logic of the Voynich Manuscript · ASTRA"><meta property="og:description" content="Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans."><meta property="og:image" content="https://astra-voynich.burblingblock8.chatgpt.site/herb.svg"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="ru" href="logic.ru.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="logic.html" aria-current=page>Logic</a><a href="report.html" >Report</a><a href="archive.html" >Research</a><a href="literature.html" >Essays & fiction</a></nav><div class="langs"><a aria-current=page href="logic.html">EN</a> / <a  href="logic.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
-<main><article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>The Logic of the Voynich Manuscript</h1><p>What stays in place when a scribe changes an entry?</p>
+<main><article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>The Logic of the Voynich Manuscript</h1><p>A fifteenth-century working book</p>
+<p><strong>The ASTRA hypothesis.</strong> The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.</p>
+<p>Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.</p>
+<p>This creates a problem for decipherment. <strong>A scribe could reproduce someone else’s mistake perfectly.</strong> If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.</p>
+<h2 id="what-survives-in-the-writing">What survives in the writing</h2>
+<p><strong>First finding. Boundaries can be recovered.</strong> We removed spaces and trained a model on other bifolios. It recovered 25,864 of 29,166 ZL spaces, missed 3,302 and inserted 2,648 extra ones. Among fragments of at least 20 signs, only 29.1% were recovered intact. Finding a single space is much easier than segmenting an entire line correctly. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md">Spacing experiment</a></p>
+<p><strong>Second finding. Repeated pairs connect folios.</strong> Two adjacent lines on f96r contain different pairs. One recurs on the front of folio 100 and the other on the back.</p>
+<table>
+<thead>
+<tr class="header">
+<th>f96r</th>
+<th>Pair</th>
+<th>Folio 100</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Line 5</td>
+<td><code>qokeol okol</code></td>
+<td>f100v.17</td>
+</tr>
+<tr class="even">
+<td>Line 6</td>
+<td><code>chol cholody</code></td>
+<td>f100r.26</td>
+</tr>
+</tbody>
+</table>
+<p>Of <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/catalog.tsv">30 selected forms</a>, 28 occur in Quire 20. The resulting index helps readers compare pages. Turning it into a plant glossary would require identifying the referent of each label.</p>
+<h2 id="why-two-scribes-might-make-the-same-mistake">Why two scribes might make the same mistake</h2>
+<p>Suppose a scribe copies one sign incorrectly into a table. Everything he writes afterward follows the table perfectly. Every check against his copy confirms the error.</p>
+<p>We tested this mechanism on 299 entries from Avicenna’s Canon. We know the oppositions in advance. Hot contrasts with cold, dry with moist. We hid the names, randomly assigned entries to three simulated scribes and recovered the pairs separately from samples of 161 and 138 entries. Each scenario ran for 5,000 trials.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source of variation</th>
+<th style="text-align: right;">Signs altered</th>
+<th style="text-align: right;">Both samples correct</th>
+<th style="text-align: right;">Same wrong pairing in both</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No errors</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td>Independent slips</td>
+<td style="text-align: right;">24.97%</td>
+<td style="text-align: right;">95.24%</td>
+<td style="text-align: right;">0.10%</td>
+</tr>
+<tr class="odd">
+<td>One wrong cell out of four per scribe</td>
+<td style="text-align: right;">24.91%</td>
+<td style="text-align: right;">53.02%</td>
+<td style="text-align: right;">33.06%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Almost identical rates of alteration produced 5 consistently wrong answers in one case and 1,653 in the other.</strong> Both samples passed through the same three tables. This is why we vary both hand and bifolio when testing the manuscript. We set the error conditions in the experiment. Without an original, we cannot count historical scribal errors. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/275/README.md">Reproduce all 35 scenarios</a></p>
+<h2 id="a-shared-pattern-across-hands">A shared pattern across hands</h2>
 <p>Open two folios. On one, the writing runs between human figures. On the other, stars mark paragraphs. Compare the first five words of two lines. Here a word is whatever the transcription separates with spaces. The Latin letters of EVA record written forms. We do not know how the signs sounded.</p>
 <div class="switch" id="frame"></div>
 
@@ -165,8 +228,10 @@
 <p>ASTRA’s working hypothesis allows a simple sequence of actions. A scribe takes a passage from an exemplar, chooses a familiar spelling, fills a line and returns to the exemplar. If two signs were joined by mistake in that copy, a single decision might recur dozens of times.</p>
 <p>In the <code>ey/edy</code> test we added one predictor to the word stem, the previous ending from this family on the same line. When we applied the rule from hand 2 to hand 3, correct predictions in ZL rose from 1,478 to 1,608 out of 2,734. In reverse they fell from 1,945 to 1,832 out of 3,054. IT showed the same reversal.</p>
 <p>Repeated phrases in the exemplar could also produce this dependence. We have yet to separate a scribe’s habits from the structure of the document.</p>
-<h2 id="how-far-can-we-read">How far can we read?</h2>
-<p>We can show where to look for a repetition, what changed and which operation made two entries look identical. The next step is to predict the label for an independently identified object on a new folio before seeing its inscription.</p>
+<h2 id="what-we-can-read-today">What we can read today</h2>
+<p>On f80r.30, f82v.22 and f111v.39 we can read the order of the parts. After <code>qokain</code> comes one of two variants, then a variable slot of one or two words, then <code>shey</code>. These three passages let readers inspect the reconstruction directly.</p>
+<p>We tested meaning separately. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/README.md">Stage 421</a> compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. We leave the attribute unnamed. Assigning “cold” or “dry” would cost us accuracy.</p>
+<p>The practical conclusion of ASTRA is to establish what scribes repeated, what they changed and which rules they could have inherited along with an exemplar. This lets us study the organization of a working book before translating its words.</p>
 <p><a href="report.html#findings">Research report and methods</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/loci.tsv">Locus table</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en">Essay</a> · <a href="literature.html">Literary cycle</a></p>
 </article><script defer src="logic.js"></script></main>
 <footer><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><span>Valery35 · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Credits & AI assistance</a></span><a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Sources →</a><a href="https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6">v1.0.6 →</a><a href="https://doi.org/10.5281/zenodo.25338999">DOI 10.5281/zenodo.25338999</a></footer>

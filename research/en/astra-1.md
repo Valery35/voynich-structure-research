@@ -6,7 +6,11 @@
 
 ## Findings through stage 421
 
-**ASTRA’s central hypothesis.** The Voynich manuscript is a working document of its time. We propose that its compilers drew on knowledge available to them and ordinary practices of writing, copying and correction. A specialist reference work and a collection for instruction are two hypotheses about its purpose.
+**The ASTRA hypothesis.** The Voynich manuscript is a fifteenth-century working book. Several scribes compiled material from different sources using shared conventions. In our reconstruction, a drawing helps locate an object, a label identifies it and recurring parts of an entry reserve space for its attributes. Such a reference book could also have served to train its users.
+
+**What we recovered.** After spaces were removed, a model located 25,864 of 29,166 transcription boundaries on held-out bifolios. For `ey` versus `edy`, knowing the preceding ending in the line improved probability estimates in all four tests between hands 2 and 3. Yet a rule that worked three times on f112v failed every time outside its bifolio.
+
+**An error can survive validation.** In a simulation using Avicenna, we altered about a quarter of the signs in two ways. With independent slips, both samples yielded the same wrong pairing in 5 of 5,000 trials. With a fixed error in each copy of the table, that happened in 1,653 of 5,000 trials. [Code and data](../../experiments/275/README.md). The manuscript’s historical error rate is unknown.
 
 [Yale Library](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript) reports that the materials of MS 408 are consistent with those of fifteenth-century manuscripts. Fifteenth- and sixteenth-century sources provide historical comparisons. Resemblance to a later source does not date an entry. Dating the materials cannot establish what the text says.
 

@@ -60,7 +60,7 @@ for ru in [False,True]:
  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
-<p>{tr('What stays the same when the scribe changes? Compare two lines, count the strokes and test a prediction on a new folio in four interactive examples.','Что сохраняется при смене писца? В четырех интерактивных опытах сравните строки, сосчитайте черты и проверьте прогноз на другом листе.')}</p>
+<p>{tr('ASTRA proposes that this illustrated working book from the fifteenth century preserves both a shared order of entries and differences between scribes.','По гипотезе ASTRA, перед нами иллюстрированная рабочая книга XV века. В ней сохранились и общий порядок записи, и различия между писцами.')}</p>
 <div class="actions"><a class="button" href="{file('logic')}">{tr('The Logic of the Manuscript','Логика манускрипта')} <span>→</span></a><a class="textlink" href="{file('report')}">{tr('Research report','Научный отчет')} →</a></div></div>
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
 <div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
