@@ -1,5 +1,12 @@
 # ASTRA 1.0 · Reverse engineering a fifteenth-century information system
 
+## ASTRA 376–378 · One plant, two readings
+
+Two pairs on f96r recur on opposite sides of f100. On f104v, three consecutive sheol precede a line ending in cheody. Compare IT and ZL and inspect 30 labels. After separating f58, 28 forms reach Quire 20. The plant species, numerical scale and meanings remain open.
+
+[Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/378.html) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html#q) · [Study and data](../../experiments/378/article.en.md)
+
+
 [Русский](../ru/astra-1.md) · [Results of all 264 stages](stages.md) · [Reproduction](../../experiments/264/README.md) · [Authorship](../../AUTHORS.md)
 
 > The patron wanted the book finished by Easter. Nobody mentioned that someone would have to read it.

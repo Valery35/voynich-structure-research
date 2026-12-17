@@ -1,5 +1,12 @@
 # ASTRA 1.0 · Обратная разработка информационной системы XV века
 
+## ASTRA 376–378 · Одно растение, два прочтения
+
+Две пары с f96r повторяются на разных сторонах f100. На f104v после тройного sheol следующая строка заканчивается на cheody. Сверьте IT и ZL и изучите 30 подписей. После отделения f58 в тетради 20 остаются 28 форм. Вид растения, числовая шкала и значения слов пока не установлены.
+
+[Интерактивная версия](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#q) · [Статья и данные](../../experiments/378/article.md)
+
+
 [English](../en/astra-1.md) · [Результаты 264 этапов](stages.md) · [Воспроизведение](../../experiments/264/README.md) · [Авторство](../../AUTHORS.md)
 
 > Заказчик требовал закончить книгу к Пасхе. Никто не уточнил, что её ещё придётся читать.

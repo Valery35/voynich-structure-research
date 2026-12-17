@@ -1,5 +1,19 @@
 # Change log · История версий
 
+## 1.0.5 · f96r / f100 / f104v
+
+### ASTRA 376–378 · One plant, two readings
+
+Two pairs on f96r recur on opposite sides of f100. On f104v, three consecutive sheol precede a line ending in cheody. Compare IT and ZL and inspect 30 labels. After separating f58, 28 forms reach Quire 20. The plant species, numerical scale and meanings remain open.
+
+[Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/378.html) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html#q) · [Study and data](https://github.com/Valery35/voynich-structure-research/blob/v1.0.5/experiments/378/article.en.md)
+
+### ASTRA 376–378 · Одно растение, два прочтения
+
+Две пары с f96r повторяются на разных сторонах f100. На f104v после тройного sheol следующая строка заканчивается на cheody. Сверьте IT и ZL и изучите 30 подписей. После отделения f58 в тетради 20 остаются 28 форм. Вид растения, числовая шкала и значения слов пока не установлены.
+
+[Интерактивная версия](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#q) · [Статья и данные](https://github.com/Valery35/voynich-structure-research/blob/v1.0.5/experiments/378/article.md)
+
 ## 1.0.4 · ASTRA 340 · f112v
 
 Three stars on f112v. All three paragraph openings beginning with `pcho` contain `olkeedy`. The pattern fails on f115v. Compare the scans and rerun the test in two transcriptions.

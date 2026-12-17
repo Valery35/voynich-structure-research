@@ -1,0 +1,255 @@
+sample	page	hand	sheet	jaccard	n	shared
+all	f1v	1	A1	0.07143	8	cheol chodar chol cthey daiin okol ol or
+minus	f1v	1	A1	0.07407	8	cheol chodar chol cthey daiin okol ol or
+all	f2r	1	A2	0.06107	8	chor ckhor cthey d daiin okol s sor
+minus	f2r	1	A2	0.06299	8	chor ckhor cthey d daiin okol s sor
+all	f2v	1	A2	0.05	5	cheol chodaiin chol chor daiin
+minus	f2v	1	A2	0.05208	5	cheol chodaiin chol chor daiin
+all	f3r	1	A3	0.07576	10	aiin cheody cheol chol chor daiin ol or s sheol
+minus	f3r	1	A3	0.0625	8	aiin cheol chol chor daiin ol or s
+all	f3v	1	A3	0.048	6	chodaiin chol chor daiin or s
+minus	f3v	1	A3	0.04959	6	chodaiin chol chor daiin or s
+all	f4r	1	A4	0.04902	5	chol chor cthey daiin sheol
+minus	f4r	1	A4	0.04082	4	chol chor cthey daiin
+all	f4v	1	A4	0.05128	6	chor cthey daiin ol s sheo
+minus	f4v	1	A4	0.0531	6	chor cthey daiin ol s sheo
+all	f5r	1	A4	0.04082	4	cthey daiin dy s
+minus	f5r	1	A4	0.04255	4	cthey daiin dy s
+all	f5v	1	A4	0.04301	4	chodaiin chol chor daiin
+minus	f5v	1	A4	0.04494	4	chodaiin chol chor daiin
+all	f6r	1	A3	0.08621	10	chol chor ckhor daiin ol or s sheo sheor ykeor
+minus	f6r	1	A3	0.08929	10	chol chor ckhor daiin ol or s sheo sheor ykeor
+all	f6v	1	A3	0.08065	10	chockhy chol chor daiin dy lor okol or oty s
+minus	f6v	1	A3	0.08333	10	chockhy chol chor daiin dy lor okol or oty s
+all	f7r	1	A2	0.03448	4	cheody chol chor daiin
+minus	f7r	1	A2	0.02679	3	chol chor daiin
+all	f7v	1	A2	0.02752	3	aiin daiin dy
+minus	f7v	1	A2	0.02857	3	aiin daiin dy
+all	f8r	1	A1	0.05442	8	aiin chodaiin chodar chol chor daiin dy or
+minus	f8r	1	A1	0.05594	8	aiin chodaiin chodar chol chor daiin dy or
+all	f8v	1	A1	0.05036	7	chol chor cthey daiin okol or oteey
+minus	f8v	1	A1	0.05185	7	chol chor cthey daiin okol or oteey
+all	f9r	1	B1	0.11404	13	aiin chodar chol choly chor cthey d daiin dy or s sor ytol
+minus	f9r	1	B1	0.11818	13	aiin chodar chol choly chor cthey d daiin dy or s sor ytol
+all	f9v	1	B1	0.04918	6	chol chor daiin dy oty tor
+minus	f9v	1	B1	0.05085	6	chol chor daiin dy oty tor
+all	f10r	1	B2	0.06897	8	aiin chodaiin chol chor daiin dy or sor
+minus	f10r	1	B2	0.07143	8	aiin chodaiin chol chor daiin dy or sor
+all	f10v	1	B2	0.06452	6	chodaiin chol chor daiin dy sheo
+minus	f10v	1	B2	0.06742	6	chodaiin chol chor daiin dy sheo
+all	f11r	1	B3	0.0396	4	chol daiin dy s
+minus	f11r	1	B3	0.04124	4	chol daiin dy s
+all	f11v	1	B3	0.03061	3	cthey daiin dy
+minus	f11v	1	B3	0.03191	3	cthey daiin dy
+all	f13r	1	B4	0.05172	6	chol chor d daiin dy s
+minus	f13r	1	B4	0.05357	6	chol chor d daiin dy s
+all	f13v	1	B4	0.0367	4	cthody daiin dy oty
+minus	f13v	1	B4	0.0381	4	cthody daiin dy oty
+all	f14r	1	B3	0.0354	4	daiin dy okol s
+minus	f14r	1	B3	0.0367	4	daiin dy okol s
+all	f14v	1	B3	0.0283	3	daiin dy oty
+minus	f14v	1	B3	0.02941	3	daiin dy oty
+all	f15r	1	B2	0.05691	7	chodaiin chol chor chos daiin dy ytol
+minus	f15r	1	B2	0.05882	7	chodaiin chol chor chos daiin dy ytol
+all	f15v	1	B2	0.1	10	aiin chol chor daiin ol or oty s sor tor
+minus	f15v	1	B2	0.10417	10	aiin chol chor daiin ol or oty s sor tor
+all	f16r	1	B1	0.04274	5	aiin chor chs daiin dy
+minus	f16r	1	B1	0.04425	5	aiin chor chs daiin dy
+all	f16v	1	B1	0.05405	6	chol chor daiin dy oty sor
+minus	f16v	1	B1	0.05607	6	chol chor daiin dy oty sor
+all	f17r	1	C1	0.03175	4	chol chor cthey or
+minus	f17r	1	C1	0.03279	4	chol chor cthey or
+all	f17v	1	C1	0.11034	16	aiin cheeor chodaiin chol chor cpheor daiin dy okol ol or s sheol sheor sor ykeor
+minus	f17v	1	C1	0.09929	14	aiin cheeor chodaiin chol chor daiin dy okol ol or s sheor sor ykeor
+all	f18r	1	C2	0.06195	7	chol chor daiin dy ol or ytol
+minus	f18r	1	C2	0.06422	7	chol chor daiin dy ol or ytol
+all	f18v	1	C2	0.04348	5	daiin dy or s ytol
+minus	f18v	1	C2	0.04505	5	daiin dy or s ytol
+all	f19r	1	C3	0.04717	5	chol chor daiin dy or
+minus	f19r	1	C3	0.04902	5	chol chor daiin dy or
+all	f19v	1	C3	0.07207	8	chol chor daiin or oty s sor ytol
+minus	f19v	1	C3	0.07477	8	chol chor daiin or oty s sor ytol
+all	f20r	1	C4	0.05512	7	cheody chol chor cthey cthody daiin ol
+minus	f20r	1	C4	0.04878	6	chol chor cthey cthody daiin ol
+all	f20v	1	C4	0.11607	13	aiin cheol chockhy chodaiin chol chor d daiin dy keody or oty s
+minus	f20v	1	C4	0.12037	13	aiin cheol chockhy chodaiin chol chor d daiin dy keody or oty s
+all	f21r	1	C4	0.06557	8	chol chor cthody daiin dy oty qokeol s
+minus	f21r	1	C4	0.0678	8	chol chor cthody daiin dy oty qokeol s
+all	f21v	1	C4	0.04762	5	chodaiin chol chor daiin s
+minus	f21v	1	C4	0.0495	5	chodaiin chol chor daiin s
+all	f22r	1	C3	0.03937	5	chor daiin ol or oty
+minus	f22r	1	C3	0.04065	5	chor daiin ol or oty
+all	f22v	1	C3	0.07895	9	chol chor daiin dory dy or oty s sor
+minus	f22v	1	C3	0.08182	9	chol chor daiin dory dy or oty s sor
+all	f23r	1	C2	0.05691	7	chol chor daiin okol ol oty s
+minus	f23r	1	C2	0.05882	7	chol chor daiin okol ol oty s
+all	f23v	1	C2	0.05785	7	chol chor daiin okol ol or s
+minus	f23v	1	C2	0.05983	7	chol chor daiin okol ol or s
+all	f24r	1	C1	0.088	11	cheol chol chor daiin dy okol ol or qokeol s tol
+minus	f24r	1	C1	0.09091	11	cheol chol chor daiin dy okol ol or qokeol s tol
+all	f24v	1	C1	0.05738	7	cheol chol chor ckhor dy okol or
+minus	f24v	1	C1	0.05932	7	cheol chol chor ckhor dy okol or
+all	f25r	1	D1	0.0297	3	chor daiin s
+minus	f25r	1	D1	0.03093	3	chor daiin s
+all	f25v	1	D1	0.05155	5	chkey chol chor daiin s
+minus	f25v	1	D1	0.05376	5	chkey chol chor daiin s
+all	f26r	2	D2	0.05505	6	aiin cheody daiin dy ol s
+minus	f26r	2	D2	0.04762	5	aiin daiin dy ol s
+all	f26v	2	D2	0.02362	3	chs keody or
+minus	f26v	2	D2	0.02439	3	chs keody or
+all	f27r	1	D3	0.08182	9	chol chor chos cthey cthody daiin dy oty s
+minus	f27r	1	D3	0.08491	9	chol chor chos cthey cthody daiin dy oty s
+all	f27v	1	D3	0.00962	1	chol
+minus	f27v	1	D3	0.01	1	chol
+all	f28r	1	D4	0.03509	4	chodaiin daiin dy shockhy
+minus	f28r	1	D4	0.03636	4	chodaiin daiin dy shockhy
+all	f28v	1	D4	0.06604	7	chol choly chor daiin dy sheol sor
+minus	f28v	1	D4	0.05882	6	chol choly chor daiin dy sor
+all	f29r	1	D4	0.05505	6	aiin chol choly chor chos daiin
+minus	f29r	1	D4	0.05714	6	aiin chol choly chor chos daiin
+all	f29v	1	D4	0.06349	8	chol cholody chor chs cthody daiin dy s
+minus	f29v	1	D4	0.06557	8	chol cholody chor chs cthody daiin dy s
+all	f30r	1	D3	0.056	7	chodaiin chol chor d daiin dy sor
+minus	f30r	1	D3	0.05785	7	chodaiin chol chor d daiin dy sor
+all	f30v	1	D3	0.01852	2	chor daiin
+minus	f30v	1	D3	0.01923	2	chor daiin
+all	f31r	2	D2	0.05691	7	aiin cheol daiin or qokeody s sheol
+minus	f31r	2	D2	0.05042	6	aiin cheol daiin or qokeody s
+all	f31v	2	D2	0.06015	8	aiin cheody ckheos daiin or oteey s sheo
+minus	f31v	2	D2	0.05426	7	aiin ckheos daiin or oteey s sheo
+all	f32r	1	D1	0.05357	6	chol chor daiin ol oty sheor
+minus	f32r	1	D1	0.05556	6	chol chor daiin ol oty sheor
+all	f32v	1	D1	0.05714	6	chol chor d daiin ol s
+minus	f32v	1	D1	0.05941	6	chol chor d daiin ol s
+all	f33r	2	E1	0.04505	5	aiin chos daiin or s
+minus	f33r	2	E1	0.04673	5	aiin chos daiin or s
+all	f33v	2	E1	0.05426	7	aiin cheol chor cthey daiin dy or
+minus	f33v	2	E1	0.056	7	aiin cheol chor cthey daiin dy or
+all	f34r	2	E2	0.05921	9	aiin chodar chor daiin lor ol or s tol
+minus	f34r	2	E2	0.06081	9	aiin chodar chor daiin lor ol or s tol
+all	f34v	2	E2	0.05634	8	aiin cheol daiin dy ol or s tol
+minus	f34v	2	E2	0.05797	8	aiin cheol daiin dy ol or s tol
+all	f35r	1	E3	0.0614	7	aiin chol cthey daiin dy oteey s
+minus	f35r	1	E3	0.06364	7	aiin chol cthey daiin dy oteey s
+all	f35v	1	E3	0.06034	7	cheol chodaiin chol choly chor daiin ol
+minus	f35v	1	E3	0.0625	7	cheol chodaiin chol choly chor daiin ol
+all	f36r	1	E4	0.03604	4	chol daiin s tor
+minus	f36r	1	E4	0.03738	4	chol daiin s tor
+all	f36v	1	E4	0.04587	5	chol daiin oty s ytol
+minus	f36v	1	E4	0.04762	5	chol daiin oty s ytol
+all	f37r	1	E4	0.05455	6	chol ckhor daiin oty sheor sor
+minus	f37r	1	E4	0.0566	6	chol ckhor daiin oty sheor sor
+all	f37v	1	E4	0.04274	5	chol chor daiin dy oty
+minus	f37v	1	E4	0.04425	5	chol chor daiin dy oty
+all	f38r	1	E3	0.03093	3	chockhy chor daiin
+minus	f38r	1	E3	0.03226	3	chockhy chor daiin
+all	f38v	1	E3	0.05825	6	chol chor d daiin or s
+minus	f38v	1	E3	0.06061	6	chol chor d daiin or s
+all	f39r	2	E2	0.04938	8	aiin cheol chol chor daiin dy ol or
+minus	f39r	2	E2	0.05063	8	aiin cheol chol chor daiin dy ol or
+all	f39v	2	E2	0.06164	9	aiin chol cholody chor daiin dy ol or sor
+minus	f39v	2	E2	0.06338	9	aiin chol cholody chor daiin dy ol or sor
+all	f40r	2	E1	0.04839	6	aiin daiin okol ol or tor
+minus	f40r	2	E1	0.05	6	aiin daiin okol ol or tor
+all	f40v	2	E1	0.0625	8	chodaiin daiin dy lor ol or s todar
+minus	f40v	2	E1	0.06452	8	chodaiin daiin dy lor ol or s todar
+all	f41r	5	F1	0.02459	3	daiin dy oteey
+minus	f41r	5	F1	0.02542	3	daiin dy oteey
+all	f41v	5	F1	0.03509	4	daiin ol or qokeody
+minus	f41v	5	F1	0.03636	4	daiin ol or qokeody
+all	f42r	1	F2	0.05479	8	chockhy chodaiin chol chos daiin okol s sheor
+minus	f42r	1	F2	0.05634	8	chockhy chodaiin chol chos daiin okol s sheor
+all	f42v	1	F2	0.0687	9	aiin chokey chol choly chor daiin dy okol ol
+minus	f42v	1	F2	0.07087	9	aiin chokey chol choly chor daiin dy okol ol
+all	f43r	2	F3	0.03425	5	aiin cheody daiin oty ytol
+minus	f43r	2	F3	0.02817	4	aiin daiin oty ytol
+all	f43v	2	F3	0.04268	7	aiin cheody cthey daiin ol or sheo
+minus	f43v	2	F3	0.0375	6	aiin cthey daiin ol or sheo
+all	f44r	1	F4	0.00847	1	daiin
+minus	f44r	1	F4	0.00877	1	daiin
+all	f44v	1	F4	0.056	7	cheol chol daiin dy ol teol tol
+minus	f44v	1	F4	0.05785	7	cheol chol daiin dy ol teol tol
+all	f45r	1	F4	0.04615	6	cheol chol daiin dy or oty
+minus	f45r	1	F4	0.04762	6	cheol chol daiin dy or oty
+all	f45v	1	F4	0.0708	8	cheol chol chor daiin dy okol oty s
+minus	f45v	1	F4	0.07339	8	cheol chol chor daiin dy okol oty s
+all	f46r	2	F3	0.05031	8	aiin cheol chol daiin dy s sheockhy sheol
+minus	f46r	2	F3	0.04516	7	aiin cheol chol daiin dy s sheockhy
+all	f46v	2	F3	0.03704	5	daiin keody or oty sheol
+minus	f46v	2	F3	0.03053	4	daiin keody or oty
+all	f47r	1	F2	0.04762	5	chol chor cthey daiin tor
+minus	f47r	1	F2	0.0495	5	chol chor cthey daiin tor
+all	f47v	1	F2	0.03279	4	chol chor daiin dy
+minus	f47v	1	F2	0.0339	4	chol chor daiin dy
+all	f48r	5	F1	0.02985	4	aiin daiin qokeol teol
+minus	f48r	5	F1	0.03077	4	aiin daiin qokeol teol
+all	f48v	5	F1	0.06081	9	aiin chkey cthey dy keody ol or tol tor
+minus	f48v	5	F1	0.0625	9	aiin chkey cthey dy keody ol or tol tor
+all	f49r	1	G1	0.05512	7	cheol chol chor chs daiin dy sheor
+minus	f49r	1	G1	0.05691	7	cheol chol chor chs daiin dy sheor
+all	f49v	1	G1	0.07042	10	cheol chodaiin chol chor d daiin dy qokchod s sheo
+minus	f49v	1	G1	0.07246	10	cheol chodaiin chol chor d daiin dy qokchod s sheo
+all	f50r	2	G2	0.03968	5	cheeor daiin dy or sor
+minus	f50r	2	G2	0.04098	5	cheeor daiin dy or sor
+all	f50v	2	G2	0.02206	3	daiin keody or
+minus	f50v	2	G2	0.02273	3	daiin keody or
+all	f51r	1	G3	0.08264	10	cheody ckheey ckheody daiin okol or oty qokeol s tol
+minus	f51r	1	G3	0.07692	9	ckheey ckheody daiin okol or oty qokeol s tol
+all	f51v	1	G3	0.05085	6	cheol chodaiin daiin s sheo shodol
+minus	f51v	1	G3	0.05263	6	cheol chodaiin daiin s sheo shodol
+all	f52r	1	G4	0.05556	6	chor daiin dy oty s tol
+minus	f52r	1	G4	0.05769	6	chor daiin dy oty s tol
+all	f52v	1	G4	0.12264	13	aiin cheeor cheol chol ckheey ctheor daiin dy ol oty s sheol ytol
+minus	f52v	1	G4	0.11765	12	aiin cheeor cheol chol ckheey ctheor daiin dy ol oty s ytol
+all	f53r	1	G4	0.03738	4	chol chos oty qokchod
+minus	f53r	1	G4	0.03883	4	chol chos oty qokchod
+all	f53v	1	G4	0.05263	6	chol cthody d daiin or oty
+minus	f53v	1	G4	0.05455	6	chol cthody d daiin or oty
+all	f54r	1	G3	0.09821	11	aiin chokey chol chor cthody daiin okol ol or s tor
+minus	f54r	1	G3	0.10185	11	aiin chokey chol chor cthody daiin okol ol or s tor
+all	f54v	1	G3	0.05738	7	aiin cheol chol daiin or s tol
+minus	f54v	1	G3	0.05932	7	aiin cheol chol daiin or s tol
+all	f55r	2	G2	0.05224	7	aiin chol daiin dy okol ol or
+minus	f55r	2	G2	0.05385	7	aiin chol daiin dy okol ol or
+all	f55v	2	G2	0.05128	6	aiin daiin ol or qokeeey s
+minus	f55v	2	G2	0.0531	6	aiin daiin ol or qokeeey s
+all	f56r	1	G1	0.05	6	chol choly chor daiin dy oty
+minus	f56r	1	G1	0.05172	6	chol choly chor daiin dy oty
+all	f56v	1	G1	0.04587	5	aiin chol chor daiin ytol
+minus	f56v	1	G1	0.04762	5	aiin chol chor daiin ytol
+all	f57r	5	H1	0.05217	6	cheody chockhy daiin dy qokeody s
+minus	f57r	5	H1	0.04505	5	chockhy daiin dy qokeody s
+all	f65v	3	H2	0.03061	3	cheody daiin dy
+minus	f65v	3	H2	0.02128	2	daiin dy
+all	f66v	5	H1	0.06767	9	aiin cheody chor chos daiin keody oty s sheo
+minus	f66v	5	H1	0.06202	8	aiin chor chos daiin keody oty s sheo
+all	f87r	1	O1	0.07031	9	cheol chor ckheey cthey cthody daiin s sheo sor
+minus	f87r	1	O1	0.07258	9	cheol chor ckheey cthey cthody daiin s sheo sor
+all	f87v	1	O1	0.06349	8	chos ckheos cthey daiin ol or s sheol
+minus	f87v	1	O1	0.05738	7	chos ckheos cthey daiin ol or s
+all	f90r1	1	O1	0.11009	12	chockhy chodaiin chos ol oteey qokchod qokeol s sheol sheor tol tor
+minus	f90r1	1	O1	0.10476	11	chockhy chodaiin chos ol oteey qokchod qokeol s sheor tol tor
+all	f90r2	1	O1	0.06522	6	chol ckhor daiin ol s sheo
+minus	f90r2	1	O1	0.06818	6	chol ckhor daiin ol s sheo
+all	f90v2	1	O1	0.10204	10	cheeor cheody cheol chodar ol oteey qokeol s sheol tol
+minus	f90v2	1	O1	0.08511	8	cheeor cheol chodar ol oteey qokeol s tol
+all	f90v1	1	O1	0.1	12	aiin cheody cheol chodar cthey daiin ol or s sheol sheor ytol
+minus	f90v1	1	O1	0.08621	10	aiin cheol chodar cthey daiin ol or s sheor ytol
+all	f93r	1	Q1	0.05769	9	cheol chodaiin chol ckheody daiin ol s sheo sor
+minus	f93r	1	Q1	0.05921	9	cheol chodaiin chol ckheody daiin ol s sheo sor
+all	f93v	1	Q1	0.09917	12	chol chs ckheody cthey cthody daiin okol or oty s sheol teol
+minus	f93v	1	Q1	0.09402	11	chol chs ckheody cthey cthody daiin okol or oty s teol
+all	f94r	3	Q2	0.032	4	cheody daiin dy or
+minus	f94r	3	Q2	0.02479	3	daiin dy or
+all	f94v	3	Q2	0.04615	6	aiin daiin ol oteey oty s
+minus	f94v	3	Q2	0.04762	6	aiin daiin ol oteey oty s
+all	f95r1	3	Q2	0.05512	7	chol daiin dy okol ol or oty
+minus	f95r1	3	Q2	0.05691	7	chol daiin dy okol ol or oty
+all	f95r2	3	Q2	0.06034	7	chol chor daiin ol or oty tor
+minus	f95r2	3	Q2	0.0625	7	chol chor daiin ol or oty tor
+all	f95v2	3	Q2	0.03738	4	aiin daiin or s
+minus	f95v2	3	Q2	0.03883	4	aiin daiin or s
+all	f95v1	3	Q2	0.02013	3	daiin ol oty
+minus	f95v1	3	Q2	0.02069	3	daiin ol oty
+all	f96v	1	Q1	0.03922	4	ctheor cthey daiin sor
+minus	f96v	1	Q1	0.04082	4	ctheor cthey daiin sor

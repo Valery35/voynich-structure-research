@@ -4,7 +4,7 @@
 
 *ASTRA 1.0 · Исследовательская гипотеза · Beinecke MS 408*　|　[Лицензия MIT](LICENSE) · [Условия для сторонних материалов](NOTICE.md)
 
-[Проверить 82 совпадения из 82](experiments/261/README.md) · [ASTRA 1.0.4 · DOI 10.5281/zenodo.25314620](https://doi.org/10.5281/zenodo.25314620) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
+[Проверить 82 совпадения из 82](experiments/261/README.md) · [v1.0.5](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.5) · [1.0.4 · DOI 10.5281/zenodo.25314620](https://doi.org/10.5281/zenodo.25314620) · [Все версии](https://doi.org/10.5281/zenodo.25252699)
 
 ![ASTRA · 600 years of debugging](docs/cover.png)
 
@@ -17,6 +17,12 @@
 *ASTRA. 600 years of debugging.*
 
 [Читать на сайте](https://astra-voynich.burblingblock8.chatgpt.site/340-ru.html)
+
+## ASTRA 376–378 · Одно растение, два прочтения
+
+Две пары с f96r повторяются на разных сторонах f100. На f104v после тройного sheol следующая строка заканчивается на cheody. Сверьте IT и ZL и изучите 30 подписей. После отделения f58 в тетради 20 остаются 28 форм. Вид растения, числовая шкала и значения слов пока не установлены.
+
+[Интерактивная версия](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html?ru#q) · [Статья и данные](experiments/378/article.md)
 
 ## [ASTRA 340 · Три звезды на f112v](experiments/340/report.md)
 
