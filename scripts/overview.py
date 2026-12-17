@@ -32,7 +32,7 @@ def overview(lang,home,file):
             md.append(f'['+tr('Explore 30 illustrated entries','Открыть 30 карточек с рисунками')+']('+home+file('cards')+')')
             md.append(f'[{example}]({home}{url}#f96r) · ['+tr('Compare II and III','Сравнить II и III')+f']({home}{url}#degrees)')
     html+='</div><a class="button" href="'+file('cards')+'">'+tr('Explore 30 illustrated entries','Открыть 30 карточек с рисунками')+' →</a></section>'
-    md.append(f'[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Facebook / X]({home}{file("share")})')
+    md.append(f'[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X]({home}{file("share")})')
     page=Path(f'README{suffix}.md')
     tail=page.read_text().split('### '+tr('Independent verification','Независимая проверка'),1)[1]
     result='\n\n'.join(md)+'\n\n### '+tr('Independent verification','Независимая проверка')+tail

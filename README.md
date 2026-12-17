@@ -24,7 +24,7 @@ In a reference book, readers can find a property by its place in an entry. Scrib
 
 **Who might have made it?** An imagined workshop seen through the eyes of its scribes. Deadlines, pay and an ambiguous instruction give the same task a different meaning for each person. [GitHub](stories/README.md)
 
-[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
+[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
 
 ### Independent verification
 

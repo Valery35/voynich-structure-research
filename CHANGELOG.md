@@ -12,6 +12,8 @@ The bilingual index covers stages 1–421, including archival notes. The new sta
 
 Двуязычный реестр охватывает этапы 1–421, включая архивные заметки. Для опыта 275 опубликован пересчет 35 сценариев ошибок на парах из «Канона» Авиценны. Историческая частота ошибок неизвестна.
 
+[Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700)
+
 ## 1.0.6 · f80r / f103v · Avicenna / Авиценна
 
 Two hands share qokan … qotain. Four examples on M5 suggest the missing ending on f103v. The reverse test ties. Eight mappings of Avicenna’s qualities fail to identify stable meanings.
