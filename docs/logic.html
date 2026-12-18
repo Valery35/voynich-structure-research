@@ -2,9 +2,9 @@
 <title>The Logic of the Voynich Manuscript · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="A reference entry for f96r, candidate degrees and related folios."><meta property="og:title" content="The Logic of the Voynich Manuscript · ASTRA"><meta property="og:description" content="A reference entry for f96r, candidate degrees and related folios."><meta property="og:image" content="https://astra-voynich.burblingblock8.chatgpt.site/herb.svg"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="ru" href="logic.ru.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html" aria-current=page>Logic</a><a href="report.html" >Report</a><a href="archive.html" >Research</a><a href="literature.html" >Essays & fiction</a></nav><div class="langs"><a aria-current=page href="logic.html">EN</a> / <a  href="logic.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
 <main><article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>The Logic of the Voynich Manuscript</h1><p>A fifteenth-century working book</p>
-<p><strong>The ASTRA hypothesis.</strong> The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.</p>
-<p>Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.</p>
-<p>This creates a problem for decipherment. <strong>A scribe could reproduce someone else’s mistake perfectly.</strong> If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.</p>
+<p>ASTRA proposes that several fifteenth-century scribes compiled an illustrated reference book that may also have served as a teaching aid.</p>
+<p>Listing properties in the same order makes it easier to compare plants. A reader who knows where to find the degree of dryness in one entry can look in the same place in another.</p>
+<p>We examined which parts of an entry recur across scribal hands and whether these similarities help identify the meanings of individual words.</p>
 <p><strong><a href="cards.html">30 illustrated entries →</a></strong> · <a href="cards.html#cpheor">cpheor</a> · <a href="cards.html#sheol">sheol</a> · <a href="cards.html#cheody">cheody</a> · <a href="cards.html#oky">oky</a></p>
 <h2 id="f96r">f96r · Plant with a drooping head</h2>
 <p><strong>Herbal · Hand 1 · Currier A · 13 lines</strong></p>
@@ -104,7 +104,7 @@
 <p><strong>First finding. Boundaries can be recovered.</strong> We removed spaces and trained a model on other bifolios. It recovered 25,864 of 29,166 ZL spaces, missed 3,302 and inserted 2,648 extra ones. Among fragments of at least 20 signs, only 29.1% were recovered intact. Finding a single space is much easier than segmenting an entire line correctly. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md">Spacing experiment</a></p>
 <p>Of <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/catalog.tsv">30 selected forms</a>, 28 occur in Quire 20. The resulting index helps readers compare pages. Turning it into a plant glossary would require identifying the referent of each label.</p>
 <h2 id="why-two-scribes-might-make-the-same-mistake">Why two scribes might make the same mistake</h2>
-<p>Suppose a scribe copies one sign incorrectly into a table. Everything he writes afterward follows the table perfectly. Every check against his copy confirms the error.</p>
+<p>Two scribes using copies of the same faulty table could independently reproduce the same error. Checking their copies against the original could reveal it.</p>
 <p>We tested this mechanism on 299 entries from Avicenna’s Canon. We know the oppositions in advance. Hot contrasts with cold, dry with moist. We hid the names, randomly assigned entries to three simulated scribes and recovered the pairs separately from samples of 161 and 138 entries. Each scenario ran for 5,000 trials.</p>
 <table>
 <thead>
@@ -171,9 +171,9 @@
 </tr>
 </tbody>
 </table>
-<p>The upper line is attributed to hand 2 and the lower to hand 3. Both transcriptions agree on these five positions. The third contains <code>qokan</code>, the fifth <code>qotain</code>. The fourth varies. Anyone building an index can already write down a search pattern.</p>
+<p>The upper line is attributed to Hand 2 and the lower to Hand 3. In both lines the third word reads <code>qokan</code> and the fifth <code>qotain</code>. The fourth words differ. We can use this pattern to search for similar lines.</p>
 <p><strong>qokan　[one word]　qotain</strong></p>
-<p>What changes in the middle? An object, an action, a property or a grammatical form? Choosing among these readings requires further examples. The two lines give us a pattern to look for.</p>
+<p>Two examples cannot tell us whether the middle word names an object, an action or a property. The difference could also be grammatical.</p>
 <h2 id="01-the-anatomy-of-an-entry">01　The anatomy of an entry</h2>
 <p>Keep the address on the page, each transcriber’s reading and the position in a proposed construction. Reserve a separate field for the possible meaning. Even if the interpretation changes, the original observation remains accessible.</p>
 <p>Take <code>otaiin otain</code>. On the zodiac wheel at f72r1.9 this pair sits beside a figure. It appears in running text by two other hands on f78v.31, f86v5.3 and f106v.29. A fifth address depends on whose reading we accept.</p>
@@ -298,13 +298,13 @@
 <p>The first word on f115v.18 is identical to that on f112v.15, yet <code>olkeedy</code> is absent. Outside sheet T5 we found 30 eligible openings in ZL and 34 in IT. None matched. This count requires a first word consisting entirely of lowercase EVA letters.</p>
 <p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/340/report.en.md">Images and line annotations</a> · Beinecke MS 408, Yale University Library</p>
 <h2 id="05-what-might-the-scribe-have-done">05　What might the scribe have done?</h2>
-<p>ASTRA’s working hypothesis allows a simple sequence of actions. A scribe takes a passage from an exemplar, chooses a familiar spelling, fills a line and returns to the exemplar. If two signs were joined by mistake in that copy, a single decision might recur dozens of times.</p>
+<p>A scribe might read a few words at a time and write them using familiar spellings. If the exemplar mistakenly joined two signs, the scribe might copy them together.</p>
 <p>In the <code>ey/edy</code> test we added one predictor to the word stem, the previous ending from this family on the same line. When we applied the rule from hand 2 to hand 3, correct predictions in ZL rose from 1,478 to 1,608 out of 2,734. In reverse they fell from 1,945 to 1,832 out of 3,054. IT showed the same reversal.</p>
 <p>Repeated phrases in the exemplar could also produce this dependence. We have yet to separate a scribe’s habits from the structure of the document.</p>
 <h2 id="what-we-can-read-today">What we can read today</h2>
-<p>On f80r.30, f82v.22 and f111v.39 we can read the order of the parts. After <code>qokain</code> comes one of two variants, then a variable slot of one or two words, then <code>shey</code>. These three passages let readers inspect the reconstruction directly.</p>
-<p>We tested meaning separately. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/README.md">Stage 421</a> compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. We leave the attribute unnamed. Assigning “cold” or “dry” would cost us accuracy.</p>
-<p>The practical conclusion of ASTRA is to establish what scribes repeated, what they changed and which rules they could have inherited along with an exemplar. This lets us study the organization of a working book before translating its words.</p>
+<p>On f80r.30, f82v.22 and f111v.39, <code>qokain</code> is followed by <code>chedy</code> or <code>shedy</code>. One or two words intervene before <code>shey</code>.</p>
+<p>We tested meaning separately. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/README.md">Stage 421</a> compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. The test did not support the proposed readings “cold” and “dry.”</p>
+<p>We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same object.</p>
 <p><a href="report.html#findings">Research report and methods</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/loci.tsv">Locus table</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en">Essay</a> · <a href="literature.html">Literary cycle</a></p>
 </article><script defer src="logic.js"></script></main>
 <footer><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><span>Valery35 · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Credits & AI assistance</a></span><a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Sources →</a><a href="https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7">v1.0.7 →</a><a href="https://doi.org/10.5281/zenodo.25344700">DOI 10.5281/zenodo.25344700</a></footer>

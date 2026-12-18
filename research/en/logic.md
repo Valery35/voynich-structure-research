@@ -4,11 +4,11 @@
 
 A fifteenth-century working book
 
-**The ASTRA hypothesis.** The Voynich manuscript is an illustrated working book of the fifteenth century. Its compilers brought together material for practice and instruction. A drawing helped readers find an object, a label identified it, and a recurring entry format let them compare its properties with those of other objects.
+ASTRA proposes that several fifteenth-century scribes compiled an illustrated reference book that may also have served as a teaching aid.
 
-Repetition has a practical use in such a book. When two plant entries follow the same pattern, a reader knows where to look for a particular property. The order can remain familiar even when one scribe writes more briefly than another.
+Listing properties in the same order makes it easier to compare plants. A reader who knows where to find the degree of dryness in one entry can look in the same place in another.
 
-This creates a problem for decipherment. **A scribe could reproduce someone else’s mistake perfectly.** If the exemplar already used one sign for two distinct properties, a hundred meticulous copies would preserve the loss of that distinction. Repetition alone cannot tell an author’s rule from an inherited error.
+We examined which parts of an entry recur across scribal hands and whether these similarities help identify the meanings of individual words.
 
 **[30 illustrated entries →](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)** · [cpheor](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cpheor) · [sheol](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#sheol) · [cheody](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cheody) · [oky](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#oky)
 
@@ -71,7 +71,7 @@ Of [30 selected forms](../../experiments/378/catalog.tsv), 28 occur in Quire 20.
 
 ## Why two scribes might make the same mistake
 
-Suppose a scribe copies one sign incorrectly into a table. Everything he writes afterward follows the table perfectly. Every check against his copy confirms the error.
+Two scribes using copies of the same faulty table could independently reproduce the same error. Checking their copies against the original could reveal it.
 
 We tested this mechanism on 299 entries from Avicenna’s Canon. We know the oppositions in advance. Hot contrasts with cold, dry with moist. We hid the names, randomly assigned entries to three simulated scribes and recovered the pairs separately from samples of 161 and 138 entries. Each scenario ran for 5,000 trials.
 
@@ -94,11 +94,11 @@ Open two folios. On one, the writing runs between human figures. On the other, s
 | f80r.45 | okain | shedy | **qokan** | chedy | **qotain** |
 | f103v.25 | sain | olkeeey | **qokan** | oteedy | **qotain** |
 
-The upper line is attributed to hand 2 and the lower to hand 3. Both transcriptions agree on these five positions. The third contains `qokan`, the fifth `qotain`. The fourth varies. Anyone building an index can already write down a search pattern.
+The upper line is attributed to Hand 2 and the lower to Hand 3. In both lines the third word reads `qokan` and the fifth `qotain`. The fourth words differ. We can use this pattern to search for similar lines.
 
 **qokan　[one word]　qotain**
 
-What changes in the middle? An object, an action, a property or a grammatical form? Choosing among these readings requires further examples. The two lines give us a pattern to look for.
+Two examples cannot tell us whether the middle word names an object, an action or a property. The difference could also be grammatical.
 
 ## 01　The anatomy of an entry
 
@@ -164,7 +164,7 @@ The first word on f115v.18 is identical to that on f112v.15, yet `olkeedy` is ab
 
 ## 05　What might the scribe have done?
 
-ASTRA’s working hypothesis allows a simple sequence of actions. A scribe takes a passage from an exemplar, chooses a familiar spelling, fills a line and returns to the exemplar. If two signs were joined by mistake in that copy, a single decision might recur dozens of times.
+A scribe might read a few words at a time and write them using familiar spellings. If the exemplar mistakenly joined two signs, the scribe might copy them together.
 
 In the `ey/edy` test we added one predictor to the word stem, the previous ending from this family on the same line. When we applied the rule from hand 2 to hand 3, correct predictions in ZL rose from 1,478 to 1,608 out of 2,734. In reverse they fell from 1,945 to 1,832 out of 3,054. IT showed the same reversal.
 
@@ -172,10 +172,10 @@ Repeated phrases in the exemplar could also produce this dependence. We have yet
 
 ## What we can read today
 
-On f80r.30, f82v.22 and f111v.39 we can read the order of the parts. After `qokain` comes one of two variants, then a variable slot of one or two words, then `shey`. These three passages let readers inspect the reconstruction directly.
+On f80r.30, f82v.22 and f111v.39, `qokain` is followed by `chedy` or `shedy`. One or two words intervene before `shey`.
 
-We tested meaning separately. [Stage 421](../../experiments/421/README.md) compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. We leave the attribute unnamed. Assigning “cold” or “dry” would cost us accuracy.
+We tested meaning separately. [Stage 421](../../experiments/421/README.md) compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. The test did not support the proposed readings “cold” and “dry.”
 
-The practical conclusion of ASTRA is to establish what scribes repeated, what they changed and which rules they could have inherited along with an exemplar. This lets us study the organization of a working book before translating its words.
+We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same object.
 
 [Research report and methods](astra-1.md#findings) · [Locus table](../../experiments/review/loci.tsv) · [Essay](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en) · [Literary cycle](../../stories/README.md)
