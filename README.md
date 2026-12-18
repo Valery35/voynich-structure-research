@@ -4,15 +4,15 @@
 
 [Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
 
-What can we learn about a book before we can read its words? ASTRA proposes that several scribes compiled an illustrated working book for reference and training in the fifteenth century.
+We study how scribes compiled the Voynich manuscript. ASTRA proposes that it was an illustrated fifteenth-century reference book that may also have served as a teaching aid.
 
-In a reference book, readers can find a property by its place in an entry. Scribes copying a shared exemplar can preserve both that order and a mistake in the original. ASTRA asks which patterns survive a change of hand and which disappear on another sheet.
+We compare plant entries by different scribes. Scribes copying the same exemplar could preserve the order of the descriptions and repeat the same mistake.
 
-## Three ways into ASTRA
+## Three perspectives on the manuscript
 
 ### 01 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
-**How was the book organized?** A reconstructed entry links a plant drawing, repeated labels and proposed numerical values. Switch between two readings to see where II becomes III. [GitHub](research/en/logic.md)
+**How was the book organized?** Two transcribers read one ending differently on folio 96. On our proposed scale, one reading gives degree II and the other gives III. [GitHub](research/en/logic.md)
 
 [Explore 30 illustrated entries](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)
 
@@ -24,7 +24,7 @@ In a reference book, readers can find a property by its place in an entry. Scrib
 
 ### 03 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
-**Who might have made it?** An imagined workshop seen through the eyes of its scribes. Deadlines, pay and an ambiguous instruction give the same task a different meaning for each person. [GitHub](stories/README.md)
+**Who might have made it?** In our fictional workshop the scribes receive the same assignment but read their client’s handwriting differently. Each hopes to get paid. [GitHub](stories/README.md)
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
@@ -42,17 +42,17 @@ In a reference book, readers can find a property by its place in an entry. Scrib
 
 **[ASTRA 421 · Can we read “cold and dry”?](experiments/421/README.md)** · [Compare the mappings](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [v1.0.6](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.6) · [DOI 10.5281/zenodo.25338999](https://doi.org/10.5281/zenodo.25338999)
 
-The ending of qot… on f103v was masked retrospectively. Four examples from a single sheet support qotain. The reverse comparison ties. The test did not establish a correspondence with Avicenna’s four qualities.
+We masked the ending of qotain on f103v. Four similar passages on one sheet contain qotain. In the reverse test both variants occurred equally often. The comparison with Avicenna did not identify the four qualities.
 
 ## ASTRA 376–378 · One plant, two readings
 
-Two pairs on f96r recur on opposite sides of f100. On f104v, three consecutive sheol precede a line ending in cheody. Compare IT and ZL and inspect 30 labels. After separating f58, 28 forms reach Quire 20. The plant species, numerical scale and meanings remain open.
+Two word pairs on f96r recur on folio 100, one on the front and one on the back. On f104v the scribe wrote sheol three times in succession. The next line ends in cheody. Of 30 labels, 28 recur in Quire 20. The plant species and the meanings of the words and numbers remain unknown.
 
 [Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/378.html) · [Atlas / Атлас](https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas) · [T1–T6](https://astra-voynich.burblingblock8.chatgpt.site/378.html#q) · [Study and data](experiments/378/article.en.md)
 
 ## [ASTRA 340 · Three stars on f112v](experiments/340/report.en.md)
 
-Three stars on f112v. All three paragraph openings beginning with `pcho` contain `olkeedy`. The pattern fails on f115v. Compare the scans and rerun the test in two transcriptions.
+Three paragraphs on f112v begin with pcho. The first line of each contains olkeedy. On f115v the same opening occurs without olkeedy.
 
 [Read online](https://astra-voynich.burblingblock8.chatgpt.site/340-en.html)
 

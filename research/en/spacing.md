@@ -2,7 +2,7 @@
 
 [Русский](../ru/spacing.md) · [Code and methods](../../experiments/spacing/README.md) · [Previous report](third.md) · [Sources](../../data/README.md)
 
-**Knowing where a space falls helps recover a masked sign. Physical gap width has yet to provide a consistent additional clue.** This result concerns the structure of the writing. Sign meanings, the underlying language and the existence of a cipher remain open questions.
+**Knowing where a space falls helps recover a masked sign. Measuring the width of the gap did not consistently improve the prediction.** Spacing alone has yet to establish the meanings of the signs, the language or whether the scribes used a cipher.
 
 ## A worked example
 

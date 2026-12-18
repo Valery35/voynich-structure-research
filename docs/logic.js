@@ -60,8 +60,8 @@
         el.append(token, ' ');
       }
     }
-    return [t('Highlighted words survive the filter.','Выделены слова, которые пройдут отбор.'),
-      t('Order preserved. Gaps removed.','Порядок сохранен. Промежутки удалены.'),
+    return [t('The highlighted words will appear in the filtered view.','Выделены слова, которые останутся после отбора.'),
+      t('The selected words appear in their original order with intervening words omitted.','Отобранные слова показаны в исходном порядке без промежуточных слов.'),
       'an → 1 · ain → 2 · aiin → 3 · aiiin → 4'][mode];
   });
   const scans = byId('scans');

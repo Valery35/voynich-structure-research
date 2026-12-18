@@ -1,8 +1,8 @@
-# 1 · What survives when spaces are removed?
+# 1 · Can we recover missing spaces?
 
 [Русский](../ru/01-prediction.md) · [Project](../../README.md) · [Stage 31 code](../../experiments/31/)
 
-A **token** here is a unit between transcription boundaries. EVA is a notation for manuscript signs. A sequence such as `ch` may represent one unit of handwriting. Recovering a space establishes agreement with a transcriber. Whether that space divides words is a separate question.
+A **token** is a sequence between spaces in the transcription. We use EVA to represent the signs in Latin letters. For example, `ch` may stand for a single handwritten sign. Recovering a space establishes agreement with a transcriber. Whether that space divides words is a separate question.
 
 ## One step at a time
 

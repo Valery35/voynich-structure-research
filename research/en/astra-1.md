@@ -111,7 +111,7 @@ In IT, 180 of 195 lines beginning with pch- or pol- open a paragraph. The rule h
 
 **Where 71.96% comes from.** On seven sheets attributed to Hand 3, the Hand 2 model preferred the manuscript order 1,619 times and the swap 451 times. It gave equal scores 589 times. Awarding half a point for each tie gives (1,619 + 589 / 2) / 2,659 = 71.96%. Several swaps could come from one line, so the 2,659 comparisons are not independent observations.
 
-**A blind spot.** Line f80r.45 reads `shedy qokan chedy qotain`. Swapping qokan and qotain preserves every join because both words start with q and end with n. Distinguishing them requires evidence about their interiors. Equal scores tell us nothing about whether they mean the same thing.
+**When the two orders score equally.** Line f80r.45 reads `shedy qokan chedy qotain`. Swapping qokan and qotain preserves every join because both words start with q and end with n. Distinguishing them requires evidence about their interiors. Equal scores tell us nothing about whether they mean the same thing.
 
 [Correct choices, errors and ties](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/order.tsv) · [Control with 500 permutations](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/positions.tsv)
 
@@ -457,7 +457,7 @@ The identity of a possible patron and the existence of shared working tables rem
 
 ## The ASTRA principle and human factors
 
-**Working heuristic.** ASTRA adapts Hanlon’s razor to manuscript analysis. The familiar formulation concerns the attribution of malice. Our version addresses the risk of interpreting a persistent error as a deliberate complication of the notation.
+**How we use Hanlon’s razor.** Hanlon’s razor cautions against assuming malice. Before concluding that a scribe deliberately complicated a spelling, we check whether the scribe could have copied an error from an exemplar.
 
 **For equal predictive accuracy, we prefer the explanation requiring fewer assumptions.** Before adding an encoding rule, we test whether an ambiguous exemplar, differences in training or a copying error could produce the same effect.
 
@@ -499,7 +499,7 @@ The stem s occurs twice, first with two i signs and then with one. This can be c
 - **Attempted reading.** Searching 1,048,320 keys per transcription produced 3 matches in 972 test windows in ZL and 3 in 1,346 in IT. None had separate grades. The [trial key](../archive/S263.txt) produced no validated translation.
 - **Correcting our own error.** All 82 ZL pairs on f17v agreed because requiring a left neighbor excluded both counterexamples at line starts. Controlling for position removed the excess. [Stage 261 review](../archive/S261.txt)
 
-These experiments show how structure can survive loss and how a generator can produce similar patterns. Whether the manuscript had recoverable source text remains open. Its language, sign meanings and historical production method remain unidentified. The stages are related and test leaves were reused.
+Some patterns persisted after information was lost. A generator produced similar patterns without an underlying message. These features alone cannot identify the original language, the meanings of the signs or the method of writing. We tested several hypotheses on the same leaves, so those results are interdependent.
 
 ## Provenance and limits of attribution
 

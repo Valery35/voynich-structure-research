@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md) · [Research report](../research/en/astra-1.md) · [The Logic of the Manuscript](../research/en/logic.md)
 
-These texts use fictional characters, dialogue and modern analogies. They provide no evidence for the history or content of MS 408.
+We invented the characters and their conversations to imagine how a fifteenth-century book workshop might have operated. The research report documents the manuscript’s history.
 
 <!-- film -->
 

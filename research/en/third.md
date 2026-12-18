@@ -4,7 +4,7 @@
 
 **Third interim report · ASTRA v0.3.0 · 14 December 2026**
 
-On pages held out by folded sheet, knowing the composition of a line reduced the mean squared error for the following line by **5.10% in ZL and 5.05% in IT**. Both readings describe one manuscript. The targets were four proportions of transcription tokens. We recovered neither plaintext nor a key.
+We used the composition of one line to estimate the proportion of tokens with each of four features in the following line. On sheets excluded from training, the mean squared error fell by **5.10% in ZL and 5.05% in IT**. Both transcriptions describe the same manuscript. The source text and key remain unknown.
 
 ## Evidence and open questions
 

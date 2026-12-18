@@ -250,7 +250,7 @@ Each number links to a Russian archival record. Historical paths in text snapsho
 | [210](../archive/S210.txt) | Boundaries and continuations covary. Width gave no stable extra gain. |
 | [211](../archive/S211.txt) | Six-sign transfer results failed correction. |
 | [212](../archive/S212.txt) | Using preceding lines worsened predictions across the tested groups. |
-| [213](../archive/S213.txt) | Artificial lines yielded no robust residual effect after correction. |
+| [213](../archive/S213.txt) | After correction, we found no significant residual effect in the artificial lines. |
 | [214](../archive/S214.txt) | Training frequencies identified rare boundary decisions and continuations. |
 | [215](../archive/S215.txt) | There was no general excess of violations 2–8 signs apart. |
 | [216](../archive/S216.txt) | Local variant switches did not mark exceptions consistently across three hands. |

@@ -6,7 +6,7 @@
 
 ## Transfer across A and B
 
-Training corpora were balanced approximately by character count, sampling whole fragments. The comparisons use identical held-out positions for each target.
+We selected whole passages so that the training samples contained roughly equal numbers of characters. For each group we tested all models on the same positions.
 
 | Train → test | Next character correct | Boundary F1 |
 |---|---:|---:|

@@ -2,7 +2,7 @@
 
 [Русский](../ru/03-grilles.md) · [Project](../../README.md)
 
-A physical grille should predict locations on a second surface beyond what normal handwriting and layout predict. A periodic rule in a character stream is a different hypothesis. We tested the two separately.
+If a scribe used the same grille on both sides of a sheet, the openings on one side should predict their positions on the other. We checked whether this gave more matches than expected from handwriting and layout alone. We tested for periodic sign patterns separately.
 
 ## Quire 20
 
