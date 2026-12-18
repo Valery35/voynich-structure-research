@@ -3,7 +3,7 @@
 <a id="findings"></a>
 
 **ASTRA · Сводный научный отчет по этапам 1–432**  <br>
-[На сайте](https://astra-voynich.burblingblock8.chatgpt.site/report.ru) · [English · 1–421](../en/astra-1.md)
+[На сайте](https://astra-voynich.burblingblock8.chatgpt.site/report.ru) · [English · 1–432](../en/astra-1.md)
 
 [Введение](#intro) · [Условные обозначения](#terms) · [Как читать проценты](#stats) · [Материал и методы](#methods) · [Результаты](#results) · [Выводы](#conclusions) · [Источники](#sources)
 

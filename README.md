@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/index.html) · Beinecke MS 408
 
-[Russian research report through stage 432](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
+[Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
 
 What can we learn about a book before we can read its words? ASTRA proposes that several scribes compiled an illustrated working book for reference and training in the fifteenth century.
 
@@ -20,7 +20,7 @@ In a reference book, readers can find a property by its place in an entry. Scrib
 
 ### 02 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
 
-**What can we verify?** The evidence behind the reconstruction, from 25,864 recovered spaces to a simulation showing how three faulty tables can yield a consistent wrong answer. Includes sources, data and counterexamples. [GitHub](research/en/astra-1.md)
+**What can we verify?** Across Hands 2 and 3, word order scores 69–72% in a two-choice test. Only one legible label on f89v2 recurs in its running text. The report examines six possible numerical positions on f96r and tests proposed meanings against Avicenna. [GitHub](research/en/astra-1.md)
 
 ### 03 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 

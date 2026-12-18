@@ -1,24 +1,370 @@
-# ASTRA · Structural analysis of the Voynich manuscript
-
-[Русский](../ru/astra-1.md) · [Search stages 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.html) · [Verification](../../experiments/review/README.md) · [Authorship](../../AUTHORS.md) · [The Logic of the Manuscript](logic.md)
+# How the Voynich manuscript is organized
 
 <a id="findings"></a>
 
-## Findings through stage 421
+**ASTRA · Research report covering stages 1–432**
 
-**The ASTRA hypothesis.** The Voynich manuscript is a fifteenth-century working book. Several scribes compiled material from different sources using shared conventions. In our reconstruction, a drawing helps locate an object, a label identifies it and recurring parts of an entry reserve space for its attributes. Such a reference book could also have served to train its users.
+[Read on the website](https://astra-voynich.burblingblock8.chatgpt.site/report) · [Русский · 1–432](../ru/astra-1.md)
 
-**What we recovered.** After spaces were removed, a model located 25,864 of 29,166 transcription boundaries on held-out bifolios. For `ey` versus `edy`, knowing the preceding ending in the line improved probability estimates in all four tests between hands 2 and 3. Yet a rule that worked three times on f112v failed every time outside its bifolio.
+[Introduction](#intro) · [Notation](#terms) · [Reading the statistics](#stats) · [Materials and methods](#methods) · [Results](#results) · [Conclusions](#conclusions) · [Sources](#sources)
 
-**An error can survive validation.** In a simulation using Avicenna, we altered about a quarter of the signs in two ways. With independent slips, both samples yielded the same wrong pairing in 5 of 5,000 trials. With a fixed error in each copy of the table, that happened in 1,653 of 5,000 trials. [Code and data](../../experiments/275/README.md). The manuscript’s historical error rate is unknown.
+<a id="intro"></a>
 
-[Yale Library](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript) reports that the materials of MS 408 are consistent with those of fifteenth-century manuscripts. Fifteenth- and sixteenth-century sources provide historical comparisons. Resemblance to a later source does not date an entry. Dating the materials cannot establish what the text says.
+## 1. Introduction
 
-**Local patterns recur in transcriptions of MS 408.** They help predict some signs and boundaries, locate similar passages on different folios and identify conditions under which similarities disappear. No reading of numbers, plant properties or recipes has been established.
+On the back of folio 89, a short label appears beneath a plant drawing. The scribe repeats it as the second word of the text below that row of drawings. Could such repetitions tell us which illustration each paragraph describes? If several plants share a common description format, could we locate the fields for their properties and quantities?
 
-[Reproduce the analysis](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/review) · [Check the loci](../../experiments/review/loci.tsv) · [Stages 1–264](stages.md) · [Stages 265–283](265-283.md) · [Index 284–421](../../experiments/review/stages.tsv)
+**ASTRA proposes that several scribes compiled an illustrated working book.** A drawing helped readers find an object, a label identified it, and recurring parts of an entry let them compare its properties with those of other objects. The book might also have served as a teaching aid. To test this interpretation, we asked which features persisted across pages and scribal hands.
 
-Stage numbers record the course of the project. We repeatedly selected and revised rules on the same material. These studies do not constitute independent confirmations. The index marks excerpts from working notes without published calculations.
+We began with questions for which we knew the answers. We removed spaces, swapped adjacent words and masked individual signs, then measured how often we could recover the original transcription. Next we examined questions without an answer key. We looked for links between labels and paragraphs, tested a proposed numerical scale and compared the order of descriptions with a medical reference work by Avicenna.
+
+**Main finding.** Knowing how one scribe wrote helps predict some choices by another. This is most evident in the order of adjacent words and the way paragraphs begin. The patterns have yet to yield reliable readings of properties or numerical values.
+
+<a id="terms"></a>
+
+## 2. Notation and terminology
+
+**How to read `f89v2.5 — sheol`.** Turn to the second panel on the back of folio 89. Position 5 in the transcription is a label beneath a drawing. The Latin letters on the right represent written signs. Their pronunciation is unknown.
+
+| Notation | Meaning in this report |
+|---|---|
+| MS 408 | Shelfmark of the manuscript at Yale University’s Beinecke Library |
+| f116, f116r, f116v | Folio 116, its front (recto) and its back (verso). A folio is a leaf with two sides |
+| f80r.45 | Line 45 on the front of folio 80. For a label, the number after the dot identifies its position in the transcription |
+| EVA | European Voynich Alphabet, a way to represent the signs in Latin letters. Two letters such as ch can represent a single manuscript sign |
+| IT, ZL | Two transcriptions of the same manuscript. IT is Takeshi Takahashi’s reading. ZL is the reading by René Zandbergen and Gabriel Landini |
+| Word, stem, ending | A word is a group of signs between transcribed spaces. We separate stems and endings to compare similar forms. Their grammatical functions are unknown |
+| pch-, -ain, q…n | A word beginning, an ending and a form with known outer signs. The ellipsis stands for a variable sequence |
+| Hands 1–5 | Groups of pages attributed on handwriting evidence to five proposed scribes |
+| Currier A and B | Two text groups with different sign frequencies and combinations. The code 2B combines the hand number with the text group |
+| Bifolium, quire | One folded sheet of parchment makes two leaves, a bifolium. Nested sheets form a quire. T1–T6 are ASTRA’s codes for the bifolia of Quire 20 |
+| I, II, III, IV | Provisional levels assigned by the researchers. We have no independent evidence that the manuscript uses Roman numerals |
+
+### Reading a transcription
+
+**IVTFF** stands for Intermediate Voynich Transliteration File Format. EVA specifies how to represent signs. IVTFF stores those readings alongside their location and layout. The following IT excerpt shows a label and the first four words of the paragraph below the drawings.
+
+```text
+<f89v2.5,@Lf>     sheol
+<f89v2.7,@P0>     <%>kosar.sheol.s.aiin
+```
+
+- **f116r** refers to the entire front of folio 116. No line number is specified.
+- **f89v2.7** is position 7 on the second panel of the verso of folio 89. The numbering includes labels, so the first line of running text here is numbered 7.
+- **Lf** identifies a label and **P0** a line of paragraph text in this example. The marker `<%>` indicates a paragraph opening. Transcribers supplied the markup.
+- A dot within the text marks a clear space and a comma an uncertain one. IT reads `s.aiin` and ZL reads `s,aiin`. Both agree on `kosar.sheol`, so the later disagreement leaves the label match intact.
+- **M5** and **T1** identify sheets in ASTRA. For example, f80r belongs to M5 in Quire 13 and f103v to T1 in Quire 20. These codes let us exclude every side of a sheet from training together.
+
+<a id="stats"></a>
+
+### Reading the statistics
+
+**Precision** is the fraction of proposed matches that are correct. **Recall** is the fraction of known cases found. A rule that finds 180 genuine beginnings and flags 15 additional lines has precision 180 / 195. With 652 known beginnings, its recall is 180 / 652. **F1** is their harmonic mean. A low value for either measure brings it down.
+
+A **randomized control** repeats a calculation after shuffling the data. The fraction of permutations giving a result at least as strong as the observed one estimates the p-value. It does not give the probability that a hypothesis is true. **Loss in bits** increases when a model assigns less probability to the outcome that actually occurs. On the same examples, lower loss is better.
+
+<a id="methods"></a>
+
+## 3. Materials and methods
+
+### 3.1. Separating shared conventions from local patterns
+
+We used [manuscript images](https://collections.library.yale.edu/catalog/2002046), the [IT 2a](https://www.voynich.nu/data/IT2a-n.txt) and [ZL 3b](https://www.voynich.nu/data/ZL3b-n.txt) transcriptions and [hand attributions](https://www.voynich.nu/writing.html#davis). Each question required a different sample. Boundary tests needed continuous text, paragraph comparisons needed consistent markup, and matches to illustrations required legible labels.
+
+For prediction tests we separated the data used to estimate frequencies from the test material. Both leaves of a sheet, including their reverse sides, stayed together. For tests across hands we estimated frequencies from a different scribe. Individual case studies report the relevant positions, including disagreements between IT and ZL. Agreement means two readers transcribed the same artifact alike.
+
+### 3.2. Recovering spaces and word order
+
+1. **Spaces.** We removed separators. At each position one model estimated the likelihood of a boundary from preceding signs and a second model used following signs. We compared the recovered spaces with the transcription, counting extra spaces, missing spaces and entire passages with no boundary errors.
+2. **Paragraphs.** In 652 paragraphs with matching boundaries we flagged lines whose first word began with pch- or pol-. How often did a flagged line open a paragraph? How many of all paragraph openings did this find?
+3. **Order.** We divided continuous runs in long lines into groups of eight words. We swapped positions 2 and 3, 4 and 5, and 6 and 7 in separate trials, excluding identical words. For each arrangement we examined the three affected joins. From another hand we counted how often each final sign occurred next to the following initial sign. We added 0.5 to each count so an unseen pair would not bring the score to zero. We multiplied the three values and selected the higher scoring order.
+4. **Control.** For each of the eight positions we shuffled words between groups from the same hand and sheet. This preserved word frequencies by position while disrupting adjacency. We repeated the procedure 500 times. This tests the contribution of neighboring words. Grammar, thematic repetition and copying habits could all contribute.
+
+### 3.3. Testing what repetitions might mean
+
+**Illustrations and entries.** We compared each legible label with whole words in running text on the same panel. Matches requiring an omitted sign counted separately. Across sections we looked for sets of at least three shared forms and compared their number with the count after shuffling words.
+
+**Numbers and properties.** We assigned provisional levels by counting i signs before n, then checked whether readings survived a change of transcription. For an external comparison we used Book II of Avicenna’s *Canon of Medicine*. First we tested whether frequency and position would reveal known headings. Next we tested eight ways to map two pairs of manuscript forms to four medicinal qualities. Success required improved predictions of a masked degree on another sheet.
+
+**Copying errors.** A separate experiment started with known pairs of qualities in 299 entries from Avicenna. We simulated three copies of a table. In one scenario individual signs changed independently. In the other each copy retained its own systematic error. We inferred opposite pairs separately in samples of 161 and 138 entries, selecting the pairing with the lowest frequency-adjusted co-occurrence. We counted how often both samples produced the same incorrect scheme.
+
+<a id="results"></a>
+
+## 4. Results
+
+### 4.1. Missing spaces and paragraph openings
+
+The model recovered **25,864 of 29,166 spaces (88.7%)**. It missed 3,302 boundaries and inserted 2,648 extra spaces. Of the spaces it supplied, 90.7% matched the transcription. Among passages at least 20 signs long, only **29.1%** had every boundary correct. Errors can accumulate even when individual predictions are accurate.
+
+In IT, 180 of 195 lines beginning with pch- or pol- open a paragraph. The rule has 92.3% precision and finds 180 of 652 openings, or 27.6%. The other 472 paragraphs begin differently. In ZL, 159 of 173 flagged lines open paragraphs.
+
+[Boundary experiment](https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md) · [Openings by hand](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/control.tsv)
+
+### 4.2. Word order across hands
+
+| Training → test hand | IT | ZL | Mean after shuffling, IT / ZL |
+|---|---:|---:|---:|
+| Hand 2 → 3 | 71.96% | 70.84% | 50.86 / 50.65% |
+| Hand 3 → 2 | 71.13% | 69.32% | 50.79 / 50.75% |
+| Hand 1 → 3 | 69.07% | 65.49% | 50.61 / 50.37% |
+| Hand 3 → 1 | 63.01% | 59.60% | 50.65 / 50.73% |
+
+**Where 71.96% comes from.** On seven sheets attributed to Hand 3, the Hand 2 model preferred the manuscript order 1,619 times and the swap 451 times. It gave equal scores 589 times. Awarding half a point for each tie gives (1,619 + 589 / 2) / 2,659 = 71.96%. Several swaps could come from one line, so the 2,659 comparisons are not independent observations.
+
+**A blind spot.** Line f80r.45 reads `shedy qokan chedy qotain`. Swapping qokan and qotain preserves every join because both words start with q and end with n. Distinguishing them requires evidence about their interiors. Equal scores tell us nothing about whether they mean the same thing.
+
+[Correct choices, errors and ties](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/order.tsv) · [Control with 500 permutations](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/positions.tsv)
+
+### 4.3. Linking a drawing to the text
+
+We checked 16 label positions against 12 lines in three paragraphs on f89v2. IT has 15 fully legible labels and ZL has 14. Both transcriptions yield the same single exact match.
+
+| Label position | Running text | Result |
+|---|---|---|
+| 5, sheol | Line 7, kosar sheol … | Exact match at the second word |
+| 6, chokam | Line 10, … daiin chkam | One o is missing in the text |
+
+We can identify the repeated label. This occurrence alone cannot tell us whether sheol names a plant, part of it or a product derived from it.
+
+A wider search across 58 label series and 652 paragraphs found **10 matching sets across hands**. Shuffling words yielded an average of 11.95. Sets of this size give us no reliable way to assign recipes to drawings.
+
+[Yale image](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg) · [All 16 positions](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/432/panel_check.tsv) · [Shuffled comparison](https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/280-tests.tsv)
+
+### 4.4. A plant entry and its proposed numbers
+
+The plant on f96r has a drooping tip. Line 5 contains `daiin chodaiin`. Removing the shared ending aiin leaves the stems d and chod. The proposed scale assigns I to an, II to ain, III to aiin and IV to aiiin. This gives a tentative reading of “property D, degree III” and “property CHOD, degree III.” Splitting the second word as cho plus daiin allows a different interpretation, a qualified repetition of the first form.
+
+| Line on f96r | IT | ZL | Proposed degrees IT / ZL |
+|---|---|---|---|
+| 3 | toaiin | toaiin | III / III |
+| 5 | daiin | daiin | III / III |
+| 5 | chodaiin | chodaiin | III / III |
+| 8 | daiin | daiin | III / III |
+| 11 | aiin | aiin | III / III |
+| 12 | cheodain | cheodaiin | II / III |
+
+The five agreements show that both transcribers recorded the same endings there. The last line shows what one disputed stroke can change. Even unanimous readings would still require an external check on III, such as an independently established count of the objects described.
+
+[Drawing and line comparison on f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [30 illustrated entries](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)
+
+### 4.5. Comparison with Avicenna
+
+After we removed the drug names, the heading “Essence” stood out in initial position in 594 of 789 entries of the *Canon*. “Nature” opened the second segment in 212 of 729 entries with a continuation. Randomizing internal segments gave a mean of 70.5. Position can recover headings in a known reference book.
+
+In the manuscript the most frequent second-line openings differ across Hands 1, 2 and 3, respectively dsh-, ytc- and ych-. The comparison has a limitation. A physical line break may fall within a single topic.
+
+Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether al/ar and ch/sh might represent heat, cold, dryness and moisture. Approximately 94% of 2,000 random permutations matched or exceeded the observed fit. On held-out sheets the average loss rose from 1.132 to 1.237 bits per example. The proposed meanings made degree predictions worse.
+
+[Four qualities](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/421) · [Order of headings](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/order.tsv)
+
+### 4.6. How a copying error recurs
+
+With similar overall rates of alteration, about a quarter of the signs, the two samples yielded the same incorrect scheme in **5 of 5,000 trials** with independent slips and **1,653 of 5,000** with persistent errors in the copies. These rates are 0.10% and 33.06%, respectively.
+
+An error in a shared exemplar can survive a check across two groups of records. This is why the origins of the copies matter. The experiment does not establish that the Voynich scribes used such tables. The error rate in the manuscript remains unknown.
+
+[Simulation code, inputs and assumptions](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/275)
+
+<a id="conclusions"></a>
+
+## 5. Conclusions
+
+### Established patterns
+
+1. **Scribes share local sign conventions.** A model trained on one hand recognizes another hand’s word order more often than in shuffled material. This finding alone cannot identify the language or distinguish encryption from rule-based generation.
+2. **The first word helps locate some entry openings.** This offers a way to find comparable paragraphs. Most openings require other evidence. A line ending alone does not establish an entry boundary.
+3. **There is a specific link between a label and running text.** On f89v2, sheol recurs. Across the manuscript, shared sets of forms have yet to connect recipes reliably to illustrations.
+
+### Working hypotheses and limitations
+
+4. **The numerical hypothesis yields testable readings.** Levels I–IV remain provisional. On f96r we can pinpoint the ending that changes the reading. The comparison with Avicenna did not identify properties or degrees.
+5. **The reference-book interpretation remains ASTRA’s working hypothesis.** We can reconstruct parts of the written structure and index parallel passages. These data do not establish the book’s purpose, how the scribes learned, what individual words mean or why hands differ.
+
+### Checking the results
+
+[Tables for stages 422–432](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432) · [Earlier data and code](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/review) · [Sources](#sources)
+
+Stage numbers record the sequence of the research. We used some of the same leaves to develop and refine several hypotheses. Revisiting a selected example does not count as independent confirmation.
+
+## Appendices
+
+<details>
+<summary>A. Folio studies, comparisons across hands and worked examples</summary>
+
+<a id="result-1"></a>
+
+### A.1. How scribes divided the text into entries
+
+IT and ZL agree on the boundaries of 652 complete paragraphs. We compared the first word of each opening line with the first words of subsequent lines.
+
+| Hand | Paragraphs | IT openings with pch- or pol- | Internal lines with the same feature |
+|---|---:|---:|---:|
+| 1 | 206 | 34 | 0 |
+| 2 | 138 | 50 | 14 |
+| 3 | 267 | 91 | 1 |
+| 4 | 25 | 0 | 0 |
+| 5 | 16 | 5 | 0 |
+| Total | 652 | 180 | 15 |
+
+The rule finds 180 of 652 beginnings (27.6%) with 92.3% precision in IT. In ZL, 159 of 173 flagged lines begin paragraphs. Hand 2 accounts for 14 of the 15 exceptions in IT. The rule flags no lines in Hand 4.
+
+The initial p alone is also informative. Of the other lines starting with p in IT, 115 out of 129 begin paragraphs. We have little reason to translate pch- and pol- as two different headings.
+
+### Where does an entry end?
+
+All 16 eligible IT lines ending in a separate lol continue into another line of the same paragraph. In the IT sample, qokam occurs at line end in 21 of 25 instances. The right margin alone cannot tell us where to close an entry.
+
+Of 66 stars on four pages, only one is distinctly smaller. The center color changes in 60 of 61 recorded transitions. The colors clearly alternate. The proposed distinction between main entries and subentries by star size lacks support.
+
+**A local rule.** On f112v, lines 15, 20 and 27 open with pcho and contain olkeedy. Outside that sheet there were no matches among 30 such openings in ZL or 34 in IT. A convincing pattern can be confined to a single page.
+
+[Stage 340](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/340/report.md) · [Stages 428, 429 and 432](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432)
+
+<a id="result-2"></a>
+
+### A.2. What one hand can predict about another
+
+**Spaces.** Using signs on both sides of each position on held-out sheets, the model missed 3,302 transcribed boundaries and added 2,648 extra ones. Precision was 90.7% and recall 88.7%. The transcriber’s judgment serves as the reference.
+
+**Order.** We compared the order in long lines with an adjacent swap. The model knew only the frequencies of joins between final and initial signs in a different hand. Test sheets were excluded from training. Ties earned half a point.
+
+| Training → test hand | IT | ZL | Mean after shuffling, IT / ZL |
+|---|---:|---:|---:|
+| Hand 2 → 3 | 71.96% | 70.84% | 50.86 / 50.65% |
+| Hand 3 → 2 | 71.13% | 69.32% | 50.79 / 50.75% |
+| Hand 1 → 3 | 69.07% | 65.49% | 50.61 / 50.37% |
+| Hand 3 → 1 | 63.01% | 59.60% | 50.65 / 50.73% |
+
+Line f80r.45 reads `shedy qokan chedy qotain` and f103v.25 reads `olkeeey qokan oteedy qotain`. The model prefers the recorded order over swapping the two middle words. Swapping qokan and qotain leaves the score unchanged because both start with q and end with n.
+
+A limited prediction is also possible when the only candidates are or, okar and otar. Before aiin, or is more frequent. Before a word starting with q, a longer form is favored. This predicts length correctly in 70 of 77 selected IT cases and 43 of 44 ZL cases. The rule abstains elsewhere. We selected it on the same material (stages 423–424).
+
+### How much do neighboring signs reveal?
+
+Given the location of one masked compound sign, its two neighbors recovered 67.85% of signs in IT and 68.99% in ZL. On the high-confidence subset, roughly one position in six, accuracy reached 98.67% and 98.90%. Removing predictable signs revealed no excess of long matches over the randomized control.
+
+With word boundaries known and each sign assigned a fixed code, **21 codes are necessary and sufficient** to distinguish 7,568 spellings. For each of the 210 pairs among 21 selected units, two spellings differ only by that pair in one position. Merging any two of these units loses a distinction. This bound applies to the chosen representation. The size of the original alphabet remains unknown.
+
+[Boundary experiment](https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md) · [Stages 422–426](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432) · [Distinguishing pairs](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/426/witness.tsv)
+
+<a id="result-3"></a>
+
+### A.3. Reconstructing a plant entry
+
+**f96r · recto of folio 96 · Hand 1 · 13 lines**
+
+<img src="../../experiments/378/f96r.jpg" alt="Plant with a drooping tip on f96r" style="float:right;width:34%;margin:0 0 8px 18px">
+
+A drooping tip, eight green rosettes and swellings on underground axes help locate the drawing. The roots resemble a peony’s and the leaves a lupin’s. Neither candidate explains the whole drawing.
+
+The entry begins with tor. Line 1 contains `cpheol cpheor`. We chose the rare cpheor as a search term. It also occurs in the label at f88v.3 and in running text at f105v.16. The plant’s name remains unknown.
+
+Line 5 contains `daiin chodaiin`. Separating d and chod from the common ending aiin suggests two properties of the same degree. Splitting the second form into cho and daiin allows it to qualify the first. Even the number of fields depends on where we draw the boundary.
+
+<div style="clear:both"></div>
+
+### All six proposed numerical positions
+
+The trial scale maps an to I, ain to II, aiin to III and aiiin to IV. The Roman numerals express our interpretation. The original counting system remains unknown.
+
+| Line | IT | ZL | Proposed degrees IT / ZL |
+|---|---|---|---|
+| 3 | toaiin | toaiin | III / III |
+| 5 | daiin | daiin | III / III |
+| 5 | chodaiin | chodaiin | III / III |
+| 8 | daiin | daiin | III / III |
+| 11 | aiin | aiin | III / III |
+| 12 | cheodain | cheodaiin | II / III |
+
+One stroke changes the last reading. Agreement in the first five positions supports the transcription. This leaf offers no independent measure to establish III.
+
+Two pairs lead to folio 100. In line 5, qokeol okol matches f100v.17. In line 6, chol cholody matches f100r.26. These are exact locations for comparison.
+
+[Entry and image credit · Yale MS 408, image 1006244](https://github.com/Valery35/voynich-structure-research/blob/main/research/en/logic.md) · [30 illustrated entries](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)
+
+<a id="result-4"></a>
+
+### A.4. How labels relate to running text
+
+On the second panel of the verso of folio 89, we compared all 16 label positions with 12 lines in three paragraphs. IT has 15 fully readable labels and ZL has 14. Only one label recurs in full in both readings.
+
+| Label position | Running text | Result |
+|---|---|---|
+| 5, sheol | Line 7, kosar sheol … | Exact match at the second word |
+| 6, chokam | Line 10, … daiin chkam | One o is missing in the text |
+
+The recurrence of sheol was already known. Stage 432 established that it is the only exact match among the legible labels on the panel. Linking chokam with chkam requires allowing a difference. The word kosar occurs once in the running text examined, too little to justify the translation “essence.”
+
+### What recurs across hands?
+
+In Hand 2, okaiin ends f75r.45 and the next line begins qokey qokedy sheol. In Hand 3, okaiin appears at f106r.5, followed in line 7 by ychedy qokam sheol. Their order agrees. In the illustrated section, okaiin and sheol label separate drawings at f88v.14 and f89v2.5. The proposed sequence “raw material → product” needs further evidence, such as a recognizable depiction of processing.
+
+### Testing a proposed system of references
+
+Of 30 selected label forms, 28 occur in Quire 20. Common words can recur across sections without linking individual entries. We therefore looked for sets of at least three shared forms between 58 label series and 652 paragraphs.
+
+There were **10 cross-hand links against a shuffled mean of 11.95**. In the 248 paragraphs of Quire 20 we found no exact recurrences of the 18 single-word vessel labels. The catalog helps locate parallels. These rules do not yet justify assigning ingredients to recipes.
+
+[Catalog](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/catalog.tsv) · [Set comparison](https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/280-tests.tsv) · [Stages 430–432](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432)
+
+<a id="result-5"></a>
+
+### A.5. Numbers and qualities in comparison with Avicenna
+
+Book II of the *Canon of Medicine* provides known headings and degrees. Can word order alone reveal the structure of a working reference book?
+
+After removing drug names from 789 nonempty entries, we found “Essence” in first position 594 times. “Nature” opened the second segment in 212 of 729 entries with further text, against a shuffled mean of 70.5. In all 298 entries where the two internal headings under study each occurred once, “Nature” preceded “Properties” or “Actions.”
+
+Paragraph openings also stand out in the Voynich manuscript. But Hands 1, 2 and 3 have different leading prefixes on the second line, dsh-, ytc- and ych-. Physical lines can divide a topic anywhere. We cannot assign the meaning “Nature” to these three forms.
+
+### Four qualities
+
+We compared 121 manuscript passages with 88 formulas in Avicenna that explicitly state two degrees. We tried eight mappings of al/ar and ch/sh to heat, cold, dryness and moisture. Across 2,000 shuffles within hand and sheet groups, the fit was unexceptional (p = 0.936). On held-out sheets, loss rose from 1.132 to 1.237 bits per example. A lower value would have indicated improvement.
+
+### Why four similar forms do not establish a table
+
+Hand 2 uses yshedy, dshedy and dchedy on f75r. The missing ychedy appears in Hand 3 on f106r. Completing the quartet requires pooling entries. We cannot infer that all four forms describe a single object.
+
+From f77r.16 to f107v.35 the outer words change from chedy … shedy to shedy … chedy. Both centers read qokaiin. At f80r.29 the first order occurs with qokain. This is a counterexample to a simple rule tying the stroke count to outer word order.
+
+[Comparison with Avicenna](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/421) · [Stages 427 and 429–431](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432)
+
+<a id="result-6"></a>
+
+### A.6. What we can infer about scribal practice
+
+**The previous choice helps estimate the next one.** To predict ey or edy, we first used the stem alone, then included the previous ending from the same family on the line. We excluded all sheets of the test hand from training.
+
+| Training → test hand | Correct with stem only | With previous choice |
+|---|---:|---:|
+| 2 → 3, ZL | 1,478 of 2,734 | 1,608 |
+| 2 → 3, IT | 1,624 of 3,017 | 1,680 |
+| 3 → 2, ZL | 1,945 of 3,054 | 1,832 |
+| 3 → 2, IT | 2,137 of 3,343 | 2,037 |
+
+Probability estimates improved in both directions. At a 50% decision threshold, correct choices increased only from Hand 2 to Hand 3. Both scribal habit and repetition within an entry could explain the dependence.
+
+### Can a check confirm a faulty table?
+
+In a simulation based on Avicenna, three scribes received copies of a table. Both scenarios altered about a quarter of the signs. We measured how often the same erroneous scheme emerged in two parts of the sample.
+
+| Source of variation | Same erroneous scheme in both samples |
+|---|---|
+| Independent slips | 5 of 5,000 trials (0.10%) |
+| Persistent error within each copy | 1,653 of 5,000 trials (33.06%) |
+
+A faulty instruction can produce a stable pattern. Independence depends on the origins of the exemplars. Two scribes could have worked from related copies. **The manuscript’s actual error rate is unknown.** The simulated 25% cannot be assigned to historical scribes.
+
+Proposed grille openings failed to predict consistent positions on the reverse of a sheet. Some patterns also appeared in generated text carrying no message. The tests leave open whether the scribes used a common cipher.
+
+[Copying simulation](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/275) · [Ending prediction](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/memory.py) · [Generative models](https://github.com/Valery35/voynich-structure-research/blob/main/research/en/04-generation.md)
+
+</details>
+
+<details>
+<summary>B. Earlier research, provenance and limitations</summary>
+
+## Detailed checks and sources for stages 1–421
 
 ### Predictive results
 
@@ -181,6 +527,8 @@ The number 600 matches. The currencies differ, as do the objects of the two acco
 The original comparison on f17v excluded two tokens by construction. The revised analysis reports the selection criterion and its effect on the result.
 
 **ASTRA aims to reconstruct the document’s information structure and production process within the limits of the surviving evidence.** The next test is to predict in advance where a field appears in new material, what values it permits and when the model will fail.
+
+</details>
 
 <a id="sources"></a>
 
