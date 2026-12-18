@@ -4,6 +4,7 @@
 
 <a id="findings"></a>
 
+
 <a id="intro"></a>
 
 ## Introduction
@@ -13,6 +14,17 @@ We studied how scribes divided the text into entries and connected them to drawi
 **Main finding.** Text by one scribe helps predict the order in which another scribe wrote two adjacent words. Across Hands 2 and 3, the model scored 69–72% of the available points. After shuffling, the score was close to 51%.
 
 On individual folios we can link a label to a particular line. A book-wide system of references has yet to emerge. The language, word meanings and proposed numerical scale remain unresolved.
+
+<a id="results503"></a>
+
+## What goes between shey and chedy?
+
+On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
+
+We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Montréal). When we preserve adjacent pair counts on each B page and shuffle right neighbours for a given middle word, 500 trials yield an average of 11.42 frequent triples. The manuscript has 12. The count alone cannot establish that the scribes followed a shared instruction.
+
+[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
+
 
 ### Contents
 
@@ -29,6 +41,7 @@ On individual folios we can link a label to a particular line. A book-wide syste
 [Notation](#terms) · [Materials and methods](#methods) · [Statistics](#stats)
 
 <a id="terms"></a>
+
 
 ## Notation and terminology
 
@@ -182,6 +195,10 @@ Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether a
 
 ## Calendar and zodiac
 
+### The month names are unencrypted later additions
+
+The names in the centres of the diagrams include mars and may, written in the Latin alphabet. [René Zandbergen](https://www.voynich.nu/writing.html#zodiac) attributes them to a later hand on palaeographic grounds. The writer and the date remain unknown. The French features of these words tell us about the annotations. The language of the main text remains unidentified.
+
 Twelve zodiac diagrams preserve ten month names. Aries has two April inscriptions and Taurus has two May inscriptions. January and February are missing from the surviving sequence. The contents of the lost folio 74 are unknown.
 
 Two fifteenth-century calendars in French provide the comparison. The Walters Art Museum holds both the [Hours of the Use of Amiens, W.262](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W262_tei.xml), folios 3r–12r, and the [Book of Hours W.269](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W269_tei.xml), folios 6r–15r. Select a folio number or a French word to inspect the scan.
@@ -204,6 +221,14 @@ The Voynich readings follow [René Zandbergen’s table](https://www.voynich.nu/
 **October.** The reading octe[m]bre on f72v1 has a full counterpart in W.262, folio 10r, octembre. W.269, folio 13r, reads octobre. The first example supports the expansion. The [Trésor de la langue française](https://www.cnrtl.fr/etymologie/octobre) records octembre from the thirteenth to the fifteenth century.
 
 **June and August.** The outer scale of a [fourteenth-century French astrolabe](https://brunelleschi.imss.fi.it/galileopalazzostrozzi/object/AnonymousFrenchGearedAstrolabeZoom.html) reads jong, a [parallel noted in 2012](https://voynichanalysis.wordpress.com/2012/03/25/about-month-names/). W.269 reads juing. The Anglo-Norman Dictionary gives [joing and jung](https://anglo-norman.net/entry/juin_1) as well as [augst](https://anglo-norman.net/entry/august). Related forms thus circulated beyond continental France. Both calendars read avril, leaving the two Voynich occurrences of aberil without an exact match here.
+
+### Which month goes with each sign?
+
+In two books of hours from Bruges, [W.196](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W196_tei.xml) and [W.197](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W197_tei.xml), the Walters catalogue assigns Pisces to February, Aries to March and Taurus to April. The Voynich annotations give March, April and May respectively. The one-month difference holds through Sagittarius. The ten signs form a single sequence. We counted the paired diagrams for Aries and Taurus once per sign.
+
+### Baths, recipes and timing in medieval medicine
+
+In Aldobrandino of Siena’s Régime du corps, the [chapter on cupping](https://archive.org/details/b24866854/page/n126/mode/1up) specifies who should bathe beforehand and recommends cupping at the full moon. The same work includes [a recipe with ingredient proportions](https://archive.org/details/b24866854/page/n147/mode/1up) and [a seasonal calendar based on zodiac signs](https://archive.org/details/b24866854/page/n148/mode/1up). The links refer to the 1911 edition. In [Wellcome MS.626](https://wellcomecollection.org/works/s3rkhn4x), produced in French Flanders or Picardy around 1470, recipes follow an illustrated guide to medicinal substances. Readers added recipes in blank spaces. Both works offer historical parallels for the combination of subjects in the Voynich manuscript. Links between individual illustrations and prescriptions remain unverified.
 
 <a id="mons-tournai"></a>
 

@@ -10,6 +10,10 @@
 
 Как узнать, что две записи относятся к одному растению? Мы ищем повторяющиеся подписи, сравниваем порядок сведений и проверяем, что сохраняется при смене почерка.
 
+**[ASTRA 1.1 · Что меняется между shey и chedy](https://astra-voynich.burblingblock8.chatgpt.site/503.ru.html)**
+
+На f75r.22 писец дважды написал `shey … chedy`. В первом случае между этими словами стоит `qokain`, во втором — `kar`. У двух писцов нашлось восемь таких конструкций. В шести середину занимает одна из четырех близких форм. За основу мы взяли [генератор Александра Бушара](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Монреаль).
+
 **[ASTRA-500 · Как окончание слова связано с началом следующего](https://astra-voynich.burblingblock8.chatgpt.site/500.ru.html)**
 
 Мы проверили две версии генератора Алекса Бушара на 260 искусственных текстах. В группе B разница между окончаниями n и l достигает 40,9 процентного пункта. В 30 текстах шестой версии максимум составил 3,9 пункта. [Отчет и данные на GitHub](experiments/500/README.ru.md)
@@ -40,7 +44,7 @@
 
 **Короткометражная комедия · 78 секунд** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.0.9](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.9) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
+[ASTRA 1.1.0](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.1.0) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
 
 ### Независимая проверка
 

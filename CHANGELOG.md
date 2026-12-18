@@ -1,5 +1,9 @@
 # Change log · История версий
 
+## 1.1.0 · 2026-12-18
+
+[Word sequences, calendar annotations and tests of Alexandre Bouchard’s generator](experiments/501-503/README.md) · [Сочетания слов, календарные приписки и проверка генератора Александра Бушара](experiments/501-503/README.ru.md)
+
 ## 1.0.9 · 2026-12-18
 
 How the ASTRA hypothesis changed / Как менялась гипотеза ASTRA. [1.0.8 DOI](https://doi.org/10.5281/zenodo.25387190)

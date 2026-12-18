@@ -18,6 +18,23 @@ We examined which parts of an entry recur across scribal hands and whether these
 
 <a id="ideas467"></a>
 
+<a id="fields503"></a>
+
+## What goes between shey and chedy?
+
+A scribe compiling separate notes into a reference book might keep the order of information while changing individual words. One line gives us a test case.
+
+On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
+
+None of the ten `chey … chedy` sequences contains one of the four `okain` forms. We can locate a variable position. Whether it holds a name, property or quantity remains open. Preserving common word pairs on each page also produces similar repetition.
+
+Ten months are named in Latin script on the zodiac diagrams. `mars` means March and `may` means May. April and May each appear twice. René Zandbergen attributes the labels to a later hand. The spellings point to a French tradition. Their precise dialect, place and date remain uncertain. They do not identify the language of the main text.
+
+[Calendar table and scans](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) · [Zandbergen’s readings](https://www.voynich.nu/writing.html#zodiac)
+
+[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
+
+
 ## How the ASTRA hypothesis changed
 
 ### Did the book have a single exemplar?
