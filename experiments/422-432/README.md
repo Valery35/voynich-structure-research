@@ -6,7 +6,7 @@
 
 ## 422 · Что можно восстановить по стыкам слов
 
-[order.tsv](422/order.tsv) · [point.tsv](422/point.tsv)
+[positions.tsv](422/positions.tsv) · [order.tsv](422/order.tsv) · [point.tsv](422/point.tsv)
 
 ## 423 · Что можно прочитать между первым и последним знаками
 
