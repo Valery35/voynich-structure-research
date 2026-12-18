@@ -189,7 +189,7 @@ In the manuscript the most frequent second-line openings differ across Hands 1, 
 
 Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether al/ar and ch/sh might represent heat, cold, dryness and moisture. Approximately 94% of 2,000 random permutations matched or exceeded the observed fit. On held-out sheets the average loss rose from 1.132 to 1.237 bits per example. The proposed meanings made degree predictions worse.
 
-[Four qualities](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/421) · [Order of headings](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/order.tsv)
+[Compare mappings in the interactive table](https://astra-voynich.burblingblock8.chatgpt.site/421.html) · [Four qualities](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/421) · [Order of headings](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/order.tsv)
 
 <a id="calendar"></a>
 
@@ -311,6 +311,32 @@ An error in a shared exemplar can survive a check across two groups of records. 
 
 [How the ASTRA hypothesis changed](logic.md#ideas467)
 
+## Tests of individual hypotheses
+
+<a id="hands"></a>
+
+**[Five hands](appendix.md#hands)** · Comparison of five hands found no scribe who consistently set the pattern for the others.
+
+<a id="copies"></a>
+
+**[Related copies](appendix.md#copies)** · Similarities between entries do not establish who copied whom.
+
+<a id="errors"></a>
+
+**[Table errors](appendix.md#errors)** · In the simulation, a single error in a shared table recurred across many entries.
+
+<a id="trial"></a>
+
+**[Testing a key](appendix.md#trial)** · Testing candidate keys yielded matches but no verified reading.
+
+<a id="selection"></a>
+
+**[Pair selection](appendix.md#selection)** · On f17v, including line starts changed the match count from 82 out of 82 to 82 out of 107.
+
+<a id="canon"></a>
+
+**[Sampling the Canon](appendix.md#canon)** · The two samples from Avicenna’s Canon used different rules for selecting formulas.
+
 <a id="conclusions"></a>
 
 ## Conclusions
@@ -338,3 +364,7 @@ An error in a shared exemplar can survive a check across two groups of records. 
 - [Montemurro and Zanette](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344) study word distribution, [Sterneck, Polish and Bowern](https://arxiv.org/abs/2107.02858) compare page clusters and [Timm](https://arxiv.org/abs/1407.6639) examines copying of similar forms.
 
 [Tables and calculations](../../experiments/422-432/) · [Detailed tests and provenance](appendix.md) · [Project archive](stages.md)
+
+---
+
+Fictional illustration · [Chapter III. On version control](../../stories/startup.md#ch3)

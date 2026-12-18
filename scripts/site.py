@@ -101,6 +101,7 @@ for ru in [False,True]:
   md=path.read_text().splitlines();title=md[0][2:]
   def link(m):
    url=m[1]
+   if url in (home+'421.html',home+'421.html?ru'):return ']('+url.removeprefix(home)+')'
    if url.startswith(('https:','#')):return m[0]
    url,sep,frag=url.partition('#')
    target=Path(os.path.normpath(path.parent/url))

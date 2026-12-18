@@ -11,7 +11,14 @@ for lang,suffix,home in [('ru','.ru','ru'),('en','','index')]:
     assert '600 years of debugging' in read(story)
     for name in (home,'report'+suffix):
         page=read(f'docs/{name}.html')
-        assert nav in page and '421.html' in page
+        table = '421.html?ru' if lang == 'ru' else '421.html'
+        assert nav in page and f'href="{table}"' in page, (name, table)
+        assert (base/'docs/421.html').is_file()
+    report = read(f'docs/report{suffix}.html')
+    appendix = read(f'docs/appendix{suffix}.html')
+    for section in ('copies','hands','errors','trial','selection','canon'):
+        assert f'href="appendix{suffix}.html#{section}"' in report, (lang, section)
+        assert f'id="{section}"' in appendix, (lang, section)
     assert 'startup'+suffix+'.html#ch3' in read('docs/report'+suffix+'.html')
     assert 'id="ch3"' in read('docs/startup'+suffix+'.html')
     assert 'essay.html#'+lang in read('docs/'+nav)

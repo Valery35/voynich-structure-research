@@ -70,7 +70,7 @@ Three stars on f112v. All three paragraph openings beginning with `pcho` contain
 
 ## 1.0.1 · 600 years of debugging
 
-- [Manuscript provenance](research/en/astra-1.md#who-sold-the-manuscript-to-whom) · [История владельцев](research/ru/astra-1.md#кто-кому-продал-рукопись)
+- [Manuscript provenance](research/en/appendix.md#accounts) · [История владельцев](research/ru/appendix.md#accounts)
 - [Essay and scribal exam](docs/essay/en.md) · [Статья и экзамен для писцов](docs/essay/ru.md)
 - [Workshop fiction](stories/startup.md) · [История одного стартапа](stories/startup.ru.md)
 - Bilingual website and Zenodo metadata. The 264-stage research series is unchanged.
