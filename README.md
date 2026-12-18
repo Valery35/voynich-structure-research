@@ -2,15 +2,19 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/index.html) · Beinecke MS 408
 
+### 01 · [A guide to the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
+
+Explore six sections in eight Yale scans. Compare the herbal, circular diagrams, bathing scenes, vessels and entries marked with stars. [Read on GitHub](research/en/overview.md)
+
 [Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
 
 We study how scribes compiled the Voynich manuscript. ASTRA proposes that it was an illustrated fifteenth-century reference book that may also have served as a teaching aid.
 
 We compare plant entries by different scribes. Scribes copying the same exemplar could preserve the order of the descriptions and repeat the same mistake.
 
-## Three perspectives on the manuscript
+## Project publications
 
-### 01 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
+### 02 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
 **How was the book organized?** Two transcribers read one ending differently on folio 96. On our proposed scale, one reading gives degree II and the other gives III. [GitHub](research/en/logic.md)
 
@@ -18,11 +22,11 @@ We compare plant entries by different scribes. Scribes copying the same exemplar
 
 [Plant entry · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [Compare II and III](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#degrees)
 
-### 02 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
+### 03 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
 
 **What can we verify?** Across Hands 2 and 3, word order scores 69–72% in a two-choice test. Only one legible label on f89v2 recurs in its running text. The report examines six possible numerical positions on f96r and tests proposed meanings against Avicenna. [GitHub](research/en/astra-1.md)
 
-### 03 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
 **Who might have made it?** In our fictional workshop the scribes receive the same assignment but read their client’s handwriting differently. Each hopes to get paid. [GitHub](stories/README.md)
 

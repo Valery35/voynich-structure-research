@@ -2,13 +2,17 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408
 
+### 01 · [Как устроена рукопись Войнича](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html)
+
+Шесть разделов рукописи на восьми снимках из Йеля. Сравните травник, круговые схемы, купальни, рисунки сосудов и записи со звездами. [Читать на GitHub](research/ru/overview.md)
+
 Мы исследуем, как писцы составляли рукопись Войнича. По гипотезе ASTRA, это иллюстрированный справочник XV века, который могли использовать и для обучения.
 
 Мы сравниваем описания растений у разных писцов. Если писцы пользовались одним образцом, они могли сохранить порядок описания и повторить одну и ту же ошибку.
 
-## Три текста об одной рукописи
+## Материалы проекта
 
-### 01 · [Логика манускрипта](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html)
+### 02 · [Логика манускрипта](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html)
 
 **Как устроена книга?** На листе 96 два исследователя по-разному прочли одно окончание. По нашей шкале один вариант дает II степень, другой дает III. [GitHub](research/ru/logic.md)
 
@@ -16,11 +20,11 @@
 
 [Карточка растения · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#f96r) · [Сравнить II и III](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#degrees)
 
-### 02 · [Научный отчет](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html)
+### 03 · [Научный отчет](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html)
 
 **Что можно проверить?** Мы проверили, можно ли по записям второго писца предсказать порядок слов у третьего и наоборот. В тесте с двумя вариантами ответа модель набрала 69–72% баллов. На f89v2 только одна читаемая подпись повторяется в тексте. В отчете по этапам 1–432 мы разобрали шесть предполагаемых числовых обозначений на f96r и сравнили их с описаниями у Авиценны. [Текст на GitHub](research/ru/astra-1.md) · [Таблицы 422–432](experiments/422-432/)
 
-### 03 · [Эссе и художественный цикл](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
+### 04 · [Эссе и художественный цикл](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
 
 **Кто мог составить книгу?** В вымышленной мастерской писцы получают одно задание, но каждый по-своему читает записку заказчика. Каждый надеется, что за работу ему заплатят. [GitHub](stories/README.ru.md)
 
