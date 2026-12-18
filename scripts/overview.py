@@ -17,8 +17,8 @@ def overview(lang,home,file):
        tr('The evidence behind the reconstruction, from 25,864 recovered spaces to a simulation showing how three faulty tables can yield a consistent wrong answer. Includes sources, data and counterexamples.',
           'От 25 864 восстановленных пробелов до опыта с тремя копиями таблицы, в котором ошибка повторилась при проверке. Здесь собраны первоисточники, данные и контрпримеры.')),
       ('literature',f'stories/README{suffix}.md',tr('Essays and fiction','Эссе и художественный цикл'),tr('Who might have made it?','Кто мог ее сделать?'),
-       tr('A physician brings a bundle of notes. The master takes the commission. By evening the five scribes have one question. How many times will they be paid for the same mint?',
-          'Лекарь принес связку записок. Бартоломео взялся за книгу. К вечеру у пятерых писцов возник первый вопрос. Сколько раз им заплатят за одну и ту же мяту?'))]
+       tr('Five scribes agree to copy a physician’s book. That evening Pietro works out how much he will earn. The book is due to arrive in the morning.',
+          'Пятеро писцов берутся переписать для лекаря книгу. В первый же вечер Пьетро подсчитал, сколько заработает. Книгу обещали принести утром.'))]
     title=tr('Three ways into ASTRA','Три текста об одной рукописи')
     example=tr('Plant entry · f96r','Карточка растения · f96r')
     html=f'<section class="guide" id="guide"><h2>{title}</h2><p>{premise}</p><div>'

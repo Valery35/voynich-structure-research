@@ -21,13 +21,13 @@ A tragicomedy in five acts. Bologna, 1423. An interval of six centuries between 
 
 ## I. On the nature of secrecy
 
-*The workshop. The Physician lays a weighty volume on the desk. Bartolomeo goes on working. The Physician lays a purse beside it. Bartolomeo rises.*
+*The workshop. The Physician lays a weighty parcel on the desk. Bartolomeo goes on working. The Physician lays a purse beside it. Bartolomeo rises.*
 
 **Physician**
 
 I bring the harvest of my sleepless nights,<br>
 My works on herbs, the stars and human ills.<br>
-I would the wisdom hidden in this book<br>
+I would the wisdom of the book to come<br>
 Lay open to the chosen one alone.
 
 **Bartolomeo** — And who, sir, is the chosen one?
@@ -41,6 +41,14 @@ Lay open to the chosen one alone.
 *Silence.*
 
 **First Scribe** *(aside)* — O Lord, what moved thee to invent a Thursday?
+
+*Exit the Physician. Matteo unties the parcel. Loose papers fly across the stage.*
+
+**Bartolomeo** — The door! Quick, the door!
+
+**Brother Matteo** — A draught, sir?
+
+**Bartolomeo** — He’s getting away!
 
 ## II. On the training of staff
 
@@ -90,11 +98,13 @@ Lay open to the chosen one alone.
 
 *He is handed three.*
 
-**Brother Matteo** — And the original of the book itself?
+**Brother Matteo** — And who put in October?
 
-*All eyes turn to the empty table.*
+**Fourth Scribe** — I did.
 
-**Bartolomeo** — When you finish writing it, let him have it first.
+**Brother Matteo** — On whose authority?
+
+**Fourth Scribe** — September was over.
 
 ## IV. On delivery
 

@@ -14,7 +14,7 @@ Our master was Messer Bartolomeo, a man of great piety on Sundays and a shrewd j
 
 One day a gentleman came to see him who gave his profession as that of physician. He spoke Latin with a German accent, wore good broadcloth and had a habit of laying his palm over his papers whenever anyone drew near.
 
-He had brought several bundles of written leaves, drawings of plants, astrological tables and a little wooden box whose contents were to give us a good deal of trouble.
+The physician wanted a copy of his book. He would send the book round with his servant. He had brought a small wooden box.
 
 From the box he took two folded sheets of parchment, smoothed them out and announced that he had devised a manner of writing beyond the understanding of the uninitiated.
 
@@ -68,9 +68,11 @@ There the discussion ended.
 
 ## On the Division of Labour
 
-Bartolomeo cut the strings and dealt out the papers.
+When we untied the parcel that came in place of the book, a sprig of dried mint fell out. After it came slips of paper of every size. On one I recognised the physician’s hand. On another I found the price of a mule.
 
-I drew the plant sketches. Pietro was given a discourse on waters and the ailments of women. The concluding section fell to Anselmo, who had spent several years in the household of a Venetian merchant and was on that account held to be well versed in foreign affairs.
+Bartolomeo left us to sort the papers and went out to buy parchment.
+
+I drew the plant sketches. Pietro was given a discourse on waters and the ailments of women. The celestial wheels fell to Anselmo, who had spent several years in the household of a Venetian merchant and was on that account held to be well versed in foreign affairs.
 
 The other two took the remaining leaves.
 
@@ -109,6 +111,26 @@ I found the argument convincing.
 I continued to join them, having by then covered three leaves of good calfskin in that fashion.
 
 *[How a single error can recur in several copies](../research/en/astra-1.md#copies)*
+
+## Of March
+
+A week later Anselmo laid the wheels out in order on the floor, beginning with the Fishes. At supper we needed the space for the table, so I helped him gather up the leaves.
+
+In the morning he asked who had put the Crab between the two Rams.
+
+I held my peace.
+
+“Put the months in,” Pietro suggested.
+
+“My orders are to add not one word of my own.”
+
+Pietro went to the sacristy and came back with a calendar.
+
+“Copy.”
+
+Anselmo dipped his pen and wrote “March” between the two fish.
+
+For the first time that week we had come upon a word we could check with somebody else.
 
 ## On Diligence
 
@@ -221,3 +243,6 @@ On the reading of that word Pietro and I were in perfect agreement.
 No medieval scribe was interrogated and executed in the course of this study.
 
 We are therefore unable to verify our findings by the methods customary in the period under review.
+
+
+*The name of March does appear between the fish on f70v2, in a different hand from the main text. Who added it and when remain uncertain. Anselmo and the calendar are fictional.*

@@ -1,22 +1,22 @@
-# The Book That Wasn’t There
+# Two Soldi a Leaf
 
 [Русский](README.ru.md) · [ASTRA](../README.md)
 
 *Bologna, 1423. From the papers of Brother Matteo.*
 
-On Monday we agreed to copy a book. On Tuesday, being young, I asked where it was.
+On Monday Messer Bartolomeo told us we were to copy a book of a hundred and twenty leaves for a physician. Two soldi a leaf.
 
-The master took me aside.
+Pietro and I divided a hundred and twenty by five on the spot.
 
-“Matteo, what do you charge a leaf?”
+“Forty-eight soldi apiece,” said Pietro.
 
-“Two soldi, sir.”
+“What if there are pictures?”
 
-“And what would you charge to write a book?”
+“The physician pays for the colours.”
 
-I had to think. Nobody in my life had ever asked me to write a book.
+“What if you fall ill?”
 
-“There you are,” he said. “And we’ve settled on a price for copying.”
+“Matteo, let me be rich till morning.”
 
 ## Life in the workshop
 

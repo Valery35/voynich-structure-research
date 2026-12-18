@@ -28,9 +28,7 @@ Every scene is fictional. Especially the one where we figured it all out. The sc
 
 ## I. On drawing up the specifications
 
-The physician tipped so many papers out of his travelling bag that we had to move the bread off the table. Pietro at once volunteered to hold it.
-
-From the heap the physician picked out a description of mint.
+The physician brought a specimen. He carefully smoothed out a slip of paper with a drawing of mint on it.
 
 “My finest entry. With this, even a little boy could make up the medicine.”
 
@@ -53,6 +51,30 @@ He wanted his sons to inherit the whole of his art upon his death. He also wante
 “*They* have time,” my master corrected me. “We have till Easter.”
 
 I left a space in the contract for the name of the person who was to be able to read the book. Later on it proved just the right size for the seal.
+
+On Tuesday the physician’s servant brought a tightly bound parcel the size of a good stout missal. I set a reading stand on the table. Pietro undid the string.
+
+We took the stand away. Then we moved the bread. Pietro volunteered to hold it.
+
+We spent the morning looking for the first leaf.
+
+We found seven. Three began “In the name of the Lord” and two “Let us begin with the head.” Both went straight on to a remedy for gout.
+
+“Where’s the rest of this one?” I asked the servant.
+
+He turned the scrap of paper over in his hands.
+
+“If it’s torn down the other side, try at home.”
+
+“Whose home?”
+
+“Ours. In the little room. Under the leg of the cupboard.”
+
+Bartolomeo handed him his folding knife.
+
+“Cut a wedge. Bring back the paper.”
+
+By evening I had found the end of my recipe on Pietro’s desk. He had already copied it at the beginning of his.
 
 [Contents](#startup-toc) · [Next →](#ch2)
 

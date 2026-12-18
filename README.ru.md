@@ -26,7 +26,7 @@
 
 ### 04 · [Эссе и художественный цикл](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
 
-**Кто мог составить книгу?** Лекарь принес связку записок. Бартоломео взялся за книгу. К вечеру у пятерых писцов возник первый вопрос. Сколько раз им заплатят за одну и ту же мяту? [GitHub](stories/README.ru.md)
+**Кто мог составить книгу?** Пятеро писцов берутся переписать для лекаря книгу. В первый же вечер Пьетро подсчитал, сколько заработает. Книгу обещали принести утром. [GitHub](stories/README.ru.md)
 
 **Короткометражная комедия · 78 секунд** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 

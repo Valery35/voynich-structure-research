@@ -28,7 +28,7 @@ How can we tell whether two entries concern the same plant? We trace recurring l
 
 ### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
-**Who might have made it?** A physician brings a bundle of notes. The master takes the commission. By evening the five scribes have one question. How many times will they be paid for the same mint? [GitHub](stories/README.md)
+**Who might have made it?** Five scribes agree to copy a physician’s book. That evening Pietro works out how much he will earn. The book is due to arrive in the morning. [GitHub](stories/README.md)
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
