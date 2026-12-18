@@ -2,11 +2,12 @@
 from pathlib import Path
 from overview import overview
 from share import share
-import csv,os,subprocess,re,html
+import sys,csv,os,subprocess,re,html
 os.chdir(Path(__file__).resolve().parents[1])
 base='https://github.com/Valery35/voynich-structure-research'
 home='https://astra-voynich.burblingblock8.chatgpt.site/'
-subprocess.run(['python3','scripts/cards/build.py'],check=True)
+fiction_only='--literature-only' in sys.argv
+if not fiction_only:subprocess.run(['python3','scripts/cards/build.py'],check=True)
 for ru in [False,True]:
  def tr(en,rus):return rus if ru else en
  lang=tr('en','ru')
@@ -43,34 +44,35 @@ for ru in [False,True]:
   if i=='cards':
    out=out.replace('</head>','<link rel="stylesheet" href="cards/view.css"></head>')
   Path('docs/'+file(i)).write_text(out)
- render('share',tr('Social posts','Тексты для публикаций'),share(tr,home,file))
- render('cards',tr('Illustrated index','Иллюстрированный указатель'),'<div id="desk"></div><script src="cards/data.js"></script><script src="cards/view.js"></script>')
- src=Path('research/'+lang+'/stages.md').read_text()
- items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
- rows=[]
- def entry(n,path,title,note=''):
-  assert Path(path).is_file(),path
-  assert int(n)==len(rows)+1,n
-  text=html.escape(title)
-  if note and note!='-':
-   text+=f'<small lang="ru">{tr("Archive note (RU)","Архивная заметка")} · {html.escape(note)}</small>'
-  rows.append(f'<a id="s{int(n)}" class="row" href="{base}/blob/main/{path}"><b>{int(n):03}</b><span>{text}</span>→</a>')
- for n,url,title in items:
-  entry(n,os.path.normpath("research/"+lang+"/"+url),title)
- with open('scripts/late-titles.tsv') as titles:
-  late={int(n):names for n,*names in csv.reader(titles,delimiter='\t')}
- for n in range(265,284):
-  title=late[n][0 if ru else 1]
-  path=re.search(r'\['+str(n)+r'\]\(../../(results/265-283/[^)]+)\)',Path('research/'+lang+'/265-283.md').read_text())[1]
-  entry(n,path,title)
- ledger='experiments/review/stages.tsv'
- with open(ledger) as f:
-  for n,title,scope,path,note in list(csv.reader(f,delimiter='\t'))[1:]:
-   entry(n,ledger if path=='-' else path,tr(late[int(n)][0],title),note)
- total=len(rows)
- assert total==max(late)
- idea,guide,example=overview(lang,home,file)
- render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
+ if not fiction_only:
+  render('share',tr('Social posts','Тексты для публикаций'),share(tr,home,file))
+  render('cards',tr('Illustrated index','Иллюстрированный указатель'),'<div id="desk"></div><script src="cards/data.js"></script><script src="cards/view.js"></script>')
+  src=Path('research/'+lang+'/stages.md').read_text()
+  items=re.findall(r'^\| \[(\d+)\]\((.*?)\) \| (.*?) \|$',src,re.M)
+  rows=[]
+  def entry(n,path,title,note=''):
+   assert Path(path).is_file(),path
+   assert int(n)==len(rows)+1,n
+   text=html.escape(title)
+   if note and note!='-':
+    text+=f'<small lang="ru">{tr("Archive note (RU)","Архивная заметка")} · {html.escape(note)}</small>'
+   rows.append(f'<a id="s{int(n)}" class="row" href="{base}/blob/main/{path}"><b>{int(n):03}</b><span>{text}</span>→</a>')
+  for n,url,title in items:
+   entry(n,os.path.normpath("research/"+lang+"/"+url),title)
+  with open('scripts/late-titles.tsv') as titles:
+   late={int(n):names for n,*names in csv.reader(titles,delimiter='\t')}
+  for n in range(265,284):
+   title=late[n][0 if ru else 1]
+   path=re.search(r'\['+str(n)+r'\]\(../../(results/265-283/[^)]+)\)',Path('research/'+lang+'/265-283.md').read_text())[1]
+   entry(n,path,title)
+  ledger='experiments/review/stages.tsv'
+  with open(ledger) as f:
+   for n,title,scope,path,note in list(csv.reader(f,delimiter='\t'))[1:]:
+    entry(n,ledger if path=='-' else path,tr(late[int(n)][0],title),note)
+  total=len(rows)
+  assert total==max(late)
+  idea,guide,example=overview(lang,home,file)
+  render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
 <div class="film-links" role="group" aria-label="{tr('Watch the short film','Смотреть короткометражный фильм')}">
 <img src="film/{lang.upper()}.jpg" width="86" height="56" alt="">
 <div><strong>{tr('A medieval startup','Средневековый стартап')}</strong><small>{tr('Short comedy','Короткометражная комедия')} · 1:18</small></div>
@@ -92,9 +94,10 @@ for ru in [False,True]:
 <div class="demo"><div class="eyebrow">ZL &nbsp; · &nbsp; {tr('Matching pairs','Совпадения в парах')}</div><output aria-live="polite">82 / 82</output><div class="meter"></div><label><input id="toggle" type="checkbox">{tr('Include line starts','Учесть начало строк')}</label>
 <small>{tr('Switch between two published counts. Pairs share words. No numerical meaning has been established.','Переключатель показывает два опубликованных подсчёта. Пары имеют общие слова. Числовой смысл знаков не установлен.')}</small></div></section>
 <section class="tools"><h2>{tr('Open the research notebook','Исследовательский журнал')}</h2><p>{tr('ASTRA tests how a shared set of instructions could produce variations across scribes. No translation has been verified.','ASTRA проверяет, как общая инструкция могла привести к разным написаниям у писцов. Подтверждённого перевода пока нет.')}</p><div class="actions"><a class="button" href="{file('archive')}">{tr(f'Search stages 1–{total}',f'Поиск по этапам 1–{total}')} →</a><a class="textlink" href="{base}/tree/main/experiments/264">{tr('Build the atlas & database','Собрать атлас и базу')} →</a></div></section>""")
- render('archive',links['archive'],f"""<article class="archive"><div class="eyebrow">ASTRA / 001–{total}</div><h1>{tr('Research index','Реестр исследований')}</h1><p>{tr('Search by stage number or keyword. Stages 1–264 link to Russian reports, 265–283 to tables. From 284 onward, links open supporting materials or the journal for entries preserved as Russian archival notes.','Ищите по номеру или слову. Этапы 1–264 ведут к отчетам, 265–283 к таблицам. Начиная с 284 ссылки открывают материалы проверки или журнал, если сохранилась только архивная заметка.')}</p><div class="search"><input type="search" aria-label="{tr('Search','Поиск')}" placeholder="{tr('Try 261, aiin, line…','Например, 261, aiin, строка…')}"><output aria-live="polite">{total} / {total}</output></div>"""+''.join(rows)+'</article>')
+  render('archive',links['archive'],f"""<article class="archive"><div class="eyebrow">ASTRA / 001–{total}</div><h1>{tr('Research index','Реестр исследований')}</h1><p>{tr('Search by stage number or keyword. Stages 1–264 link to Russian reports, 265–283 to tables. From 284 onward, links open supporting materials or the journal for entries preserved as Russian archival notes.','Ищите по номеру или слову. Этапы 1–264 ведут к отчетам, 265–283 к таблицам. Начиная с 284 ссылки открывают материалы проверки или журнал, если сохранилась только архивная заметка.')}</p><div class="search"><input type="search" aria-label="{tr('Search','Поиск')}" placeholder="{tr('Try 261, aiin, line…','Например, 261, aiin, строка…')}"><output aria-live="polite">{total} / {total}</output></div>"""+''.join(rows)+'</article>')
  paths={'logic':Path('research/'+lang+'/logic.md'),'literature':Path('stories/README'+tr('','.ru')+'.md'),'play':Path('stories/play'+tr('','.ru')+'.md'),'startup':Path('stories/startup'+tr('','.ru')+'.md'),'report':Path('research/'+lang+'/astra-1.md'),'story':Path('stories/first-reading'+tr('','.ru')+'.md'),'matteo':Path('stories/contract'+tr('','.ru')+'.md')}
  for i,path in paths.items():
+  if fiction_only and i in ('logic','report'):continue
   md=path.read_text().splitlines();title=md[0][2:]
   def link(m):
    url=m[1]
@@ -116,11 +119,13 @@ for ru in [False,True]:
    render(i,title,f'<article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>{title}</h1>{content}</article><script defer src="logic.js"></script>')
    continue
   if i=='literature':
+   content=re.sub(r'<p><a href="https://astra-voynich[^"]+/literature[^"]*#film">[^<]+</a> · <a [^>]+>[^<]+</a></p>', '', content)
    key=lang.upper()
    other=tr('RU','EN')
    player=f'''<section id="film" style="scroll-margin-top:6rem;margin:2rem 0">
 <video controls playsinline preload="none" width="720" height="900" aria-label="{tr('ASTRA comedy in English','Комедия ASTRA на русском')}" style="display:block;width:min(100%, 54vh, 480px);height:auto;margin:auto;border-radius:8px;background:#112d2b" poster="film/{key}.jpg" src="film/{key}.mp4"></video>
 <p style="text-align:center"><a download href="film/{key}.mp4">{tr('Download','Скачать')} MP4 · {key}</a> · <a href="{file('literature',True)}#film" hreflang="{other.lower()}">{tr('Смотреть на русском','Watch in English')}</a></p>'''
+   content=re.sub(r'<!-- film -->\s*(<h3.*?</h3>)',r'\1<!-- film -->',content)
    content=content.replace('<!-- film -->',player).replace('<!-- /film -->','</section>')
    content=re.sub(r'<p><a href="https://astra-voynich[^"]+/literature.ru.html#film">Русский</a> · <a [^>]+>English</a></p>', '', content)
    render(i,title,f'<article><div class="eyebrow">ASTRA / {links[i]}</div><h1>{title}</h1>{content}</article>')
@@ -130,10 +135,12 @@ for ru in [False,True]:
    content=re.sub(r'<blockquote>', '<blockquote class="note">',content)
    content=content.replace('<p><a href="#startup-toc">','<p class="turn"><a href="#startup-toc">')
   if i=='play':
+   content+=f'<a class="button" href="{file("literature")}#film">{tr("Watch the film","Смотреть фильм")}</a>'
    render(i,title,f'<article class="play"><div class="eyebrow">ASTRA / {tr("Fiction · Theatre","Художественный текст · Театр")}</div><h1>{title}</h1>{content}</article>')
    continue
   nextid='matteo' if i in ('startup','story') else 'story' if i=='matteo' else 'archive'
   label=tr('Brother Matteo’s memoir','Воспоминания брата Маттео') if i in ('startup','story') else tr('Read the afterword','Читать послесловие') if i=='matteo' else tr('Search all stages','Все этапы')
+  if i=='story':nextid,label='literature',tr('Back to the collection','К началу цикла')
   render(i,title,f'<article><div class="eyebrow">ASTRA / {links["report"] if i=="report" else tr("Fiction","Художественный текст")}</div><h1>{title}</h1>{content}<a class="button" href="{file(nextid)}">{label} →</a></article>')
 
-subprocess.run(['python3', 'docs/essay/build.py'],check=True)
+if not fiction_only:subprocess.run(['python3', 'docs/essay/build.py'],check=True)

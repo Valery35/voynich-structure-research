@@ -2,7 +2,7 @@
 
 [Русский](first-reading.ru.md) · [ASTRA](../README.md) · [Brother Matteo’s story begins here](contract.md)
 
-*A literary afterword to 264 stages of research. The conversation is fictional. The error in the analysis is real.*
+*A literary afterword to the early ASTRA experiments. The conversation is fictional. The error in the analysis is real.*
 
 The last time I read somebody else’s code on punched cards, it never occurred to me that one day I’d have to debug a program whose author had died five hundred years before the invention of the keypunch.
 

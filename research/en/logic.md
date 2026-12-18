@@ -4,7 +4,11 @@
 
 A fifteenth-century working book
 
-ASTRA proposes that several fifteenth-century scribes compiled an illustrated reference book that may also have served as a teaching aid.
+ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.
+
+Imagine a drawing of mint, a recipe for a decoction and instructions for bathing in it on three slips of paper. The compiler puts the drawing in the herbal, the ingredients among the recipes and the instructions beside a bath scene. Repeating the name of mint could connect all three entries even if nobody had ever written a continuous account of the plant.
+
+Mint is an invented example. On f84r, otedy appears both in a label above figures in water and in the first line below the drawing. On f81r and f108r it occurs in the same sequence, cheedy qokeedy otedy. These matches do not identify a plant or treatment.
 
 Listing properties in the same order makes it easier to compare plants. A reader who knows where to find the degree of dryness in one entry can look in the same place in another.
 

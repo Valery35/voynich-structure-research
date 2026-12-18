@@ -8,9 +8,9 @@ How the book was sewn, what its six sections depict and which words on folio 103
 
 [Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
 
-We study how scribes compiled the Voynich manuscript. ASTRA proposes that it was an illustrated fifteenth-century reference book that may also have served as a teaching aid.
+ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.
 
-We compare plant entries by different scribes. Scribes copying the same exemplar could preserve the order of the descriptions and repeat the same mistake.
+How can we tell whether two entries concern the same plant? We trace recurring labels, compare the order of information and check which patterns survive a change of hand.
 
 ## Project publications
 
@@ -28,7 +28,7 @@ We compare plant entries by different scribes. Scribes copying the same exemplar
 
 ### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
-**Who might have made it?** In our fictional workshop the scribes receive the same assignment but read their client’s handwriting differently. Each hopes to get paid. [GitHub](stories/README.md)
+**Who might have made it?** A physician brings a bundle of notes. The master takes the commission. By evening the five scribes have one question. How many times will they be paid for the same mint? [GitHub](stories/README.md)
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
@@ -68,7 +68,7 @@ The label `otaiin otain` recurs in the writing of two other hands. We follow it 
 
 [General hypothesis](research/en/astra-1.md) · [Results of stages 1–264](research/en/stages.md) · [Tables](results/v1/README.md) · [Build the SQLite database and atlas](experiments/264/README.md)
 
-**Working hypothesis** — a group of scribes produced an illustrated reference work or teaching manual. Their notation may have erased distinctions in the source. Teaching readers and training scribes are two separate, open questions.
+**Open questions.** A common order of fields could come from copying a complete book or from applying the same instructions to loose notes. We do not know whether the book was used for teaching or whether the scribes could read the result.
 
 On f76r the same stem s takes two endings. The database holds 721 ZL and 752 IT records from two readings of one manuscript. Numerical values, occupations and a translation remain unknown. The report includes tests that changed our conclusions, including a selection error on f17v.
 

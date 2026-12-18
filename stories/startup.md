@@ -28,7 +28,9 @@ Every scene is fictional. Especially the one where we figured it all out. The sc
 
 ## I. On drawing up the specifications
 
-The physician laid a description of mint on the table.
+The physician tipped so many papers out of his travelling bag that we had to move the bread off the table. Pietro at once volunteered to hold it.
+
+From the heap the physician picked out a description of mint.
 
 “My finest entry. With this, even a little boy could make up the medicine.”
 

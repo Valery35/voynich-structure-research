@@ -90,6 +90,12 @@ Lay open to the chosen one alone.
 
 *He is handed three.*
 
+**Brother Matteo** — And the original of the book itself?
+
+*All eyes turn to the empty table.*
+
+**Bartolomeo** — When you finish writing it, let him have it first.
+
 ## IV. On delivery
 
 *Thursday. The Physician leafs through the book. He stops at a drawing of a plant.*

@@ -20,6 +20,18 @@ We began with questions for which we knew the answers. We removed spaces, swappe
 
 **Main finding.** Knowing how one scribe wrote helps predict some choices by another. This is most evident in the order of adjacent words and the way paragraphs begin. The patterns have yet to yield reliable readings of properties or numerical values.
 
+<a id="compilation"></a>
+
+### How to distinguish two ways of making the book
+
+Hypothesis updated after stage 432. We propose that the scribes compiled and encoded separate materials as they arranged each page. No single text preceded the whole book. Individual entries could still share an exemplar.
+
+Copying a finished book could preserve long sequences of rare details in the same order, including shared omissions. Compiling notes under common instructions could preserve short labels while the surrounding details change order. A test must specify these features in advance and compare them on other bifolia while accounting for hand, section and entry length.
+
+Example from stages 436–437. Lines f81r.15 and f108r.38 share three consecutive words. In both transcriptions this is the only such match between f81r and the third hand in quire 20. On f84r.13 only the last of the three words recurs in the same relative position. Such a short match fits both models and cannot establish whether a common original existed.
+
+[Check the match in both transcriptions](../../experiments/compilation/)
+
 <a id="terms"></a>
 
 ## 2. Notation and terminology

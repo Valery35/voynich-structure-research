@@ -56,6 +56,10 @@ The book was in Prague in the seventeenth century. Jan Marek Marci sent it to At
 
 ### ASTRA’s central hypothesis
 
+There was no single original of the book. The compilers had separate plant descriptions, drawings, recipes and instructions for treatment. The scribes decided what to combine, where to place each drawing and how to identify the same remedy in different sections. They encoded the entries as they laid out each page. The surviving parchment was where these materials first became a single book.
+
+This is a hypothesis about how the book came into being. Repetition also fits a different account in which several scribes copied sections of a finished guide.
+
 We propose that the Voynich manuscript served as an illustrated medical guide. A reader might have used the herbal to identify a plant, the drawings of roots and leaves to select the part to use, and a short entry marked with a star to find the ingredients of a remedy. Bathing scenes may have shown how to apply it and zodiac wheels when to administer it. Some entries may also have served as teaching material.
 
 **Which ingredients? How much? How should they be prepared? How should the remedy be used? When?**

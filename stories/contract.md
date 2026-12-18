@@ -68,11 +68,29 @@ There the discussion ended.
 
 ## On the Division of Labour
 
-Bartolomeo divided the originals among us.
+Bartolomeo cut the strings and dealt out the papers.
 
-I drew the section on plants. Pietro was given a discourse on waters and the ailments of women. The concluding section fell to Anselmo, who had spent several years in the household of a Venetian merchant and was on that account held to be well versed in foreign affairs.
+I drew the plant sketches. Pietro was given a discourse on waters and the ailments of women. The concluding section fell to Anselmo, who had spent several years in the household of a Venetian merchant and was on that account held to be well versed in foreign affairs.
 
 The other two took the remaining leaves.
+
+At noon Pietro came to fetch my mint. I put my elbow over it.
+
+“Mine says ‘When cool, pour into the bath.’ Pour what?”
+
+I turned the drawing over. On the back it said how much mint to take and how long to leave it in hot water. The last two words lay under a drop of sealing wax.
+
+We took the leaf to the master. He picked off the wax with his nail.
+
+“Never boil,” he read.
+
+Pietro gave me a weary look. I slid my knife across to him. He began to scrape his parchment.
+
+I kept the drawing. Anselmo wrote down how to steep the mint. Pietro put in what to pour into his bath. The master stood over each of us as we copied the same word from the table. On that point he allowed no room for error.
+
+“Sir,” I asked that evening, “will all three of us be paid for the mint?”
+
+“Matteo, you saw for yourself. There was only one leaf.”
 
 The five of us shared the three copies of the table.
 
@@ -184,9 +202,17 @@ I never saw the book again.
 
 Sometimes, when I ponder the vanity of human knowledge, I wonder whether the physician managed to read it when at last it came into his hands.
 
-Then again, perhaps he never tried.
+For years I comforted myself with the thought that he still had the original.
 
-He still had the original.
+This morning, going through Bartolomeo’s old accounts, I found the bill we sent the physician.
+
+“Mint. Drawing, preparation, bath. Three leaves.”
+
+Beneath the sum the physician had added a single word in his own hand.
+
+“Thieves.”
+
+On the reading of that word Pietro and I were in perfect agreement.
 
 ---
 
