@@ -1,0 +1,13 @@
+t	page	line	train	sequence	joins	a	b	c	score
+IT	f80r	45	3B	shedy qokan chedy qotain	y_q n_c y_q	775	343	775	206580985.875
+IT	f80r	45	3B	shedy chedy qokan qotain	y_c y_q n_q	304	775	126	29871678.375
+IT	f80r	45	3B	shedy qotain chedy qokan	y_q n_c y_q	775	343	775	206580985.875
+IT	f103v	25	2B	olkeeey qokan oteedy qotain	y_q n_o y_q	760	205	760	118853031.375
+IT	f103v	25	2B	olkeeey oteedy qokan qotain	y_o y_q n_q	419	760	43	13877794.125
+IT	f103v	25	2B	olkeeey qotain oteedy qokan	y_q n_o y_q	760	205	760	118853031.375
+ZL	f80r	45	3B	shedy qokan chedy qotain	y_q n_c y_q	490	209	490	50403657.375
+ZL	f80r	45	3B	shedy chedy qokan qotain	y_c y_q n_q	176	490	80	6969146.625
+ZL	f80r	45	3B	shedy qotain chedy qokan	y_q n_c y_q	490	209	490	50403657.375
+ZL	f103v	25	2B	olkeeey qokan oteedy qotain	y_q n_o y_q	476	111	476	25316325.875
+ZL	f103v	25	2B	olkeeey oteedy qokan qotain	y_o y_q n_q	252	476	27	3308696.875
+ZL	f103v	25	2B	olkeeey qotain oteedy qokan	y_q n_o y_q	476	111	476	25316325.875

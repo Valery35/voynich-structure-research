@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/index.html) · Beinecke MS 408
 
+[Russian research report through stage 432](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
+
 What can we learn about a book before we can read its words? ASTRA proposes that several scribes compiled an illustrated working book for reference and training in the fifteenth century.
 
 In a reference book, readers can find a property by its place in an entry. Scribes copying a shared exemplar can preserve both that order and a mistake in the original. ASTRA asks which patterns survive a change of hand and which disappear on another sheet.

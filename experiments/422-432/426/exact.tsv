@@ -1,0 +1,10 @@
+text	omitted	types	units	lower	clique	minimum	classes	test	unknown	ambiguous
+IT	all	6879	27	21	CFKPSTadefklmopqrstxy	21	C Fnz Ki P S T a d e cf k l hm o p q r s t gx y	0	0	0
+IT	1	4928	27	20	CFKPSTadefklopqrstxy	20	Ciz Fg Km Pcn S T ah d e f k l o p q r s t x y	10349	0	60
+IT	2	5670	27	20	CFKSTadefklmopqrstxy	20	C Fnz Ki S T Pa d e cfg k l hm o p q r s t x y	10704	0	14
+IT	3	4931	27	21	CFKPSTadefklmopqrstxy	21	Ci Fnz K P S T a d e cfh k l m o p q r s t gx y	11507	0	4
+ZL	all	5986	31	20	CFKPSTdefklmopqrstxy	20	Cbhj Fcgvz Knu Pi S T d e af k l m o p q r s t x y	0	0	0
+ZL	1	4329	30	19	CFKPSTdefklopqrstxy	19	Cbhijuz Fcm Kg Pn S T d e af k l o p q r s t x y	8744	1	10
+ZL	2	4941	31	19	CFKPSTdefklmopqrsty	19	Cbhjx Fcguvz Kn Pa Si T d e f k l m o p q r s t y	9192	0	40
+ZL	3	4270	30	19	CFKPSTdfklmopqrstxy	19	Cbhij Fgvz Knu P S T d af k l em o p q r s t x y	9825	1	4
+joint	all	7568	31	21	CFKPSTadefklmopqrstxy	21	Cbj Fnuvz Ki P S T a d e cf k l hm o p q r s t gx y	0	0	0

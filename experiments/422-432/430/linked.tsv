@@ -1,0 +1,19 @@
+t	label	tail	paragraphs	hits	hands	source	matches
+IT	okol	ey	56	8	3	f88r.15,f101v.10	f23r.6=dchey f42v.2=dshey f44v.12=ychey f84v.34=dchey f88r.19=dchey f88r.22=ychey f101r.5=dchey f105v.37=yshey
+IT	cheor	ey	64	5	3	f102v2.11	f30r.9=dchey f84r.34=dshey f88r.19=dchey f88r.22=ychey f114v.35=yshey
+IT	otal	ey	91	6	4	f99v.27,f101v.3	f37r.10=ychey f44v.12=ychey f66v.2=dshey f69r.4=ychey f84v.34=dchey f86v5.17=yshey
+IT	okaiin	ey	139	10	4	f88v.14	f23r.6=dchey f40r.10=ychey f44v.12=ychey f69r.4=ychey f79v.21=dshey f84v.34=dchey f88r.19=dchey f88r.22=ychey f103v.33=yshey f105v.37=yshey
+IT	okaiin	eey	139	12	3	f88v.14	f17v.2=ycheey f40r.7=ycheey f77r.47=ysheey f80v.20=ysheey f84v.24=ycheey f105v.19=ycheey f107v.13=ycheey f111v.38=ycheey f111v.39=dsheey f113v.30=ysheey f114v.30=ycheey f114v.37=dcheey
+IT	otal	eor	91	6	2	f99v.27,f101v.3	f3r.2=ycheor f3r.8=ysheor f58r.21=ycheor f100r.13=dsheor f100r.15=dcheor f107v.28=ycheor
+IT	otol	edy	58	8	2	f102v2.7	f55v.4=ychedy f75r.39=yshedy f75r.42=dshedy f75r.43=yshedy f75r.44=dchedy f86v6.29=dchedy f95r2.7=dshedy f114v.1=dchedy
+IT	okol	edy	56	4	2	f88r.15,f101v.10	f78v.7=yshedy f78v.10=dshedy f103r.4=ychedy f108r.19=dchedy
+IT	otal	edy	91	10	3	f99v.27,f101v.3	f41r.5=dchedy f41r.5=dchedy f48v.1=dshedy f48v.4=dchedy f78r.8=dshedy f78r.10=dshedy f78r.34=dshedy f80r.30=dshedy f80v.18=ychedy f115v.19=yshedy
+IT	sheol	edy	73	13	2	f89v2.5	f46v.7=dchedy f75r.16=dshedy f75r.39=yshedy f75r.42=dshedy f75r.43=yshedy f75r.44=dchedy f76v.10=dshedy f77v.28=ychedy f79v.8=ychedy f82v.23=yshedy f82v.24=dshedy f106r.7=ychedy f106r.44=dshedy
+IT	okaiin	edy	139	20	2	f88v.14	f46v.7=dchedy f50v.10=dchedy f75r.39=yshedy f75r.42=dshedy f75r.43=yshedy f75r.44=dchedy f76v.3=dchedy f77r.36=dshedy f77v.28=ychedy f78r.34=dshedy f79v.20=dchedy f80r.30=dshedy f80v.18=ychedy f80v.22=dchedy f82v.23=yshedy f82v.24=dshedy f84r.39=dshedy f84r.41=dshedy f85r1.22=ychedy f106r.7=ychedy
+IT	arol	edy	8	4	1	f99v.8	f78v.7=yshedy f78v.10=dshedy f81r.4=dchedy f81r.12=ychedy
+ZL	okaiin	ey	140	10	4	f88v.14	f23r.6=dchey f40r.10=ychey f44v.12=ychey f69r.4=ychey f79v.21=dshey f84v.34=dchey f88r.19=dchey f88r.22=ychey f103v.33=yshey f105v.37=yshey
+ZL	okol	ey	47	7	3	f88r.15,f101v.10	f23r.6=dchey f42v.2=dshey f67r2.74=yshey f84v.34=dchey f88r.19=dchey f88r.22=ychey f89v2.9=ychey
+ZL	okaiin	eey	140	10	3	f88v.14	f17v.2=ycheey f40r.7=ycheey f77r.47=ysheey f105v.19=ycheey f107v.13=ycheey f111v.38=ycheey f111v.39=dsheey f113v.30=ysheey f114v.37=dcheey f116r.40=dsheey
+ZL	sheol	eol	70	7	3	f89v2.5	f17v.9=ycheol f21r.12=ysheol f66r.73=dcheol f77v.9=dcheol f77v.39=dcheol f83v.27=dsheol f99r.29=dsheol
+ZL	okaiin	edy	140	20	2	f88v.14	f46v.7=dchedy f50v.10=dchedy f75r.39=yshedy f75r.42=dshedy f75r.43=yshedy f75r.44=dchedy f76v.3=dchedy f77r.36=dshedy f77v.28=ychedy f78r.34=dshedy f79v.20=dchedy f80r.30=dshedy f80v.18=ychedy f80v.22=dchedy f82v.23=yshedy f82v.24=dshedy f84r.39=dshedy f85r1.22=ychedy f103r.4=ychedy f106r.7=ychedy
+ZL	sheol	edy	70	11	2	f89v2.5	f46v.7=dchedy f75r.16=dshedy f75r.39=yshedy f75r.42=dshedy f75r.43=yshedy f75r.44=dchedy f77v.28=ychedy f82v.23=yshedy f82v.24=dshedy f106r.7=ychedy f106r.44=dshedy

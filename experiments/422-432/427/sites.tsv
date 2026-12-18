@@ -1,0 +1,298 @@
+t	hand	sheet	addr	stem	order	i	left	center	right	groups	line
+IT	1	A4	f5r.5	qoa	SC	2	shody	qoaiin	cholols	broad	tshy shody qoaiin cholols sho qotcheo daiin shodaiin
+IT	1	A2	f7v.4	da	CS	1	choschy	dain	sho	broad	choteeen oeear choschy dain sho kshy shol deees dol
+IT	1	A2	f7v.7	oda	CS	2	cheor	odaiin	shotcho	broad	okshodeeen chor cheor odaiin shotcho
+IT	1	A1	f8v.2	shea	CS	2	chor	sheaiin	shor	broad,sameTail	chor sheaiin shor chykchy otaiin cty
+IT	1	A1	f8v.4	da	SC	2	shealy	daiin	chary	broad	chean cthar shealy daiin chary
+IT	1	A1	f8v.12	cheeota	SC	2	shear	cheeotaiin	chal	broad	shear cheeotaiin chal daiin
+IT	1	B2	f10r.6	ta	CS	2	chy	taiin	shy	broad,sameTail	chy taiin shy
+IT	1	C3	f19r.3	tda	SC	2	shy	tdaiin	chol	broad	oscheor shy tdaiin chol dor yky
+IT	1	C4	f20r.3	choda	CS	2	cho	chodaiin	sho	broad,sameTail	qoteey cho chodaiin sho qochy chey tcheodal daral
+IT	1	C4	f21r.9	tsha	SC	2	sho	tshaiin	chkaiin	broad	okaiin sho tshaiin chkaiin shcthey cthody cthy s
+IT	1	C4	f21v.4	choda	SC	2	sho	chodaiin	choty	broad	sho chodaiin choty chol daiin daiin chty chtol
+IT	1	D1	f25v.3	da	CS	2	chol	daiin	shcfhor	broad	orcho kchor chol daiin shcfhor daiin dshey daiity
+IT	1	D4	f29r.1	a	SC	2	she	aiin	chep	broad	poraiin she aiin chep oty chy qotchy qoty cheecthy
+IT	1	D4	f29r.7	qoka	SC	2	shokchy	qokaiin	choety	broad,broad_qok	qokchy chol shokchy qokaiin choety
+IT	1	D4	f29v.6	cha	CS	2	chol	chaiin	shaiin	broad	dchor chol chaiin shaiin cthod
+IT	1	D1	f32v.3	da	SC	2	shor	daiin	chckhy	broad	shor daiin chckhy dsho dain daiin s
+IT	1	D1	f32v.5	da	CS	2	chokchy	daiin	shy	broad	chokchy daiin shy chor qo kaiin dain
+IT	1	E4	f37r.8	qoka	CS	2	chorody	qokaiin	shory	broad,broad_qok	koiin chorody qokaiin shory otal
+IT	2	E2	f39r.2	qola	SC	1	shekshey	qolain	chckshy	broad	olchey cheky qokedy shekshey qolain chckshy chdy dair shckhey dold
+IT	2	E2	f39r.8	qoka	SC	2	shedy	qokaiin	chkeey	broad,broad_qok	lchedy shedy qokaiin chkeey fchedy okam chcfhhy saiin chcphy dairom
+IT	2	E2	f39r.13	qoka	SC	2	shey	qokaiin	chor	broad,broad_qok	ytor chdar shey qokaiin chor kar sheolkedy otedy tedy saiin
+IT	1	F2	f42r.7	ksha	CS	2	chy	kshaiin	shotaiin	broad	pcho chy kshaiin shotaiin cham shan
+IT	1	F2	f42r.12	choka	SC	2	shol	chokaiin	choeky	broad	dcheey chol shol chokaiin choeky dcky
+IT	2	F3	f43r.8	da	CS	1	chedy	dain	shy	broad	ytchedy chedy cheody shy qoiiin sheeeky chedy dain shy ykolor otaiin old
+IT	2	F3	f43v.8	da	CS	2	chody	daiin	sheody	broad	shetcheodchs ochedy oteody chedy chody daiin sheody ykar chef
+IT	2	F3	f46r.2	da	CS	2	chckhy	daiin	sheksheet	broad	rodaiin sheeoly qoor sheoteoly chckhy daiin sheksheet shedy xor aiin sheckhy
+IT	2	F3	f46r.3	da	CS	2	chckhy	daiin	she	broad	daiin shor ykal chckhy daiin she dalshedo qokol s aiin shee ykar daiin
+IT	1	F2	f47r.1	da	SC	2	shol	daiin	chdy	broad	pchair oly sheaiin shol daiin chdy
+IT	1	G3	f54r.5	okeoda	SC	2	sh	okeodaiin	chokey	broad	sar sh okeodaiin chokey
+IT	3	H2	f58r.4	a	CS	2	cholar	aiin	shalom	broad	dshor cholar aiin shalom shaly dalchy oteom dal sholalam
+IT	3	H2	f58v.6	da	SC	2	shor	daiin	choly	broad	qokair or aly shor daiin choly dal ykaiin org fchey okaly oky
+IT	5	H1	f66v.4	da	SC	2	shokeshy	daiin	cheos	broad	shokeshy daiin cheos shky dol shckhy dal kodal chekal dal
+IT	2	M1	f75r.10	qoka	SC	1	shey	qokain	chckhy	broad,broad_qok	shey qokain chckhy dy otey tedy lchedy
+IT	2	M1	f75r.22	qoka	SC	1	shey	qokain	chedy	broad,broad_qok	odar shey qokain chedy
+IT	2	M1	f75v.49	oka	SC	1	shey	okain	chedy	broad	por shey okain chedy qol sheol olchedy
+IT	2	M2	f76r.9	sa	SC	1	shckhy	sain	chcphedy	broad	shed al shckhy sain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly
+IT	2	M2	f76r.17	lka	CS	1	chol	lkain	shedy	broad	chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro
+IT	2	M2	f76r.23	ola	SC	1	shedy	olain	chedy	broad,sameTail,exact,edy	sheedy qokedy chedy chedy qokain chckhy olchy l ain shedy olain chedy qokey
+IT	2	M2	f76r.32	qoka	SC	2	shedy	qokaiin	cheol	broad,broad_qok	cheor ain okaiin dain chey dal shedy qokaiin cheol shy chedy rain chedy shy
+IT	2	M2	f76r.47	ora	CS	2	chckhy	oraiin	sheey	broad	dain chckhy oraiin sheey qockhey olchdar sheey otedy olain oky
+IT	2	M2	f76v.32	qota	SC	1	sheey	qotain	chedy	broad	tain sheey qotain chedy qokaiin chedy taiin chckhedy otol oty
+IT	2	M3	f77r.12	sheda	CS	2	chedy	shedaiin	sheol	broad	solteedy qoteedy qodeedy shedaiin chedy shedaiin sheol ol ched
+IT	2	M3	f77r.16	qoka	CS	2	chedy	qokaiin	shedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	sshedy qotaiin chedy qokaiin shedy qolcheedy qokeedy lol
+IT	2	M3	f77r.23	qoka	SC	2	sheoky	qokaiin	chedy	broad,broad_qok	sheoky qokaiin chedy lchedy olshedy qokeedy chedy qokol
+IT	2	M3	f77r.35	qoka	CS	1	chedy	qokain	sheedy	broad,edy,broad_qok,edy_qok	solkeey okaiin chedy qokain sheedy qokaiin chedaiin chealy
+IT	2	M3	f77r.35	qoka	SC	2	sheedy	qokaiin	chedaiin	broad,broad_qok	solkeey okaiin chedy qokain sheedy qokaiin chedaiin chealy
+IT	2	M3	f77v.19	qoka	SC	2	shey	qokaiin	chal	broad,broad_qok	qoraiin shey qokaiin chal aiiin chedy qol
+IT	2	M3	f77v.37	qoka	SC	1	sheedy	qokain	cheey	broad,broad_qok	schedy qotar sarol sheedy qokain cheey raiin daiin shey
+IT	2	M5	f79r.32	da	SC	2	shey	daiin	chey	broad,sameTail	sol cheedy qoteedy okaiin ol olaiin shey daiin chey ol
+IT	2	M5	f79r.43	qoka	SC	1	shey	qokain	cheol	broad,broad_qok	y shey qokain cheol qoky daiin chkam ar cheedy ldy
+IT	2	M5	f80r.16	qoka	CS	1	chedy	qokain	shecthy	broad,broad_qok	solchedy qokeedy qokar ol chedy qokain shecthy qokeedy saltar chkain oty
+IT	2	M5	f80r.18	qoka	SC	1	sheol	qokain	chety	broad,broad_qok	paiin sheol qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam
+IT	2	M5	f80r.29	qoka	CS	1	chedy	qokain	shedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	okchey qoky chedy qokain shedy qol cseey qokal dar ary
+IT	2	M5	f80r.30	qoka	CS	1	chcthy	qokain	shedy	broad,broad_qok	dshedy qokal chcthy qokain shedy okaiin shey daiin ol
+IT	2	M5	f80r.43	oka	CS	1	checkhy	okain	sheckhy	broad,sameTail	sor sheckhy qokar checkhy okain sheckhy qokeey ly
+IT	2	M5	f80r.44	qokolka	SC	1	shckhy	qokolkain	chedy	broad	qokain shckhy qokolkain chedy qokain checthy lor
+IT	2	M5	f80r.46	olka	CS	1	cheey	olkain	shedy	broad	qokain cheey olkain shedy qokain orol s
+IT	2	M5	f80r.50	sa	CS	2	chey	saiin	shety	broad	lol chey saiin shety okaiiin sheor tchey lkaiin okainy
+IT	2	M5	f80v.3	ota	CS	2	chcthy	otaiin	sheeky	broad	schedy qolchedy qokaiin chcthy otaiin sheeky qol
+IT	2	M5	f80v.11	qota	SC	1	sheckhy	qotain	chedy	broad	tol sheedy qokar olky rorcheey sheckhy qotain chedy rol
+IT	2	M5	f80v.12	qoka	SC	2	shey	qokaiin	chedy	broad,broad_qok	ycheol kain shey qokaiin chedy qokol olkain shcthhy l
+IT	2	M5	f80v.20	da	CS	2	cheey	daiin	shey	broad	ysheey qorar ol cheey daiin shey qokaiin ol okaiin
+IT	2	M4	f81r.23	oka	CS	1	chey	okain	sheckhy	broad	chey okain sheckhy soiin chey lchey
+IT	2	M3	f82r.1	da	CS	2	cheey	daiin	shey	broad	okeeor cheey daiin shey
+IT	2	M3	f82r.6	qota	SC	2	sheky	qotaiin	chedol	broad	sor shedy qol shedaiin sheckhy okal sheky qotaiin chedol
+IT	2	M3	f82r.9	qoka	SC	2	shecthy	qokaiin	chkedy	broad,broad_qok	sshol shecthy qokaiin chkedy rchey dairchey qokaiin
+IT	2	M3	f82r.32	da	SC	2	she	daiin	chckhey	broad	teoiin she daiin chckhey lchey lcheckhy sheey lr chey rain
+IT	2	M3	f82v.14	sa	CS	1	cheey	sain	shey	broad	dolchedy lchey rol rol cheey sain shey
+IT	2	M3	f82v.16	ra	CS	2	cheey	raiin	shes	broad	qokedy lchey cheey raiin shes qokchey qokain okal dy lchedam
+IT	2	M3	f82v.30	qoka	CS	1	chey	qokain	shedy	broad,broad_qok	pol olor chey qokain shedy qokain olchesy ol r aindar
+IT	2	M2	f83r.2	qoka	CS	2	cheey	qokaiin	shol	broad,broad_qok	sol cheey qokaiin shol lchs shey qoteedy sches ar chedy dor
+IT	2	M2	f83r.4	da	CS	2	chkedy	daiin	shetar	broad	qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy
+IT	2	M2	f83r.4	qeka	SC	2	shedy	qekaiin	chedy	broad,sameTail,exact,edy	qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy
+IT	2	M2	f83r.11	qoka	SC	2	shedy	qokaiin	chkain	broad,broad_qok	sor shedy qokaiin chkain shcthey qokedy okair sheedy lchedy lo
+IT	2	M2	f83r.39	ka	SC	1	shey	kain	chckhal	broad	qokain shey kain chckhal
+IT	2	M2	f83v.5	qota	SC	1	shedy	qotain	chedy	broad,sameTail,exact,edy	qokal shedy qotain chedy chedol doiin otaiin shedy qokeedy okaiin
+IT	2	M2	f83v.17	qoka	CS	2	cheeol	qokaiin	sheol	broad,broad_qok	qotaiin cheeol qokaiin sheol qokear cheedy olcheey qokal qokaoy
+IT	2	M2	f83v.27	qoka	SC	2	shedy	qokaiin	cheeky	broad,broad_qok	dsheol cheol shedy qokaiin cheeky lols
+IT	2	M1	f84r.20	qoka	SC	2	shckhedy	qokaiin	checthy	broad,broad_qok	pshol pchcfhdy qokeedy dy qokedy daiin shckhedy qokaiin checthy dar checthy am
+IT	2	M1	f84r.28	oka	CS	1	chkedy	okain	shedy	broad	sor ol olaiin oqol yqor or ckhedy chkedy okain shedy qokolchedy olain
+IT	2	M1	f84r.30	sa	CS	1	chetey	sain	shedy	broad	dchdy qokedy ol chckhy olchdy sar or ykeedy chetey sain shedy shekam
+IT	2	M1	f84v.37	qoka	CS	2	chckhy	qokaiin	shey	broad,broad_qok	chckhy qokaiin shey dain qokeey daiin okaiin qokal dys
+IT	2	N1	f85r2.4	ora	SC	2	sheo	oraiin	chol	broad	dair sheo oraiin chol daiin
+IT	2	N1	f86v6.15	ola	SC	2	shckhor	olaiin	chdy	broad	shol shotaiin shckhor olaiin chdy qokain odaiiin cheor olkain chey
+IT	2	N1	f86v6.26	sheka	SC	2	shor	shekaiin	chedy	broad	saiin shor shekaiin chedy cholkeod qokchy orchcthy olteedy dar otar aim
+IT	2	N1	f86v5.30	choda	CS	2	chey	chodaiin	shedy	broad	odaiin otches chey chodaiin shedy otal kchol shy olkeeeary
+IT	2	N1	f86v3.24	qoka	SC	2	shedy	qokaiin	chdy	broad,broad_qok	dshedy qokeey qotchy shedy qokaiin chdy otor otaiin ykaiin
+IT	1	O1	f87r.8	ysa	SC	2	sheor	ysaiin	chor	broad	sol sheor ysaiin chor cheory kchody
+IT	1	O2	f88v.23	da	SC	2	sheol	daiin	chees	broad	tol keeodaiin qoky sheol daiin chees aiin chokar daimd
+IT	1	O2	f89v2.20	oka	CS	2	chey	okaiin	shy	broad	dol dair chey okaiin shy
+IT	3	Q2	f94v.10	okcha	CS	2	cheey	okchaiin	shy	broad	ol air cheey okchaiin shy tar ar aiin
+IT	3	Q2	f95r1.2	qoka	CS	2	chdy	qokaiin	shdy	broad,sameTail,broad_qok,sameTail_qok	ol chdy chdy qokaiin shdy qokaiin chdy kol chdy qoty oky dan
+IT	3	Q2	f95r1.2	qoka	SC	2	shdy	qokaiin	chdy	broad,sameTail,broad_qok,sameTail_qok	ol chdy chdy qokaiin shdy qokaiin chdy kol chdy qoty oky dan
+IT	3	Q2	f95r2.2	chka	SC	1	shody	chkain	chol	broad	daiin shody chkain chol chckhy otain oty oteedy kar okam
+IT	3	Q2	f95v1.5	oda	SC	2	shedy	odaiin	chey	broad	otal shedy odaiin chey
+IT	1	S2	f101r.6	choda	CS	2	chchy	chodaiin	sheeckhey	broad	okeeol sho shody sho shol okeeeol cheos sheokeey sheeor chchy chodaiin sheeckhey teeol scheol sar oeeor
+IT	3	T1	f103r.11	oka	SC	1	shedy	okain	chey	broad	dar oteey otain lol shedy okain chey qorain shey otoy qokeol key daikhyky
+IT	3	T1	f103r.11	qora	CS	1	chey	qorain	shey	broad,sameTail	dar oteey otain lol shedy okain chey qorain shey otoy qokeol key daikhyky
+IT	3	T1	f103r.16	seda	SC	2	sholkar	sedaiin	cheey	broad	dshol sholkar sedaiin cheey rar okeey shefhedy opcheol oteedy tchey shky
+IT	3	T1	f103r.19	qoka	SC	2	shey	qokaiin	chedy	broad,broad_qok	okaiin chey qoy shey qokaiin chedy qokain oteol lkar okaral lkldy lr
+IT	3	T1	f103r.25	qoka	SC	1	shey	qokain	chckhey	broad,broad_qok	dar shey qokain chckhey chey kain chedal okeeey qoodain okain oteey ol
+IT	3	T1	f103r.31	oka	CS	2	chal	okaiin	shckhy	broad	soiin eeol kaiin chal okaiin shckhy qokal shdar shchdy okaiin chty
+IT	3	T1	f103r.31	oka	SC	2	shchdy	okaiin	chty	broad	soiin eeol kaiin chal okaiin shckhy qokal shdar shchdy okaiin chty
+IT	3	T1	f103r.35	ka	CS	1	chey	kain	sheol	broad	qokeear chain olain chey kain sheol shedain qokeedy ykeedy lcheg
+IT	3	T1	f103r.38	loka	CS	1	checkhy	lokain	shedy	broad	otechedy qokain shcthy chckhy lokeedy checkhy lokain shedy okeey
+IT	3	T1	f103v.6	qoka	SC	2	shedy	qokaiin	chedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	doin shey qokeedy cheol qoeeor lshor qoky shedy qokaiin chedy qokam
+IT	3	T1	f103v.28	oka	SC	1	shey	okain	chey	broad,sameTail	daiin checkhy ykeey shckhy oteal shey okain chey okeedy por aiin y
+IT	3	T1	f103v.42	ka	SC	1	shey	kain	chey	broad,sameTail	yshey shey kain chey rar arol chsaly
+IT	3	T1	f103v.43	qoka	CS	2	chckhey	qokaiin	shckhy	broad,broad_qok	orain chckhey qokaiin shckhy shtal opchy lkeedy chdy lchedy
+IT	3	T1	f103v.46	qoka	SC	1	shol	qokain	chckhy	broad,broad_qok	tain shol qokain chckhy rorol chdy raly oraiin chary
+IT	3	T2	f104r.32	ka	CS	2	cheol	kaiin	shoda	broad	ysheeody qoete okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd
+IT	3	T2	f104r.32	lka	SC	2	shoda	lkaiin	cheodain	broad	ysheeody qoete okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd
+IT	3	T2	f104v.6	qoka	SC	1	shedy	qokain	cheedy	broad,edy,broad_qok,edy_qok	solchd shol sheol qokchy qoko l chedy shedy qokain cheedy cpheo opchedy qotody
+IT	3	T2	f104v.17	ora	SC	1	sheedy	orain	cheol	broad	ycheechy cheey cheos air otkchedy cholkchy qotchdy qotol sheedy orain cheol
+IT	3	T2	f104v.22	yta	SC	2	sheos	ytaiin	cheytal	broad	ytchedy qokchedy qotchy qokchedy qokchd lsaiin qchor sheos ytaiin cheytal
+IT	3	T3	f105v.21	qoka	SC	2	sheey	qokaiin	cheotdaiin	broad,broad_qok	ykeeo daiim sheey qokaiin cheotdaiin qoekeeykeody qopaiin or aiikam
+IT	3	T3	f105v.23	qopda	SC	2	shees	qopdaiin	chodr	broad	tcholkaiin odal kl chees aiiin shees qopdaiin chodr alkeey paradam
+IT	3	T3	f105v.34	da	SC	2	sheeo	daiin	chsd	broad	sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain
+IT	3	T4	f106r.20	qoka	CS	2	cheey	qokaiin	shaiin	broad,broad_qok	ytaiin cheey qokaiin shaiin qokeedy sail chedy cheodal qochedy qokaiin
+IT	3	T4	f106r.25	qoka	SC	1	shear	qokain	chees	broad,broad_qok	soraiin cheeo lo lchey qokaiin shedy okain shear qokain chees ykarain
+IT	3	T4	f106v.2	ychta	SC	1	sheeodar	ychtain	chor	broad	daiin al sheeodar ychtain chor otar qokar okar shed sheo keor ain amchy
+IT	3	T4	f106v.7	qota	SC	2	shokaiin	qotaiin	chodar	broad	soy sheolshody chain shol kain shokaiin qotaiin chodar ail dal dar loror
+IT	3	T4	f106v.36	qoka	SC	2	sheedy	qokaiin	cholkaiin	broad,broad_qok	sol sheedy qokaiin cholkaiin
+IT	3	T5	f107r.10	cheeda	SC	2	sheal	cheedaiin	chey	broad	yteedy qokeedy okeol lchedy qokal lor sheal cheedaiin chey sair alom
+IT	3	T5	f107r.28	a	SC	2	sheees	aiin	cheey	broad	kar aiin chl cholor sheees aiin cheey otchy lkaiin ykaiin ykal kal
+IT	3	T5	f107r.31	oka	CS	2	chdy	okaiin	sheykal	broad	daiin sheol chdy okaiin sheykal shy kl al kal chdy raiin chain yols
+IT	3	T5	f107v.10	ta	CS	1	chokedy	tain	shedy	broad	shodaiin shey qokair qokaiin chokedy tain shedy
+IT	3	T5	f107v.26	qoka	SC	1	sheor	qokain	cheody	broad,broad_qok	oraiin sheor qokain cheody qokain otal okaiin olkeeor ar al oldy
+IT	3	T5	f107v.35	qoka	SC	2	shedy	qokaiin	chedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	polchedy olkeey lkey chcthy lkar shedy qokaiin chedy qokeedy lol
+IT	3	T6	f108r.47	da	CS	1	chockhey	dain	sheol	broad	yched chockhey dain sheol okedy lkeedy oteedy qokeedy ched al keam
+IT	3	T6	f108v.9	okalda	CS	1	chlal	okaldain	sheed	broad	qokeeo dal chedam chlal okaldain sheed lchedy lkeedy chedkel cthdy
+IT	3	T6	f108v.10	leeda	CS	2	cheey	leedaiin	shckhaiin	broad	ol cheey leedaiin shckhaiin okeal okar aral or om shee kaithy chectham
+IT	3	T6	f111r.11	oteeda	CS	1	cheedy	oteedain	sheedy	broad,sameTail,edy	dshey lkeedy lkeedy cheedy oteedain sheedy ar aikhy shkaiin chey daiin dar am
+IT	3	T6	f111r.13	ora	SC	1	shey	orain	chey	broad,sameTail	qosheo lchdy lshedy olkeeedy lr al chr or dain shey orain chey teey cheo daiin
+IT	3	T6	f111r.21	da	CS	1	cheo	dain	sheet	broad	daiin okar ain teey oteey oxor shey chey kydeedy cheo dain sheet ar al l cheotydy
+IT	3	T6	f111r.26	oteoda	SC	2	shecthy	oteodaiin	chedy	broad	soaiin shecthy oteodaiin chedy otedar air ykeey shedain lchedy qokeedy qoteedaiin
+IT	3	T6	f111r.51	cheokea	SC	1	shey	cheokeain	chl	broad	polkeeo shey cheokeain chl kar r aiin ihar
+IT	3	T6	f111r.52	sa	SC	1	shckhy	sain	chckhy	broad,sameTail	dair al qokeey qokaiin sheal qokeain shckhy sain chckhy char aiin alom
+IT	3	T6	f111r.53	ka	SC	1	shkeey	kain	chaiin	broad	yshe aiin okshdy shkeey kain chaiin alol shey qokaiin chcthy dain
+IT	3	T6	f111r.53	qoka	SC	2	shey	qokaiin	chcthy	broad,broad_qok	yshe aiin okshdy shkeey kain chaiin alol shey qokaiin chcthy dain
+IT	3	T6	f111v.10	qoka	SC	1	shey	qokain	chear	broad,broad_qok	soiin shed qoksheo lor cheo lol aiin shey qokain chear qoteol shcthy ldy
+IT	3	T6	f111v.13	oka	SC	2	sheaiin	okaiin	chckhy	broad	sheaiin okaiin chckhy cheol kedy chetar okaiin shal lchdal tedy tar amd
+IT	3	T6	f111v.13	oka	CS	2	chetar	okaiin	shal	broad	sheaiin okaiin chckhy cheol kedy chetar okaiin shal lchdal tedy tar amd
+IT	3	T6	f111v.16	qoka	SC	1	sheol	qokain	chckhey	broad,broad_qok	qokain sheol qokain chckhey lchedy okar al qotal shedy otain far aiin am
+IT	3	T6	f111v.17	qoka	SC	1	sheey	qokain	chkal	broad,broad_qok	solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain
+IT	3	T6	f111v.19	qoka	SC	1	shey	qokain	char	broad,broad_qok	qokaiin cheal tain qokain shey qokain char shcthey qoky chy qokaiin
+IT	3	T6	f111v.20	qota	CS	1	chedy	qotain	shcthy	broad	shain qokal shar qoteal qotain chedy qotain shcthy qokshedy qotain ar
+IT	3	T6	f111v.27	ota	SC	1	sheey	otain	ches	broad	ol sheey tsheey olkar sheey otain ches shy qokl chey qokl cheor ldar llo
+IT	3	T6	f111v.29	ota	CS	1	cheopaiin	otain	shedy	broad	polkiin cheopaiin otain shedy pchedy opcheedy qokain chcfhey otchey lldy
+IT	3	T6	f111v.30	qoka	SC	1	sheekain	qokain	chechey	broad,broad_qok	shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
+IT	3	T6	f111v.36	oka	SC	2	shain	okaiin	chey	broad	shain okaiin chey qokar ar ar ain olr ar olor
+IT	3	T6	f111v.39	qoka	SC	1	shey	qokain	chedy	broad,broad_qok	dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+IT	3	T5	f112v.25	ota	SC	2	shedy	otaiin	cheedy	broad,edy	pchdaiin shedy otaiin cheedy qokeeey lkeeedy cheey lor eeedy qokeey
+IT	3	T5	f112v.40	da	SC	2	shchy	daiin	cheolor	broad	y cheol lchedy chckhy cheolchal shchy daiin cheolor okain chedy daiin
+IT	3	T4	f113r.32	shka	SC	2	shodaiin	shkaiin	chcthal	broad	shodaiin shkaiin chcthal okshedy otal okaiin cphoal otain okaiin chedy qotal
+IT	3	T4	f113v.14	qota	SC	2	sheey	qotaiin	chor	broad	dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal okaiin olo
+IT	3	T4	f113v.16	qoka	CS	1	chdain	qokain	sheor	broad,broad_qok	daiin chl lkeey lkaiin chdain qokain sheor okalchedy qokar olkam ar
+IT	3	T3	f114r.27	da	CS	2	cheeo	daiin	sheedy	broad	cheeo daiin sheedy qodaiin ksam chodal olchedy
+IT	3	T3	f114v.2	cheda	CS	1	chedol	chedain	shedy	broad	dshedal qoteody choddy otol chedal otain chedol chedain shedy qotched dl
+IT	3	T3	f114v.32	cheta	CS	2	cheoaiin	chetaiin	sheeodain	broad	ycheol oleeey cheoaiin chetaiin sheeodain
+IT	3	T2	f115v.31	qota	SC	1	sheey	qotain	chety	broad	pchdair opchdy qopor iirchal sheey qotain chety rodain opchepy shokchy
+IT	3	T1	f116r.19	qota	SC	1	sheedy	qotain	chetar	broad	porchey sheedy qotain chetar qotar ar arody chcthy rain otey oty dain
+IT	3	T1	f116r.21	qoka	SC	1	sheey	qokain	chal	broad,broad_qok	sairol sheey qokain chal qol chl lrain okain shckhy dtal orchcthdy lty
+IT	3	T1	f116r.22	qoka	SC	1	shekchy	qokain	chedy	broad,broad_qok	dol shedy shekchy qokain chedy otar okalain shcthy oteey dar chedy lg
+IT	3	T1	f116r.30	qoka	SC	1	shey	qokain	chcthy	broad,broad_qok	saraiin shey qokain chcthy okar air ollain okaly
+IT	3	T1	f116r.38	oka	SC	1	shey	okain	chedy	broad	daiin qokeey lshey qokain chkar shey okain chedy qokeedy raiin shy
+IT	3	T1	f116r.47	qora	SC	1	shky	qorain	chckhey	broad	osain shky qorain chckhey qokey lkechy okeey okal chedkaly
+ZL	1	A4	f5r.5	qoa	SC	2	shody	qoaiin	cholols	broad	tchy shody qoaiin cholols sho qotcheo daiin shodaiin
+ZL	1	A2	f7v.4	da	CS	1	choschy	dain	sho	broad	choteeeb oeear choschy dain sho kshy shol deees dol
+ZL	1	A1	f8v.2	shea	CS	2	chor	sheaiin	shor	broad,sameTail	chor sheaiin shor chykchy otaiin
+ZL	1	A1	f8v.4	da	SC	2	shealy	daiin	chary	broad	chean cthar shealy daiin chary
+ZL	1	A1	f8v.12	chchota	SC	2	shear	chchotaiin	chal	broad	shear chchotaiin chal daiin
+ZL	1	B2	f10r.6	ta	CS	2	chy	taiin	shy	broad,sameTail	chy taiin shy
+ZL	1	C3	f19r.3	tda	SC	2	shy	tdaiin	chol	broad	oscheor shy tdaiin chol dor yky
+ZL	1	C4	f21r.9	tsha	SC	2	sho	tshaiin	chkaiin	broad	okaiin sho tshaiin chkaiin
+ZL	1	C4	f21v.4	choda	SC	2	sho	chodaiin	choty	broad	sho chodaiin choty chol daiin daiin chty
+ZL	1	D4	f29r.7	qoka	SC	2	shokchy	qokaiin	choety	broad,broad_qok	qokchy chol shokchy qokaiin choety
+ZL	1	D4	f29v.6	cha	CS	2	chol	chaiin	shaiin	broad	dchor chol chaiin shaiin cthod
+ZL	1	D1	f32v.3	da	SC	2	shor	daiin	chckhy	broad	shor daiin chckhy dsho dain daiin s
+ZL	1	D1	f32v.5	da	CS	2	chokchy	daiin	shy	broad	chokchy daiin shy chor qo kaiin dain
+ZL	2	E2	f39r.8	qoka	SC	2	shedy	qokaiin	chkeey	broad,broad_qok	lchedy shedy qokaiin chkeey fchedy okam
+ZL	2	E2	f39r.13	qoka	SC	2	shey	qokaiin	chor	broad,broad_qok	ytor chdar shey qokaiin chor kar sheolkedy otedy tedy
+ZL	1	F2	f42r.7	ksha	CS	2	chy	kshaiin	shotaiin	broad	pcho chy kshaiin shotaiin cham shan
+ZL	1	F2	f42r.11	da	CS	2	chody	daiin	shol	broad	qotor cho chody daiin shol ctheey dar
+ZL	1	F2	f42r.12	choka	SC	2	shol	chokaiin	choeky	broad	dcheey chol shol chokaiin choeky
+ZL	2	F3	f43r.8	da	CS	1	chedy	dain	shy	broad	ytchedy chedy cheody shy qoiiin sheeeky chedy dain shy ykolor
+ZL	2	F3	f43v.4	a	CS	1	chees	ain	shy	broad	chees ain shy qocthedy chey qokar checkhy okam
+ZL	2	F3	f43v.8	da	CS	2	chody	daiin	sheody	broad	shetcheodchs ochedy oteody chedy chody daiin sheody ykar chef
+ZL	1	F2	f47r.1	da	SC	2	shol	daiin	chdy	broad	oly sheaiin shol daiin chdy
+ZL	1	G3	f54r.5	okeoda	SC	1	sh	okeodain	chokey	broad	sar sh okeodain chokey
+ZL	5	H1	f66v.4	da	SC	2	shokeshy	daiin	cheos	broad	shokeshy daiin cheos chety dol chckhy dal
+ZL	2	M1	f75r.10	qoka	SC	1	shey	qokain	chckhy	broad,broad_qok	shey qokain chckhy dy otey tedy lchedy
+ZL	2	M1	f75v.49	oka	SC	1	shey	okain	chedy	broad	por shey okain chedy qolsheol olchedy
+ZL	2	M2	f76r.17	lka	CS	1	chol	lkain	shedy	broad	chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro
+ZL	2	M2	f76v.32	qota	SC	1	sheey	qotain	chedy	broad	tain sheey qotain chedy qokaiin chedy taiin chckhedy otol oty
+ZL	2	M3	f77r.16	qoka	CS	2	chedy	qokaiin	shedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	sshedy qotaiin chedy qokaiin shedy qolcheedy qokeedy lol
+ZL	2	M3	f77r.23	qoka	SC	2	sheoky	qokaiin	chedy	broad,broad_qok	sheoky qokaiin chedy lchedy olshedy qokeedy chedy
+ZL	2	M3	f77r.35	qoka	CS	1	chedy	qokain	sheedy	broad,edy,broad_qok,edy_qok	solkeey okaiin chedy qokain sheedy qokaiin chedaiin chealy
+ZL	2	M3	f77r.35	qoka	SC	2	sheedy	qokaiin	chedaiin	broad,broad_qok	solkeey okaiin chedy qokain sheedy qokaiin chedaiin chealy
+ZL	2	M5	f80r.16	qoka	CS	1	chedy	qokain	shecthy	broad,broad_qok	solchedy qokeedy qokar ol chedy qokain shecthy qokeedy saltar chkain oty
+ZL	2	M5	f80r.18	qoka	SC	1	sheol	qokain	chety	broad,broad_qok	paiin sheol qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam
+ZL	2	M5	f80r.29	qoka	CS	1	chedy	qokain	shedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	okchey qoky chedy qokain shedy qol sheey qokal
+ZL	2	M5	f80r.30	qoka	CS	1	chcthy	qokain	shedy	broad,broad_qok	dshedy qokal chcthy qokain shedy okaiin shey dainol
+ZL	2	M5	f80r.43	oka	CS	1	checkhy	okain	sheckhy	broad,sameTail	sor sheckhy qokar checkhy okain sheckhy qokeey ly
+ZL	2	M5	f80r.44	qokolka	SC	1	shckhy	qokolkain	chedy	broad	qokain shckhy qokolkain chedy qokain checthy lor
+ZL	2	M5	f80r.46	olka	CS	1	cheey	olkain	shedy	broad	qokain cheey olkain shedy qokain orol s
+ZL	2	M5	f80r.48	qoka	SC	2	sheoky	qokaiin	cheey	broad,broad_qok	sal shy loiin cheey qotl shety sheoky qokaiin cheey ram
+ZL	2	M5	f80r.50	sa	CS	2	chey	saiin	shety	broad	lol chey saiin shety okaiiin sheor tchey lkaiin okainy
+ZL	2	M5	f80v.3	ota	CS	2	chcthy	otaiin	sheeky	broad	schedy qolchedy qokaiin chcthy otaiin sheeky qol
+ZL	2	M5	f80v.11	qota	SC	1	sheckhy	qotain	chedy	broad	qokar olky rorcheey sheckhy qotain chedy rol
+ZL	2	M5	f80v.12	qoka	SC	1	shey	qokain	chedy	broad,broad_qok	shey qokain chedy qokol olkain
+ZL	2	M5	f80v.20	da	CS	2	cheey	daiin	shey	broad	ysheeyqorar ol cheey daiin shey qokaiin ol okaiin
+ZL	2	M3	f82r.1	da	CS	2	cheey	daiin	shey	broad	okeeor cheey daiin shey
+ZL	2	M3	f82r.6	qota	SC	2	sheky	qotaiin	chedol	broad	sar shedy qol shedaiin sheckhy okal sheky qotaiin chedol
+ZL	2	M3	f82v.16	ra	CS	2	cheey	raiin	shes	broad	qokedy lchey cheey raiin shes qokchey qokain okal dy lchedam
+ZL	2	M3	f82v.30	qoka	CS	1	chey	qokain	shedy	broad,broad_qok	pol olor chey qokain shedy qokaiin olchesy ol r aindar
+ZL	2	M2	f83r.2	qoka	CS	2	cheey	qokaiin	shol	broad,broad_qok	sol cheey qokaiin shol lchs shey qoteedy rches ar chedy dor
+ZL	2	M2	f83r.4	da	CS	2	chkedy	daiin	shetar	broad	qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy
+ZL	2	M2	f83r.4	qeka	SC	2	shedy	qekaiin	chedy	broad,sameTail,exact,edy	qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy
+ZL	2	M2	f83r.11	qoka	SC	2	shedy	qokaiin	chkain	broad,broad_qok	sor shedy qokaiin chkain shcthey qokedy okair sheedy lchedy lo
+ZL	2	M2	f83r.39	ka	SC	1	shey	kain	chckhal	broad	qokain shey kain chckhal
+ZL	2	M2	f83v.5	qota	SC	1	shedy	qotain	chedy	broad,sameTail,exact,edy	qokal shedy qotain chedy chedol daiin otaiin shedy qokeedy okaiin
+ZL	2	M2	f83v.17	qoka	CS	2	cheeal	qokaiin	sheol	broad,broad_qok	qokain cheeal qokaiin sheol qokear cheedy olcheey qokal
+ZL	2	M2	f83v.27	qoka	SC	2	shedy	qokaiin	cheeky	broad,broad_qok	dsheol cheol shedy qokaiin cheeky lols
+ZL	2	M1	f84r.20	qoka	SC	2	shckhedy	qokaiin	checthy	broad,broad_qok	psholpchcfhdy qokeedy dy qokedy daiin shckhedy qokaiin checthy dar checthy am
+ZL	2	M1	f84r.28	oka	CS	1	chkedy	okain	shedy	broad	or ckhedy chkedy okain shedy qokolchedy olain
+ZL	2	M1	f84r.30	ra	CS	1	chetey	rain	shedy	broad	ykeedy chetey rain shedy shekam
+ZL	2	M1	f84v.37	qoka	CS	2	chckhy	qokaiin	shey	broad,broad_qok	chckhy qokaiin shey dain qokeey daiin okaiin qokal dys
+ZL	2	N1	f86v6.15	ola	SC	2	shckhor	olaiin	chdy	broad	shol shotaiin shckhor olaiin chdy qokain odaiiin cheor
+ZL	2	N1	f86v6.26	sheka	SC	2	shor	shekaiin	chedy	broad	saiin shor shekaiin chedy cholkeog qokchy orchcthy olteedydar otar aim
+ZL	2	N1	f86v5.30	choda	CS	2	chey	chodaiin	shedy	broad	odaiin otchees chey chodaiin shedy otal kchol shy olkeeeary
+ZL	2	N1	f86v3.24	qoka	SC	2	shedy	qokaiin	chdy	broad,broad_qok	shedy qokaiin chdy otar otaiin ykaiin
+ZL	1	O2	f88v.23	da	SC	2	sheol	daiin	chees	broad	qoky sheol daiin chees aiin chokar
+ZL	1	O2	f89v2.20	oka	CS	2	chey	okaiin	shy	broad	dol dair chey okaiin shy daiin odor sheos aiin daikeody qokorar sheody qoko ltcheody otal
+ZL	3	Q2	f94v.10	okcha	CS	2	cheey	okchaiin	shy	broad	cheey okchaiin shy tararain
+ZL	3	Q2	f95r1.2	qoka	CS	2	chdy	qokaiin	shdy	broad,sameTail,broad_qok,sameTail_qok	ol chdy chdy qokaiin shdy qokaiin
+ZL	3	Q2	f95r2.2	chka	SC	1	shody	chkain	chol	broad	daiin shody chkain chol chckhy otain oty oteedy
+ZL	3	Q2	f95v1.5	oda	SC	2	shedy	odaiin	chey	broad	otal shedy odaiin chey
+ZL	3	T1	f103r.11	qora	CS	1	chey	qorain	shey	broad,sameTail	dar oteey otain lolshedy okain chey qorain shey otoy qokeol key
+ZL	3	T1	f103r.19	qoka	SC	2	shey	qokaiin	chedy	broad,broad_qok	okaiin chey qoy shey qokaiin chedy qokain oteol lkar okaral lkldy lr
+ZL	3	T1	f103r.31	oka	CS	2	chal	okaiin	shckhy	broad	soiin chol kaiin chal okaiin shckhy qokal shdar shchdy okaiin chty
+ZL	3	T1	f103r.31	oka	SC	2	shchdy	okaiin	chty	broad	soiin chol kaiin chal okaiin shckhy qokal shdar shchdy okaiin chty
+ZL	3	T1	f103r.35	ka	CS	1	chey	kain	sheol	broad	chain olain chey kain sheol shedain qokeedy
+ZL	3	T1	f103r.38	loka	CS	1	checkhy	lokain	shedy	broad	otechedy qokain shcthy chckhy lokeedy checkhy lokain shedy okeey
+ZL	3	T1	f103v.6	qoka	SC	2	shedy	qokaiin	chedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	dain shey qokeedy cheol qoeeor lshor qoky shedy qokaiin chedy qokam
+ZL	3	T1	f103v.43	qoka	CS	2	chckhey	qokaiin	shckhy	broad,broad_qok	orain chckhey qokaiin shckhy
+ZL	3	T1	f103v.46	qoka	SC	1	shol	qokain	chckhy	broad,broad_qok	tain shol qokain chckhy rorol chdy raly osaiin chary
+ZL	3	T2	f104r.32	ka	CS	2	cheol	kaiin	shoda	broad	okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd
+ZL	3	T2	f104r.32	lka	SC	2	shoda	lkaiin	cheodain	broad	okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd
+ZL	3	T2	f104v.6	qoka	SC	1	shedy	qokain	cheedy	broad,edy,broad_qok,edy_qok	solchd shol sheol qokchy qoka l chedy shedy qokain cheedy cpheo apchedy qotady
+ZL	3	T2	f104v.22	yta	SC	2	sheor	ytaiin	chey	broad	qchor sheor ytaiin chey tal
+ZL	3	T2	f104v.26	qoda	SC	2	sheey	qodaiin	chodar	broad	ysheor sheey qodaiin chodar chochs
+ZL	3	T3	f105v.34	da	SC	2	sheeo	daiin	chsd	broad	sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkldain
+ZL	3	T4	f106r.20	qoka	CS	2	cheey	qokaiin	shaiin	broad,broad_qok	ytaiin cheey qokaiin shaiin qokeedy
+ZL	3	T4	f106r.25	qoka	SC	1	shear	qokain	chees	broad,broad_qok	soraiin cheeo lo lchey qokaiin shedy okain shear qokain chees ykarain
+ZL	3	T4	f106v.7	qota	SC	2	shokaiin	qotaiin	chodar	broad	dy chain shol kain shokaiin qotaiin chodar
+ZL	3	T4	f106v.36	qoka	SC	2	sheedy	qokaiin	cholkaiin	broad,broad_qok	sol sheedy qokaiin cholkaiin
+ZL	3	T5	f107r.10	cheeda	SC	2	sheal	cheedaiin	chey	broad	yteedy qokeedy okeol lchedy qokal lor sheal cheedaiin chey sair
+ZL	3	T5	f107r.28	a	SC	2	sheees	aiin	cheey	broad	kar aiin chl cholor sheees aiin cheey otchy lkaiin ykaiin ykalkal
+ZL	3	T5	f107r.31	oka	CS	2	chdy	okaiin	sheykal	broad	daiin sheol chdy okaiin sheykal shy kl al kal chdy
+ZL	3	T5	f107v.10	ta	CS	1	chokedy	tain	shedy	broad	shodaiin shey qokair qokaiin chokedy tain shedy
+ZL	3	T5	f107v.26	qoka	SC	1	sheor	qokain	cheody	broad,broad_qok	oraiin sheor qokain cheody qokain otal okaiin
+ZL	3	T5	f107v.35	qoka	SC	2	shedy	qokaiin	chedy	broad,sameTail,exact,edy,broad_qok,sameTail_qok,exact_qok,edy_qok	polchedy olkeey lkey chcthy lkar shedy qokaiin chedy qokeedy lol
+ZL	3	T6	f108r.47	da	CS	1	chockhey	dain	sheol	broad	yched chockhey dain sheol okedy lkeedy oteedy qokeedy
+ZL	3	T6	f108v.9	okalda	CS	1	chlal	okaldain	sheed	broad	chedam chlal okaldain sheed lchedy
+ZL	3	T6	f108v.10	leeda	CS	2	cheey	leedaiin	shckhaiin	broad	ol cheey leedaiin shckhaiin okeal okar
+ZL	3	T6	f111r.11	oteeda	CS	2	cheedy	oteedaiin	sheedy	broad,sameTail,edy	dshey lkeedy lkeedy cheedy oteedaiin sheedy ar
+ZL	3	T6	f111r.13	ara	SC	1	shey	arain	chey	broad,sameTail	shey arain chey teey cheodaiin
+ZL	3	T6	f111r.21	da	CS	1	cheo	dain	sheet	broad	cheo dain sheet ar
+ZL	3	T6	f111r.26	oteoda	SC	2	shecthy	oteodaiin	chedy	broad	soaiin shecthy oteodaiin chedy otedar
+ZL	3	T6	f111r.52	sa	SC	1	shckhy	sain	chckhy	broad,sameTail	qokeey qokaiin sheal qokeain shckhy sain chckhy char aiin alom
+ZL	3	T6	f111v.10	qoka	SC	1	shey	qokain	chear	broad,broad_qok	shey qokain chear qoteol shcthy ldy
+ZL	3	T6	f111v.11	shedaita	CS	1	chedkain	shedaitain	shalg	broad	otain otedy qokain chedkain shedaitain shalg
+ZL	3	T6	f111v.13	oka	CS	2	chetar	okaiin	shal	broad	chetar okaiin shal
+ZL	3	T6	f111v.17	qoka	SC	1	sheey	qokain	chkal	broad,broad_qok	solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain
+ZL	3	T6	f111v.19	qoka	SC	1	shey	qokain	char	broad,broad_qok	qokaiin cheal tain qokain shey qokain char shcthey qoky chy qokaiin
+ZL	3	T6	f111v.20	qota	CS	1	chedy	qotain	shcthy	broad	shain qokal shar qoteal qotain chedy qotain shcthy qokshedy qotain ar
+ZL	3	T6	f111v.27	ota	SC	1	sheey	otain	ches	broad	ol sheey tsheey alkar sheey otain ches shy qokl chey qoklcheor
+ZL	3	T6	f111v.29	ota	CS	1	cheopaiin	otain	shedy	broad	polkiin cheopaiin otain shedy pchedy opcheedy qokain chcfhey
+ZL	3	T6	f111v.30	qoka	SC	1	sheekain	qokain	chechey	broad,broad_qok	shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
+ZL	3	T6	f111v.36	oka	SC	2	shain	okaiin	chey	broad	shain okaiin chey qokar ar ar ain olr ar olor
+ZL	3	T6	f111v.39	qoka	SC	1	shey	qokain	chedy	broad,broad_qok	dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+ZL	3	T5	f112v.25	ota	SC	2	shedy	otaiin	cheedy	broad,edy	pchdaiin shedy otaiin cheedy qokeeey
+ZL	3	T5	f112v.40	da	SC	2	shchy	daiin	cheolor	broad	lchedy chckhy cheolchal shchy daiin cheolor okain chedy daiin
+ZL	3	T4	f113r.32	shka	SC	2	shodaiin	shkaiin	chcthal	broad	shodaiin shkaiin chcthal okshedy otal okaiin cphoal otain okaiin chedy qotal
+ZL	3	T4	f113v.14	qota	SC	2	sheey	qotaiin	chor	broad	dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal
+ZL	3	T3	f114v.2	cheda	CS	1	chedol	chedain	shedy	broad	dshedal qoteody choddy otol chedal otain chedol chedain shedy qotched dl
+ZL	3	T3	f114v.7	cheda	CS	2	chedky	chedaiin	shod	broad	s aiin chedky chedaiin shod chokchedy
+ZL	3	T3	f114v.32	cheta	CS	2	cheoaiin	chetaiin	sheeodain	broad	oleey cheoaiin chetaiin sheeodain
+ZL	3	T2	f115v.11	choda	SC	2	shorail	chodaiin	chkol	broad	tchdor shorail chodaiin chkol chkchol qotched qotchey dpchedy
+ZL	3	T2	f115v.31	qota	SC	1	sheey	qotain	chety	broad	pchdair opchedy qopor iirchal sheey qotain chety rodaiin opchepy shokchy
+ZL	3	T1	f116r.19	qota	SC	1	sheedy	qotain	chetar	broad	porchey sheedy qotain chetar qotar ar arody chcthy rain otey
+ZL	3	T1	f116r.21	qoka	SC	1	sheey	qokain	chal	broad,broad_qok	sairol sheey qokain chal qol chl
+ZL	3	T1	f116r.22	qoka	SC	1	shekchy	qokain	chedy	broad,broad_qok	dol shedy shekchy qokain chedy otar okalain shcthy oteey dar chedy lg
+ZL	3	T1	f116r.30	qoka	SC	1	shey	qokain	chcthy	broad,broad_qok	saraiin shey qokain chcthy okar
+ZL	3	T1	f116r.38	oka	SC	2	shey	okaiin	chedy	broad	daiin qokeey lshey qokaiin chkar shey okaiin chedy qokeedy raiin shy
+ZL	3	T1	f116r.47	qora	SC	1	shky	qorain	chckhey	broad	osain shky qorain chckhey qokey lkechy okeey okal chedkaly

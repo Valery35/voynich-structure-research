@@ -1,0 +1,7 @@
+first	second	edge	word	baseline	context	fraction_edge_wins
+Boiardo	Ariosto	56.47	55.42	49.14	49.95	0.8
+Celsus2	Celsus5	54.99	55.35	52.74	53.35	0.4
+Avicenna1	Avicenna2	60.06	62.21	44.82	47.8	0.15
+Cucina1	Cucina2	60.98	74.51	43.06	49.45	0.0
+IT2	IT3	71.14	53.21	28.28	28.32	1.0
+ZL2	ZL3	69.78	53.79	28.16	28.27	1.0
