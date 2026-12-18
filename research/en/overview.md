@@ -48,7 +48,26 @@ The book was in Prague in the seventeenth century. Jan Marek Marci sent it to At
 
 ## Six sections of the manuscript
 
-ASTRA proposes that part of the book served as a medical reference. The herbal may describe medicinal plants, the pharmaceutical section may list ingredients, and the final quire may contain recipes. How the astronomical charts, bathing scenes and cosmological diagrams relate to these sections remains unclear.
+<a id="hypothesis"></a>
+
+### ASTRA’s central hypothesis
+
+We propose that the Voynich manuscript served as an illustrated guide to preparing medicines and carrying out treatments. The choice of remedy and the timing of treatment may have reflected the medical and astrological beliefs of the period. Some entries may also have served as teaching material.
+
+**Which ingredients? How much? How should they be prepared? How should the remedy be used? When?**
+
+The section names follow the illustrations and page layouts. The table gives our interpretation of what each section may have been for.
+
+| Section | Proposed purpose |
+|---|---|
+| [Herbal](#herbal) | Which plants to use in remedies |
+| [Pharmaceutical](#pharmacy) | Which parts of the plant to select and how to process them |
+| [Recipes](#entries) | Which ingredients to combine and in what quantities |
+| [Biological (bathing scenes)](#baths) | How to apply a remedy during or after bathing, for example as a wash, a compress or a rub |
+| [Astronomy and astrology](#stars) | When to gather ingredients, administer a remedy or perform a procedure |
+| [Cosmological](#cosmos) | How the compilers understood the natural world and the effects of medicines |
+
+If the bathing scenes show treatments and the zodiac diagrams indicate suitable times, we might find shared terms in an entry for a remedy and beside the relevant illustrations. A test would be to use the entry to pick out a specific bathing scene and zodiac diagram from several similar examples.
 
 The same layout can recur in different parts of the book. The examples below follow the present binding. Select any image to open the Yale scan.
 
@@ -157,7 +176,7 @@ Of [30 selected labels](https://astra-voynich.burblingblock8.chatgpt.site/cards.
 
 ## Medicine and proposed numbers
 
-**Why consider medicine?** The herbal might describe plants, the illustrated lists might identify ingredients, and the final quire might explain their use. We could test that link by identifying an ingredient and its quantity independently in several entries. No dose has yet been established.
+**How could we verify a dose?** We would need to identify the same ingredient and its quantity independently in several entries. No dose has yet been established.
 
 In the trial model, the endings `an / ain / aiin / aiiin` correspond to levels I / II / III / IV. We supplied the Roman numerals. For `cheody` the table gives “II, object, II” and “III, object, III.” The initial q also disappears, so the two records differ in more than stroke count.
 
@@ -195,7 +214,7 @@ Scribes working from a faulty table could reproduce the same mistake. In a [simu
 
 We can show where a label recurs in a paragraph, which words vary between repeated forms and which conventions different scribes share. These observations let us index passages for comparison across folios.
 
-ASTRA proposes that the compilers assembled an illustrated reference book on natural substances, their properties and uses. It may also have served for teaching. One test would be to select the correct drawing from several similar ones using the text of a previously unexamined entry. The book’s purpose, language and individual word meanings remain unresolved.
+ASTRA proposes that the book covers medicinal ingredients, preparation, methods of treatment and timing. The bathing scenes may illustrate procedures and the zodiac diagrams may serve as a calendar for treatment. The meanings of individual words, the language and the purpose of the book remain unresolved.
 
 ## Sources and supporting data
 
