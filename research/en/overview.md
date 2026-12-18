@@ -2,23 +2,55 @@
 
 **ASTRA · Overview based on stages 1–432** · [Русский](../ru/overview.md) · [Website](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
 
-The Voynich manuscript is an illustrated book from the fifteenth century. Its text remains undeciphered, so researchers use the drawings and page layouts to distinguish six broad sections.
+The Voynich manuscript is a book made of calfskin parchment. It measures about 22.5 × 16 cm and is roughly 5 cm thick. Its 102 surviving leaves form 18 sewn gatherings, or quires. Yale University’s Beinecke Library holds the book under the shelfmark [MS 408](https://collections.library.yale.edu/catalog/2002046).
 
-ASTRA proposes that part of the book served as a medical reference. The herbal may describe medicinal plants, the pharmaceutical section may list ingredients, and the final quire may contain recipes. How the astronomical charts, bathing scenes and cosmological diagrams relate to these sections remains unclear.
+The text remains undeciphered. Researchers distinguish six broad sections by their illustrations and page layouts. [Binding and foliation](#binding).
 
 [Herbal](#herbal) · [Astronomy and zodiac](#stars) · [Bathing scenes](#baths) · [Cosmology](#cosmos) · [Pharmacy](#pharmacy) · [Recipes?](#entries)
 
-## The book and its owners
+<a id="binding"></a>
 
-Yale University’s Beinecke Library holds the manuscript under the shelfmark [MS 408](https://collections.library.yale.edu/catalog/2002046). The closed book measures about 23 × 16 cm. Some leaves unfold into much larger diagrams. Radiocarbon analysis dates the parchment samples to 1404–1438. The date of the writing remains unknown.
+## How the book was sewn
+
+A typical quire began as four pieces of parchment, each about 32 × 23 cm. The binder folded them in half, nested them and sewed through the common fold. This made eight leaves, or sixteen pages. In the first quire the outer sheet forms leaves **1 and 8**. The next two sheets form **2 and 7** and **3 and 6**. The sewing runs down the centre fold between leaves **4 and 5**.
+
+Wider sheets accommodated large drawings. Extra folds brought the edges inside the covers. The [nine-rosette diagram](#cosmos) is one example.
+
+### What the dates tell us
+
+In 2009 the University of Arizona tested four samples from separate parchment sheets. The combined [radiocarbon results](https://www.voynich.nu/origin.html#creation) date the parchment to **1404–1438** with 95% probability. The dates of the writing, drawing and first binding remain uncertain. The present [flexible parchment cover](https://www.voynich.nu/descr.html#cover) dates from the eighteenth or nineteenth century. In the 1960s conservators reinforced the binding with leather thongs.
+
+### Why the last leaf is numbered 116
+
+The manuscript has two [numbering systems](https://www.voynich.nu/origin.html#numbers). The quire numbers probably date from the fifteenth century. Another hand numbered the leaves. The shapes of the digits allow only a broad date between the fifteenth and seventeenth centuries.
+
+Each **leaf** received one number, written at the upper right of the open book with all foldouts closed. Researchers add letters to identify individual pages.
+
+- `f96r` is the front of leaf 96. The letters stand for *folio* (leaf) and *recto* (front).
+- `f96v` is the back of the same leaf (*verso*). Turn the leaf and you will see `f96v` on the left and `f99r` on the right. Leaves 97 and 98 are missing.
+- In `f89v2.7`, find the second [foldout panel](https://www.voynich.nu/descr.html#folios) on the back of leaf 89, counting leftwards from the spine. The number after the dot identifies a position in the transcription.
+
+### Missing leaves and possible binding errors
+
+Of the 116 numbered leaves, [14 are missing](https://www.voynich.nu/descr.html#miss) — 12, 59–64, 74, 91–92, 97–98 and 109–110. Stubs of leaves 12 and 74 survive at the spine. Cut marks are visible on [leaf 75](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg). Quires 16 and 18 are missing altogether.
+
+In the centre of the last quire, `f108v` now faces `f111r`. The numbering suggests that a folded sheet forming leaves 109 and 110 once lay between them. Four pages of text may therefore have separated entries that now appear side by side.
+
+The [quire number](https://www.voynich.nu/descr.html#sign) usually appears on the back of the last leaf. On foldout quire 9 the number would occupy its usual position if the sheet were sewn through a different fold. This raises the possibility of a binding error. The mark alone cannot establish the original order of the leaves.
+
+<a id="the-book-and-its-owners"></a>
+
+## Ownership history
 
 The book was in Prague in the seventeenth century. Jan Marek Marci sent it to Athanasius Kircher in Rome. In his covering letter, Marci repeated a story that Rudolf II had bought it for 600 ducats. Marci had not witnessed the sale. In 1912 Wilfrid Voynich acquired the manuscript from the Jesuits in Italy. In 1969 Hans Kraus gave it to Yale. [Provenance sources](https://astra-voynich.burblingblock8.chatgpt.site/report.html#sources).
 
-**Finding a passage.** In `f89v2.7`, 89 is the folio, v means verso, 2 identifies the panel and 7 is the position in the transcription. The letter r means recto. In forms such as `sheol`, the Latin letters represent written signs in the EVA transcription system. Their pronunciation is unknown. [Examples and notation](https://astra-voynich.burblingblock8.chatgpt.site/report.html#terms).
+**Reading the transcription.** In forms such as `sheol`, the Latin letters represent written signs in the EVA transcription system. Their pronunciation is unknown. [Examples and notation](https://astra-voynich.burblingblock8.chatgpt.site/report.html#terms).
 
 ## Six sections of the manuscript
 
-There are gaps in the foliation. The same layout can recur in different parts of the book. The examples below follow the present binding. Select any image to open the Yale scan.
+ASTRA proposes that part of the book served as a medical reference. The herbal may describe medicinal plants, the pharmaceutical section may list ingredients, and the final quire may contain recipes. How the astronomical charts, bathing scenes and cosmological diagrams relate to these sections remains unclear.
+
+The same layout can recur in different parts of the book. The examples below follow the present binding. Select any image to open the Yale scan.
 
 <a id="herbal"></a>
 
