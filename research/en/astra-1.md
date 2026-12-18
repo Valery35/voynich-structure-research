@@ -184,7 +184,7 @@ Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether a
 
 Twelve zodiac diagrams preserve ten month names. Aries has two April inscriptions and Taurus has two May inscriptions. January and February are missing from the surviving sequence. The contents of the lost folio 74 are unknown.
 
-Two fifteenth-century calendars in French provide the comparison. The Walters Art Museum holds both the [Hours of the Use of Amiens, W.262](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/metadata.xml), folios 3r–12r, and the [Book of Hours W.269](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/metadata.xml), folios 6r–15r. Select a folio number or a French word to inspect the scan.
+Two fifteenth-century calendars in French provide the comparison. The Walters Art Museum holds both the [Hours of the Use of Amiens, W.262](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W262_tei.xml), folios 3r–12r, and the [Book of Hours W.269](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W269_tei.xml), folios 6r–15r. Select a folio number or a French word to inspect the scan.
 
 | Month and sign | Folios | Voynich | W.262 | W.269 |
 |---|---|---|---|---|
@@ -205,7 +205,30 @@ The Voynich readings follow [René Zandbergen’s table](https://www.voynich.nu/
 
 **June and August.** The outer scale of a [fourteenth-century French astrolabe](https://brunelleschi.imss.fi.it/galileopalazzostrozzi/object/AnonymousFrenchGearedAstrolabeZoom.html) reads jong, a [parallel noted in 2012](https://voynichanalysis.wordpress.com/2012/03/25/about-month-names/). W.269 reads juing. The Anglo-Norman Dictionary gives [joing and jung](https://anglo-norman.net/entry/juin_1) as well as [augst](https://anglo-norman.net/entry/august). Related forms thus circulated beyond continental France. Both calendars read avril, leaving the two Voynich occurrences of aberil without an exact match here.
 
-**Region and date.** The annotations fit northern French writing traditions. Picardy and the neighbouring [County of Hainaut](https://en.wikipedia.org/wiki/County_of_Hainaut), then part of the Holy Roman Empire, merit comparison. The Use of Amiens identifies the liturgical practice of the Book of Hours. It cannot locate the Voynich annotator. Two calendars cannot establish how rare these forms were elsewhere.
+<a id="mons-tournai"></a>
+
+### Mons and Tournai in the fifteenth century
+
+The museum links the calendar of [W.267](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W267_tei.xml) from Hainaut (c. 1450–1460) to Mons through local feasts, including that of St Waltrude, patron saint of Mons. The catalogue tentatively assigns [W.263](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W263_tei.xml) (c. 1440–1450) to Tournai. Its calendar includes feasts associated with the dioceses of Tournai and Cambrai. Both cities are in present-day Belgium. The feasts alone cannot locate the workshops.
+
+| Month | Voynich | Mons · W.267 | Tournai (?) · W.263 |
+|---|---|---|---|
+| March | mars | [mars](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000400_sap.jpg) | [mars](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000011_sap.jpg) |
+| April | aberil | [avril](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000014_sap.jpg) | [avril](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000012_sap.jpg) |
+| May | may | [may](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000016_sap.jpg) | [may](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000013_sap.jpg) |
+| June | jong | [juing](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000018_sap.jpg) | [juing](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000014_sap.jpg) |
+| July | iollet | [jullet](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000020_sap.jpg) | [jullet](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000015_sap.jpg) |
+| August | augst | [aoust](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000022_sap.jpg) | [aoust](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000016_sap.jpg) |
+| September | septe[m]b[re] | [septembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000024_sap.jpg) | […](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000017_sap.jpg) |
+| October | octe[m]bre | [octembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000026_sap.jpg) | [octobre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000018_sap.jpg) |
+| November | nove[m]bre | [novembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000028_sap.jpg) | [novembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000019_sap.jpg) |
+| December | decebre | [decembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000030_sap.jpg) | [decembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000020_sap.jpg) |
+
+The September heading in W.263 is too faint to read confidently. The ellipsis marks that gap. Links in both tables open the corresponding scans.
+
+June and July read juing and jullet in both calendars. The proposed Voynich readings jong and iollet differ from these forms. We checked selected months in a third manuscript, [W.277](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W277_tei.xml) (c. 1480, possibly Tournai). June on folio 9r appears to read [jung](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000023_sap.jpg). October on 13r reads [octembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000031_sap.jpg). Even the two books tentatively linked to Tournai thus differ in their spelling of October.
+
+**Region and date.** The annotations fit northern French writing traditions. Picardy and the neighbouring [County of Hainaut](https://en.wikipedia.org/wiki/County_of_Hainaut), then part of the Holy Roman Empire, merit comparison. The Use of Amiens identifies the liturgical practice of the Book of Hours. It cannot locate the Voynich annotator. The spelling octembre occurs in Amiens and in the calendar for Mons. It cannot distinguish Picardy from Hainaut.
 
 Zandbergen attributes the month names to a later hand. The [radiocarbon interval of 1404–1438](https://www.voynich.nu/origin.html#creation) applies to the parchment. A fifteenth-century date for the annotations is possible, but later dates remain open. [Evidence from Prague](https://www.voynich.nu/history.html) dates to the early seventeenth century. No documented route leads from the Low Countries to Prague. The language of the main text remains unknown.
 

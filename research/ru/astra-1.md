@@ -184,7 +184,7 @@
 
 На 12 зодиакальных диаграммах сохранились названия десяти месяцев. Овну соответствуют две подписи апреля, Тельцу — две подписи мая. Январь и февраль в сохранившейся части книги отсутствуют. Содержание утраченного листа 74 неизвестно.
 
-Рядом с подписями Войнича приведены названия месяцев из двух французских календарей XV века. В собрании Уолтерса это [часослов W.262](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/metadata.xml) по обряду Амьена, листы 3r–12r, и [часослов W.269](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/metadata.xml), листы 6r–15r. Нажмите на номер листа или французское слово, чтобы проверить чтение по скану.
+Рядом с подписями Войнича приведены названия месяцев из двух французских календарей XV века. В собрании Уолтерса это [часослов W.262](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W262_tei.xml) по обряду Амьена, листы 3r–12r, и [часослов W.269](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W269_tei.xml), листы 6r–15r. Нажмите на номер листа или французское слово, чтобы проверить чтение по скану.
 
 | Месяц и знак | Листы | Войнич | W.262 | W.269 |
 |---|---|---|---|---|
@@ -205,7 +205,30 @@
 
 **Июнь и август.** На [французской астролябии XIV века](https://brunelleschi.imss.fi.it/galileopalazzostrozzi/object/AnonymousFrenchGearedAstrolabeZoom.html) на внешней шкале читается jong. Эту параллель [отметили в 2012 году](https://voynichanalysis.wordpress.com/2012/03/25/about-month-names/). В W.269 стоит juing. Англо-нормандский словарь приводит [joing и jung](https://anglo-norman.net/entry/juin_1), а также [augst](https://anglo-norman.net/entry/august). Таким образом, близкие написания бытовали и за пределами континентальной Франции. В обоих часословах для апреля читается avril. Повторенное у Войнича aberil остается без точной пары в этих календарях.
 
-**Регион и дата.** Приписки согласуются с северной французской письменной традицией. Для проверки этой гипотезы интересны Пикардия и соседнее [графство Эно](https://en.wikipedia.org/wiki/County_of_Hainaut), входившее в Священную Римскую империю. Амьенский обряд указывает на назначение часослова. По нему нельзя установить, где писали в рукописи Войнича. Два календаря не позволяют оценить, насколько редки эти формы в других областях.
+<a id="mons-tournai"></a>
+
+### Монс и Турне в XV веке
+
+В часослове [W.267](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W267_tei.xml) из Эно (около 1450–1460) музей связывает календарь с Монсом по праздникам местных святых, в том числе Вальдетруды, покровительницы города. Для [W.263](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W263_tei.xml) (около 1440–1450) каталог предполагает Турне. В его календаре встречаются праздники епархий Турне и Камбре. Оба города сегодня находятся в Бельгии. Где именно переписали каждый часослов, по праздникам установить нельзя.
+
+| Месяц | Войнич | Монс · W.267 | Турне (?) · W.263 |
+|---|---|---|---|
+| Март | mars | [mars](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000400_sap.jpg) | [mars](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000011_sap.jpg) |
+| Апрель | aberil | [avril](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000014_sap.jpg) | [avril](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000012_sap.jpg) |
+| Май | may | [may](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000016_sap.jpg) | [may](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000013_sap.jpg) |
+| Июнь | jong | [juing](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000018_sap.jpg) | [juing](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000014_sap.jpg) |
+| Июль | iollet | [jullet](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000020_sap.jpg) | [jullet](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000015_sap.jpg) |
+| Август | augst | [aoust](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000022_sap.jpg) | [aoust](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000016_sap.jpg) |
+| Сентябрь | septe[m]b[re] | [septembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000024_sap.jpg) | […](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000017_sap.jpg) |
+| Октябрь | octe[m]bre | [octembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000026_sap.jpg) | [octobre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000018_sap.jpg) |
+| Ноябрь | nove[m]bre | [novembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000028_sap.jpg) | [novembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000019_sap.jpg) |
+| Декабрь | decebre | [decembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000030_sap.jpg) | [decembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000020_sap.jpg) |
+
+В W.263 заголовок сентября слишком бледный для уверенного чтения. Многоточие отмечает этот пропуск. Во всех таблицах ссылки ведут на снимки соответствующих страниц.
+
+Июнь и июль в обоих календарях читаются как juing и jullet. Формы Войнича jong и iollet отличаются от них. В третьем часослове, [W.277](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W277_tei.xml) (около 1480, предположительно Турне), мы проверили отдельные месяцы. На листе 9r июнь похож на [jung](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000023_sap.jpg), на 13r октябрь читается как [octembre](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000031_sap.jpg). Таким образом, даже в двух книгах, предположительно связанных с Турне, октябрь написан по-разному.
+
+**Регион и дата.** Приписки согласуются с северной французской письменной традицией. Для проверки этой гипотезы интересны Пикардия и соседнее [графство Эно](https://en.wikipedia.org/wiki/County_of_Hainaut), входившее в Священную Римскую империю. Амьенский обряд указывает на назначение часослова. По нему нельзя установить, где писали в рукописи Войнича. Форма octembre встречается и в Амьене, и в календаре для Монса. Она не позволяет выбрать между Пикардией и Эно.
 
 Зандберген относит названия месяцев к более поздней руке. [Радиоуглеродный интервал 1404–1438](https://www.voynich.nu/origin.html#creation) относится к пергаменту. XV век допустим и для приписок, но более позднюю дату исключить нельзя. [Пражские свидетельства](https://www.voynich.nu/history.html) относятся к началу XVII века. Путь книги из Нидерландов в Прагу документально не установлен. Язык основного текста остается неизвестным.
 
