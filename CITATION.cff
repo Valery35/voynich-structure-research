@@ -6,7 +6,8 @@ type: software
 authors:
   - name: "Valery35"
     website: "https://github.com/Valery35"
-version: "1.0.8"
+version: "1.0.9"
+doi: "10.5281/zenodo.25252699"
 date-released: 2026-12-18
 license: MIT
 keywords:

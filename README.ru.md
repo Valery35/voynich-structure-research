@@ -20,6 +20,8 @@
 
 [Карточка растения · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#f96r) · [Сравнить II и III](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html#degrees)
 
+[Как менялась гипотеза ASTRA](research/ru/logic.md#ideas467) · Как отличить привычку писца от ошибки в общей таблице? Как проверить, обозначают ли черты количество, дозу или степень свойства?
+
 ### 03 · [Научный отчет](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html)
 
 **Что можно проверить?** Мы проверили, можно ли по записям второго писца предсказать порядок слов у третьего и наоборот. В тесте с двумя вариантами ответа модель набрала 69–72% баллов. На f89v2 только одна читаемая подпись повторяется в тексте. В отчете по этапам 1–432 мы разобрали шесть предполагаемых числовых обозначений на f96r и сравнили их с описаниями у Авиценны. [Текст на GitHub](research/ru/astra-1.md) · [Таблицы 422–432](experiments/422-432/)
@@ -34,7 +36,7 @@
 
 **Короткометражная комедия · 78 секунд** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.0.8](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.8) · [Zenodo 1.0.7 · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
+[ASTRA 1.0.9](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.9) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
 
 ### Независимая проверка
 

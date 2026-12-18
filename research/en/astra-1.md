@@ -28,6 +28,12 @@ In two passages after `qokeey`, the count of i strokes plus the selected o total
 
 Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open.
 
+**[How the ASTRA hypothesis changed](logic.md#ideas467)**
+
+How can we distinguish a scribal habit from a mistake in a shared table? Do the strokes count objects, specify doses or grade properties?
+
+If a substitution follows one scribe across sections, we first test personal habit. If several hands share it on the same group of bifolios, we test a common exemplar. Numerical readings need external checks. We compare an index with picture order, a count with visible parts and a dose with proportions in recurring recipes. The function of these entries remains uncertain.
+
 [Six labels and three paragraphs on f77r](467.md)
 
 

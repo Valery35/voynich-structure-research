@@ -22,6 +22,8 @@ How can we tell whether two entries concern the same plant? We trace recurring l
 
 [Plant entry · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [Compare II and III](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#degrees)
 
+[How the ASTRA hypothesis changed](research/en/logic.md#ideas467) · How can we distinguish a scribal habit from a mistake in a shared table? Do the strokes count objects, specify doses or grade properties?
+
 ### 03 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
 
 **What can we verify?** Across Hands 2 and 3, word order scores 69–72% in a two-choice test. Only one legible label on f89v2 recurs in its running text. The report examines six possible numerical positions on f96r and tests proposed meanings against Avicenna. [GitHub](research/en/astra-1.md)
@@ -36,7 +38,7 @@ Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it 
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.0.8](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.8) · [Zenodo 1.0.7 · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
+[ASTRA 1.0.9](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.9) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
 
 ### Independent verification
 

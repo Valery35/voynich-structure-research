@@ -16,6 +16,40 @@ We examined which parts of an entry recur across scribal hands and whether these
 
 **[30 illustrated entries →](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)** · [cpheor](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cpheor) · [sheol](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#sheol) · [cheody](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cheody) · [oky](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#oky)
 
+<a id="ideas467"></a>
+
+## How the ASTRA hypothesis changed
+
+### Did the book have a single exemplar?
+
+We initially searched for parallel passages in the hope of recovering a continuous source text. We found the pair `otaiin otain` on f72r1, f78v and f106v. No three-word sequence spanned all three in this test. What if the compilers received drawings, lists and separate instructions and decided how to arrange the chapters as they wrote?
+
+The same item might have a short label in a drawing, a place in a list and a separate account of its use. That link is testable. If a label names an item, it should help identify the correct description among several similar entries. A common word alone gives little leverage.
+
+### Why might scribes differ?
+
+Imagine a master handing over a table of signs. Each scribe makes a personal copy. Misreading a single row could produce a recurring substitution without any further copying mistakes. Alternatively, the scribes might have agreed on a few shared rules and devised their own abbreviations. New material might have arrived in batches.
+
+These accounts make different predictions. A stable substitution by one hand across sections would favor personal habit. The same change across hands on a group of bifolios would warrant checking for a shared exemplar. An isolated slip, an uncertain modern reading and a systematic substitution require different explanations. The historical error rate is unknown.
+
+### What could a drawing convey?
+
+In our working model the herbal helps identify a plant, a drawing of a plant part helps select raw material, a recipe describes preparation and a bathing scene shows application. Zodiac diagrams might indicate timing. Cosmological diagrams might explain why the compilers associated celestial phenomena with plant properties and treatment outcomes. We have yet to link a particular remedy to a particular day and diagram.
+
+A later month annotation could have helped readers navigate a finished book. Both Aries diagrams read `aberil` and both Taurus diagrams read `may`. Identifying the language of these annotations would still leave the main text to be investigated separately.
+
+### How many kinds of quantity are we trying to read?
+
+A number beside a plant could identify an illustration, count parts, specify a dose or grade a property. We can check an index against object order, a count against a drawing, a dose against proportions in related preparations and a grade against repeated descriptions of the same property. Repeating a word offers another possibility to test. Three occurrences of `qotedy` per paragraph on f77r do not imply that it means “three times.”
+
+A teaching example might show a procedure in full before abbreviating it. To distinguish an exercise from an ordinary list, earlier examples should predict a missing part of the next example on another bifolio. We cannot yet identify any scribe as a teacher.
+
+### What did the comparison with Avicenna change?
+
+The Canon describes pouring water on a person and also on the bathhouse floor to generate steam. On f77r it therefore matters where a stream goes and whether it touches a figure. On f75v several similar labels sit beside a single pool. They might distinguish participants, ways of delivering water or properties of the liquid. A first test on other folios would ask whether a label changes with the direction of a stream when the position of the figure stays the same.
+
+[ASTRA 467 · f77r](467.md)
+
 ## f96r · Plant with a drooping head
 
 **Herbal · Hand 1 · Currier A · 13 lines**

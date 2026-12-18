@@ -1,5 +1,9 @@
 # Change log · История версий
 
+## 1.0.9 · 2026-12-18
+
+How the ASTRA hypothesis changed / Как менялась гипотеза ASTRA. [1.0.8 DOI](https://doi.org/10.5281/zenodo.25387190)
+
 ## 1.0.8 · 2026-12-18
 
 Bilingual supplement 433–467 and reproducible f77r analysis. / Обзор 433–467 и проверка повторов на f77r.
