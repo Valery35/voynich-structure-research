@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ASTRA-500 · How one word’s ending predicts the next word’s opening</title><meta name="description" content="We tested two versions of Alex Bouchard’s generator on 260 simulated texts. In Currier B the gap between n and l endings was 40.9 percentage points. The largest gap in 30 texts from version 6 was 3.9 points."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><style>article{max-width:920px;margin:4rem auto;padding:0 5%;font:1.13rem/1.65 Plex,system-ui;color:#183735;overflow-wrap:anywhere}article h1{font:600 clamp(2.1rem,5vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em}article h2{font:600 1.75rem/1.2 Georgia,serif;margin:2.5rem 0 1rem}article a{color:#943b23;text-decoration:underline}article code{font-size:.92em}article .scroll{overflow:auto}article table{border-collapse:collapse;font-size:1rem;width:100%;white-space:nowrap}article td,article th{padding:.55rem;border-bottom:1px solid #c5c6b7}article tbody tr:last-child{background:#dcece4;font-weight:600}header nav{flex-wrap:wrap}</style></head><body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="overview.html">Manuscript</a><a href="logic.html" >Logic</a><a href="report.html" >Report</a><a href="archive.html" >Research</a><a href="literature.html" >Essays & fiction</a></nav><div class="langs"><a href="500.html">EN</a> / <a href="500.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header><article><h1 id="astra-500--how-one-words-ending-predicts-the-next-words-opening">ASTRA-500 · How one word’s ending predicts the next word’s opening</h1>
+<p><a href="500.ru.html">Русский</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/500.html">Web edition</a> · <a href="https://github.com/Valery35/voynich-structure-research">Valery35 / ASTRA</a></p>
+<p>We tested two versions of Alex Bouchard’s generator on 260 simulated texts. In Currier B the gap between n and l endings was 40.9 percentage points. The largest gap in 30 texts from version 6 was 3.9 points.</p>
+<h2 id="what-we-measured">What we measured</h2>
+<p>The manuscript contains forms such as <code>kar</code>, <code>okar</code> and <code>qokar</code>. Our previous ASTRA test compared only the first two. Bouchard’s generator can switch <code>o</code> to <code>qo</code> after <code>y</code> and reverse the change after <code>r</code>, <code>l</code>, <code>n</code> or <code>s</code>. We measured <strong>the combined frequency of both prefixed forms</strong>. Switching between them leaves that sum unchanged at this step.</p>
+<p>We took adjacent readable tokens within each line and required the second to match the full expression <code>(qo|o)?[ktl][a-z]+</code>. For each final sign of the preceding token, we calculated the proportion of eligible tokens beginning with either <code>o</code> or <code>qo</code>. Our main measure subtracts the rate after <code>l</code> from the rate after <code>n</code>. EVA represents written signs whose pronunciation is unknown.</p>
+<h2 id="worked-example-for-currier-b">Worked example for Currier B</h2>
+<p>Using the version 6 parser, 1,083 of 1,146 eligible tokens after <code>n</code> have a prefix (94.50%), compared with 622 of 1,161 after <code>l</code> (53.57%). The difference is <strong>40.93 percentage points</strong>. After <code>r</code>, 684 of 778 tokens have a prefix (87.92%), also well above the rate after <code>l</code>.</p>
+<h2 id="comparison-with-generated-texts">Comparison with generated texts</h2>
+<p>Currier A and B are statistical varieties of the script. ZL and IT are two transcriptions of the same manuscript. All entries for the gap are in percentage points. The range gives the minimum and maximum across runs.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Group</th>
+<th>Text</th>
+<th style="text-align: right;">Runs</th>
+<th style="text-align: right;">Manuscript</th>
+<th style="text-align: right;">Model mean</th>
+<th style="text-align: right;">Model range</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>A</td>
+<td>ZL3b</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">13.07</td>
+<td style="text-align: right;">−1.26</td>
+<td style="text-align: right;">−10.34 … 6.22</td>
+</tr>
+<tr class="even">
+<td>v1</td>
+<td>B</td>
+<td>ZL3b</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">41.71</td>
+<td style="text-align: right;">−0.56</td>
+<td style="text-align: right;">−6.93 … 5.30</td>
+</tr>
+<tr class="odd">
+<td>v1</td>
+<td>A</td>
+<td>IT2a</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">10.84</td>
+<td style="text-align: right;">−0.95</td>
+<td style="text-align: right;">−9.11 … 8.46</td>
+</tr>
+<tr class="even">
+<td>v1</td>
+<td>B</td>
+<td>IT2a</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40.74</td>
+<td style="text-align: right;">0.02</td>
+<td style="text-align: right;">−4.41 … 4.48</td>
+</tr>
+<tr class="odd">
+<td>v6</td>
+<td>A</td>
+<td>ZL3b</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">11.94</td>
+<td style="text-align: right;">−0.49</td>
+<td style="text-align: right;">−8.69 … 6.81</td>
+</tr>
+<tr class="even">
+<td>v6</td>
+<td>B</td>
+<td>ZL3b</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">40.93</td>
+<td style="text-align: right;">−0.41</td>
+<td style="text-align: right;">−4.64 … 3.95</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="interpretation">Interpretation</h2>
+<p>The observed gap exceeded the simulated maximum in all six comparisons. The generator’s rule for switching between <code>o</code> and <code>qo</code> leaves a separate choice unexplained. When does a token take either prefix at all? This is an additional ASTRA diagnostic. Bouchard’s own evaluations used different measures.</p>
+<p>We chose the diagnostic after examining the manuscript. The generators draw vocabulary and line lengths from the same material. The ranges are sample extrema. They provide no confidence interval or proof that the manuscript encodes a message. The test assigns no numerical value to <code>o</code> and translates no word.</p>
+<p><strong>Next test.</strong> First model the presence of a prefix given the preceding sign, then choose between <code>o</code> and <code>qo</code>. Fit on one set of bifolia and evaluate on separate bifolia, measuring within-line and cross-line transitions separately. If the gap disappears, a simple writing rule could account for it.</p>
+<h2 id="reproduction">Reproduction</h2>
+<p>Version 1 uses the ASTRA parser, P lines and the 200 most frequent words in each group. We excluded bifolium G2 containing f50r. Each group and transcription has 50 runs with seeds 1–50. Version 6 uses Bouchard’s parser, ZL including G2 and the A settings for both groups. Seeds run from 301 to 330. The version 6 implementation is in <code>fabriquer4.py</code>. Because preprocessing differs, compare each simulation with its own observed baseline.</p>
+<p>From the repository root run <code>python3 experiments/500/replay.py</code> (Python 3.12). The script retrieves the transcriptions and pinned external code, verifies SHA-256 hashes, runs the selected functions and compares the tables with the published results. Review external code before execution. Set <code>ASTRA_INPUTS</code> to a directory of local transcriptions if needed.</p>
+<h2 id="sources-and-data">Sources and data</h2>
+<ul>
+<li>Alex Bouchard · <a href="https://github.com/alxbouchard/voynich-research/commit/816e49d80f5451d258511b551060feb070ea9d41">voynich-research · 816e49d80f5451d258511b551060feb070ea9d41</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/RAPPORT.md">Rapport</a></li>
+<li>v1 · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer.py">fabriquer.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/REGLAGES.json">REGLAGES.json</a></li>
+<li>v6 · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer4.py">fabriquer4.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/REGLAGES6_A.json">REGLAGES6_A.json</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer3.py">fabriquer3.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-26-debuts-de-ligne/debuts.py">debuts.py</a></li>
+<li><a href="https://www.voynich.nu/transcr.html">IVTFF</a> · <a href="https://www.voynich.nu/data/ZL3b-n.txt">Zandbergen–Landini 3b</a> · <a href="https://www.voynich.nu/data/IT2a-n.txt">Takahashi 2a</a></li>
+<li><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/500">ASTRA-500 · Python + CSV</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/500/seeds.csv">v1 CSV</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/500/seeds6.csv">v6 CSV</a></li>
+</ul>
+<h2 id="separate-observation-by-bttp">Separate observation by BTTP</h2>
+<p><a href="https://x.com/BTTP1605/status/2133878142892994909">BTTP</a> pointed out <a href="https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg">f8v.8</a> <code>chol chol chol cthaiin</code> and <a href="https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg">f47r.7</a> <code>cthaiin chol chol chol</code>. Both transcriptions agree. On f35r.11 a single <code>chol</code> precedes <code>cthaiin</code>. The function of the reversed order remains unknown. This observation was separate from the generator test.</p>
+</article></body></html>

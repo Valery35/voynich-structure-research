@@ -1,0 +1,97 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ASTRA-500 · Как окончание слова связано с началом следующего</title><meta name="description" content="Мы проверили две версии генератора Алекса Бушара на 260 искусственных текстах. В группе B разница между окончаниями n и l достигает 40,9 процентного пункта. В 30 текстах шестой версии максимум составил 3,9 пункта."><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><style>article{max-width:920px;margin:4rem auto;padding:0 5%;font:1.13rem/1.65 Plex,system-ui;color:#183735;overflow-wrap:anywhere}article h1{font:600 clamp(2.1rem,5vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em}article h2{font:600 1.75rem/1.2 Georgia,serif;margin:2.5rem 0 1rem}article a{color:#943b23;text-decoration:underline}article code{font-size:.92em}article .scroll{overflow:auto}article table{border-collapse:collapse;font-size:1rem;width:100%;white-space:nowrap}article td,article th{padding:.55rem;border-bottom:1px solid #c5c6b7}article tbody tr:last-child{background:#dcece4;font-weight:600}header nav{flex-wrap:wrap}</style></head><body><header><a class="brand" href="ru.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="overview.ru.html">Рукопись</a><a href="logic.ru.html" >Логика</a><a href="report.ru.html" >Отчет</a><a href="archive.ru.html" >Этапы</a><a href="literature.ru.html" >Литература</a></nav><div class="langs"><a href="500.html">EN</a> / <a href="500.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header><article><h1 id="astra-500--как-окончание-слова-связано-с-началом-следующего">ASTRA-500 · Как окончание слова связано с началом следующего</h1>
+<p><a href="500.html">English</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/500.ru.html">На сайте</a> · <a href="https://github.com/Valery35/voynich-structure-research">Valery35 / ASTRA</a></p>
+<p>Мы проверили две версии генератора Алекса Бушара на 260 искусственных текстах. В группе B разница между окончаниями n и l достигает 40,9 процентного пункта. В 30 текстах шестой версии максимум составил 3,9 пункта.</p>
+<h2 id="что-мы-измеряли">Что мы измеряли</h2>
+<p>В рукописи встречаются формы <code>kar</code>, <code>okar</code> и <code>qokar</code>. В предыдущем опыте ASTRA мы сравнили только первые две. Бушар предложил правило, которое меняет <code>o</code> на <code>qo</code> после <code>y</code> и делает обратную замену после <code>r</code>, <code>l</code>, <code>n</code> или <code>s</code>. Мы проверили, как часто встречаются <strong>обе формы с начальным элементом вместе</strong>. Переключение между ними само по себе эту сумму не меняет.</p>
+<p>В каждой строке мы взяли соседние читаемые слова. Для второго слова выбрали формы, соответствующие выражению <code>(qo|o)?[ktl][a-z]+</code> целиком. После каждого окончания первого слова подсчитали долю форм с <code>o</code> или <code>qo</code> среди всех трех вариантов. Основной показатель — доля после <code>n</code> минус доля после <code>l</code>. Знаки EVA передают написание, их произношение неизвестно.</p>
+<h2 id="пример-расчета-для-группы-b">Пример расчета для группы B</h2>
+<p>При разборе текста по правилам шестой версии после <code>n</code> начальный элемент встречается в 1083 из 1146 случаев (94,50%), после <code>l</code> — в 622 из 1161 (53,57%). Разность составляет <strong>40,93 процентного пункта</strong>. После <code>r</code> получено 684 из 778 (87,92%). Разница с <code>l</code> также велика.</p>
+<h2 id="сравнение-с-генератором">Сравнение с генератором</h2>
+<p>Currier A и B обозначают две статистические разновидности письма. ZL и IT — две транскрипции одной рукописи. Все значения таблицы приведены в процентных пунктах. Диапазон показывает минимум и максимум отдельных запусков.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Версия</th>
+<th>Группа</th>
+<th>Текст</th>
+<th style="text-align: right;">Запуски</th>
+<th style="text-align: right;">Рукопись</th>
+<th style="text-align: right;">Среднее модели</th>
+<th style="text-align: right;">Диапазон модели</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>A</td>
+<td>ZL3b</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">13,07</td>
+<td style="text-align: right;">−1,26</td>
+<td style="text-align: right;">−10,34 … 6,22</td>
+</tr>
+<tr class="even">
+<td>v1</td>
+<td>B</td>
+<td>ZL3b</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">41,71</td>
+<td style="text-align: right;">−0,56</td>
+<td style="text-align: right;">−6,93 … 5,30</td>
+</tr>
+<tr class="odd">
+<td>v1</td>
+<td>A</td>
+<td>IT2a</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">10,84</td>
+<td style="text-align: right;">−0,95</td>
+<td style="text-align: right;">−9,11 … 8,46</td>
+</tr>
+<tr class="even">
+<td>v1</td>
+<td>B</td>
+<td>IT2a</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40,74</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">−4,41 … 4,48</td>
+</tr>
+<tr class="odd">
+<td>v6</td>
+<td>A</td>
+<td>ZL3b</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">11,94</td>
+<td style="text-align: right;">−0,49</td>
+<td style="text-align: right;">−8,69 … 6,81</td>
+</tr>
+<tr class="even">
+<td>v6</td>
+<td>B</td>
+<td>ZL3b</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">40,93</td>
+<td style="text-align: right;">−0,41</td>
+<td style="text-align: right;">−4,64 … 3,95</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="что-следует-из-результата">Что следует из результата</h2>
+<p>Во всех шести сравнениях разница в рукописи выше максимума модели. У генератора есть правило выбора между <code>o</code> и <code>qo</code>. Его недостаточно, чтобы объяснить выбор между формой без начального элемента и суммой двух форм с ним. В таблице приведен новый тест ASTRA. Исходные оценки Бушара относятся к другим показателям.</p>
+<p>Мы выбрали признак после изучения рукописи. Тексты для генератора используют ее словарь и разметку строк. Поэтому диапазон запусков нельзя считать доверительным интервалом, а различие не доказывает осмысленность текста. Мы не установили ни числового значения <code>o</code>, ни перевода слов.</p>
+<p><strong>Следующий опыт.</strong> Сначала выбирать наличие начального элемента по предыдущему знаку, затем выбирать между <code>o</code> и <code>qo</code>. Параметры следует оценить на одних пергаментах, а прогноз проверить на других, отдельно внутри строк и после переноса. Если различие исчезнет, его можно будет объяснить простым правилом записи.</p>
+<h2 id="как-повторить-расчет">Как повторить расчет</h2>
+<p>В первой версии использованы разбор ASTRA, строки типа P и 200 самых частых слов каждой группы. Пергамент G2 с примером f50r исключен. Для каждой группы и транскрипции выполнено 50 запусков с начальными значениями 1–50. В шестой версии использованы разбор Бушара, ZL с G2 и настройки группы A для обеих групп. Начальные значения 301–330. Код шестой версии находится в файле <code>fabriquer4.py</code>. Различия в подготовке данных требуют сравнивать каждую модель со своей строкой таблицы.</p>
+<p>В репозитории выполните <code>python3 experiments/500/replay.py</code> (Python 3.12). Скрипт загружает транскрипции и код из указанного коммита, сверяет SHA-256, запускает проверенные функции и сравнивает таблицы с опубликованными. Перед запуском ознакомьтесь с внешним кодом. Для локальных транскрипций укажите каталог в переменной <code>ASTRA_INPUTS</code>.</p>
+<h2 id="источники-и-данные">Источники и данные</h2>
+<ul>
+<li>Alex Bouchard · <a href="https://github.com/alxbouchard/voynich-research/commit/816e49d80f5451d258511b551060feb070ea9d41">voynich-research · 816e49d80f5451d258511b551060feb070ea9d41</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/RAPPORT.md">Rapport</a></li>
+<li>v1 · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer.py">fabriquer.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/REGLAGES.json">REGLAGES.json</a></li>
+<li>v6 · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer4.py">fabriquer4.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/REGLAGES6_A.json">REGLAGES6_A.json</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication/fabriquer3.py">fabriquer3.py</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-26-debuts-de-ligne/debuts.py">debuts.py</a></li>
+<li><a href="https://www.voynich.nu/transcr.html">IVTFF</a> · <a href="https://www.voynich.nu/data/ZL3b-n.txt">Zandbergen–Landini 3b</a> · <a href="https://www.voynich.nu/data/IT2a-n.txt">Takahashi 2a</a></li>
+<li><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/500">ASTRA-500 · Python + CSV</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/500/seeds.csv">v1 CSV</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/500/seeds6.csv">v6 CSV</a></li>
+</ul>
+<h2 id="отдельное-наблюдение-bttp">Отдельное наблюдение BTTP</h2>
+<p><a href="https://x.com/BTTP1605/status/2133878142892994909">BTTP</a> обратил внимание на <a href="https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg">f8v.8</a> <code>chol chol chol cthaiin</code> и <a href="https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg">f47r.7</a> <code>cthaiin chol chol chol</code>. Обе транскрипции подтверждают эти чтения. На f35r.11 встречается одиночное <code>chol cthaiin</code>. Значение перестановки неизвестно. В расчет модели эти наблюдения как отдельный признак не входили.</p>
+</article></body></html>

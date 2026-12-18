@@ -12,6 +12,10 @@ ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-cen
 
 How can we tell whether two entries concern the same plant? We trace recurring labels, compare the order of information and check which patterns survive a change of hand.
 
+**[ASTRA-500 · How one word’s ending predicts the next word’s opening](https://astra-voynich.burblingblock8.chatgpt.site/500.html)**
+
+We tested two versions of Alex Bouchard’s generator on 260 simulated texts. In Currier B the gap between n and l endings was 40.9 percentage points. The largest gap in 30 texts from version 6 was 3.9 points. [Report and data on GitHub](experiments/500/README.md)
+
 ## Project publications
 
 ### 02 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
