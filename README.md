@@ -6,7 +6,7 @@
 
 How the book was sewn, what its six sections depict and which words on folio 103 also appear beside bathing figures and on zodiac wheels. [Read on GitHub](research/en/overview.md)
 
-[Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
+[Research report](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables](experiments/422-432/)
 
 ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.
 
@@ -30,7 +30,7 @@ How can we tell whether two entries concern the same plant? We trace recurring l
 
 **[ASTRA 467 · Six labels and three paragraphs on f77r](https://astra-voynich.burblingblock8.chatgpt.site/467.html)**
 
-Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open. [Report supplement · Stages 433–467](research/en/astra-1.md) · [GitHub](research/en/467.md) · [CSV / Python](experiments/467/)
+Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open. [Baths and treatment methods](research/en/astra-1.md#baths) · [GitHub](research/en/467.md) · [CSV / Python](experiments/467/)
 
 ### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
