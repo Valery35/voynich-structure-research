@@ -182,9 +182,30 @@
 
 ## Календарь и зодиак
 
-На двенадцати диаграммах сохранилось десять разных названий месяцев. Апрель и май встречаются дважды. Содержание утраченного листа 74 неизвестно. На диаграмме Рака f72r3 группа `aiin` есть в семи подписях внешнего кольца, трех среднего и ни в одной внутреннего. Длина подписей также зависит от кольца.
+На 12 зодиакальных диаграммах сохранились названия десяти месяцев. Овну соответствуют две подписи апреля, Тельцу — две подписи мая. Январь и февраль в сохранившейся части книги отсутствуют. Содержание утраченного листа 74 неизвестно.
 
-На обеих диаграммах Овна читается `aberil`, на обеих диаграммах Тельца — `may`. Эти подписи позволяют сопоставить рисунки с месяцами. По языку приписок нельзя определить язык основного текста. Для проверки календарного назначения схем нужна связь между конкретной записью, процедурой и датой. Такую связь мы пока не нашли.
+Нажмите на фрагмент, чтобы открыть полный скан. В предпоследнем столбце приведены наиболее различимые буквы. Многоточие обозначает неясный участок любой длины. При чтении целого слова мы учитывали порядок месяцев. В квадратных скобках даны предполагаемые раскрытия сокращений. Особенно неясно окончание названия сентября.
+
+| Месяц и знак | Оригинал 1 | Оригинал 2 | Видимые буквы | Вероятное чтение |
+|---|---|---|---|---|
+| **Март**<br>Рыбы | [![f70v2](../../docs/months/f70v2.png)](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg)<br>[f70v2](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg) | — | `ma…` | `mars` |
+| **Апрель**<br>Овен | [![f70v1](../../docs/months/f70v1.png)](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg)<br>[f70v1](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg) | [![f71r](../../docs/months/f71r.png)](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg)<br>[f71r](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg) | `ab…l` | `aberil` |
+| **Май**<br>Телец | [![f71v](../../docs/months/f71v.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f71v](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | [![f72r1](../../docs/months/f72r1.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r1](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | `may` | `may` |
+| **Июнь**<br>Близнецы | [![f72r2](../../docs/months/f72r2.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r2](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | — | `…o…g` | `jong` |
+| **Июль**<br>Рак | [![f72r3](../../docs/months/f72r3.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r3](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | — | `…oll…` | `iollet` |
+| **Август**<br>Лев | [![f72v3](../../docs/months/f72v3.png)](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg)<br>[f72v3](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg) | — | `a…g…` | `augst` |
+| **Сентябрь**<br>Дева | [![f72v2](../../docs/months/f72v2.png)](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg)<br>[f72v2](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg) | — | `…b…` | `septe[m]b[re]` |
+| **Октябрь**<br>Весы | [![f72v1](../../docs/months/f72v1.png)](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg)<br>[f72v1](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg) | — | `o…bre` | `octe[m]bre` |
+| **Ноябрь**<br>Скорпион | [![f73r](../../docs/months/f73r.png)](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg)<br>[f73r](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg) | — | `…bre` | `nove[m]bre` |
+| **Декабрь**<br>Стрелец | [![f73v](../../docs/months/f73v.png)](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg)<br>[f73v](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg) | — | `…b…` | `decebre` |
+
+Сканы — [Йельский университет, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046). Для сравнения см. [чтения Рене Зандбергена](https://www.voynich.nu/writing.html#zodiac).
+
+Названия месяцев записаны латиницей. Их написание близко к средневековым французским формам. По языку этих приписок нельзя определить язык основного текста.
+
+На диаграмме Рака f72r3 группа `aiin` есть в семи подписях внешнего кольца, трех среднего и ни в одной внутреннего. Длина подписей также зависит от кольца.
+
+Для проверки календарного назначения схем нужна связь между конкретной записью, процедурой и датой. Такую связь мы пока не нашли.
 
 <a id="update467"></a>
 

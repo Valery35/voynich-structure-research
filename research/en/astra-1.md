@@ -182,9 +182,30 @@ Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether a
 
 ## Calendar and zodiac
 
-Twelve diagrams preserve ten distinct month names. April and May occur twice each. The contents of missing folio 74 remain unknown. On the Cancer diagram f72r3, seven outer labels, three middle labels and no inner labels contain `aiin`. Label length also varies by ring.
+Twelve zodiac diagrams preserve ten month names. Aries has two April inscriptions and Taurus has two May inscriptions. January and February are missing from the surviving sequence. The contents of the lost folio 74 are unknown.
 
-Both Aries diagrams read `aberil` and both Taurus diagrams read `may`. These annotations associate drawings with months. Their language cannot establish that of the main text. Testing a calendar of treatments requires a link between a particular entry, procedure and date. We have yet to find one.
+Select a detail to open the full scan. The visible letters are those we could distinguish most readily. An ellipsis marks an uncertain stretch of any length. We used the sequence of months to propose full readings. Square brackets mark tentative expansions of abbreviations. The ending of September is particularly uncertain.
+
+| Month and sign | Original 1 | Original 2 | Visible letters | Proposed reading |
+|---|---|---|---|---|
+| **March**<br>Pisces | [![f70v2](../../docs/months/f70v2.png)](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg)<br>[f70v2](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg) | — | `ma…` | `mars` |
+| **April**<br>Aries | [![f70v1](../../docs/months/f70v1.png)](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg)<br>[f70v1](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg) | [![f71r](../../docs/months/f71r.png)](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg)<br>[f71r](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg) | `ab…l` | `aberil` |
+| **May**<br>Taurus | [![f71v](../../docs/months/f71v.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f71v](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | [![f72r1](../../docs/months/f72r1.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r1](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | `may` | `may` |
+| **June**<br>Gemini | [![f72r2](../../docs/months/f72r2.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r2](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | — | `…o…g` | `jong` |
+| **July**<br>Cancer | [![f72r3](../../docs/months/f72r3.png)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)<br>[f72r3](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) | — | `…oll…` | `iollet` |
+| **August**<br>Leo | [![f72v3](../../docs/months/f72v3.png)](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg)<br>[f72v3](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg) | — | `a…g…` | `augst` |
+| **September**<br>Virgo | [![f72v2](../../docs/months/f72v2.png)](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg)<br>[f72v2](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg) | — | `…b…` | `septe[m]b[re]` |
+| **October**<br>Libra | [![f72v1](../../docs/months/f72v1.png)](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg)<br>[f72v1](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg) | — | `o…bre` | `octe[m]bre` |
+| **November**<br>Scorpio | [![f73r](../../docs/months/f73r.png)](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg)<br>[f73r](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg) | — | `…bre` | `nove[m]bre` |
+| **December**<br>Sagittarius | [![f73v](../../docs/months/f73v.png)](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg)<br>[f73v](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg) | — | `…b…` | `decebre` |
+
+Scans from [Yale University, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046). Compare [René Zandbergen’s readings](https://www.voynich.nu/writing.html#zodiac).
+
+The month names appear in Latin script. Their spelling resembles medieval French forms. The annotations do not establish the language of the main text.
+
+On the Cancer diagram f72r3, seven outer labels, three middle labels and no inner labels contain `aiin`. Label length also varies by ring.
+
+Testing a calendar of treatments requires a link between a particular entry, procedure and date. We have yet to find one.
 
 <a id="update467"></a>
 
