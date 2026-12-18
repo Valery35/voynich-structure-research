@@ -1,0 +1,55 @@
+IT2a-n.txt 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+split False lines [('Z', 299), ('B', 792), ('L', 110), ('R', 1038)]
+B 1 293 65 -
+L 1 293 18 [('daiin',), ('dy',), ('okaiin',), ('okal',), ('okaly',), ('okar',), ('okedy',), ('okeey',), ('okol',), ('or',), ('ory',), ('otal',), ('otaly',), ('otedy',), ('oteey',), ('otol',), ('otoly',), ('oty',)]
+B 2 65 2 [('or', 'aiin'), ('otaiin', 'otain')]
+L 2 65 0 []
+observed, mean, count>=observed, N: 2 0.5096 326 5000
+B 3 13 0 []
+L 3 13 0 []
+split True lines [('Z', 299), ('B', 792), ('L', 110), ('R', 1038)]
+B 1 293 65 -
+L 1 293 18 [('daiin',), ('dy',), ('okaiin',), ('okal',), ('okaly',), ('okar',), ('okedy',), ('okeey',), ('okol',), ('or',), ('ory',), ('otal',), ('otaly',), ('otedy',), ('oteey',), ('otol',), ('otoly',), ('oty',)]
+B 2 65 2 [('or', 'aiin'), ('otaiin', 'otain')]
+L 2 65 0 []
+observed, mean, count>=observed, N: 2 0.5096 326 5000
+B 3 13 0 []
+L 3 13 0 []
+ZL3b-n.txt bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+split False lines [('Z', 299), ('B', 792), ('L', 110), ('R', 1039)]
+B 1 244 47 -
+L 1 244 17 [('okaiin',), ('okal',), ('okaly',), ('okary',), ('okedy',), ('okeey',), ('okol',), ('olaiin',), ('opal',), ('ory',), ('otain',), ('otal',), ('otaly',), ('otedy',), ('oteedy',), ('oteey',), ('oty',)]
+B 2 29 1 [('otaiin', 'otain')]
+L 2 29 0 []
+observed, mean, count>=observed, N: 1 0.0634 317 5000
+B 3 5 0 []
+L 3 5 0 []
+split True lines [('Z', 299), ('B', 792), ('L', 110), ('R', 1039)]
+B 1 261 56 -
+L 1 261 19 [('o',), ('okaiin',), ('okal',), ('okaly',), ('okary',), ('okedy',), ('okeey',), ('okol',), ('olaiin',), ('opal',), ('ory',), ('otain',), ('otal',), ('otaly',), ('otedy',), ('oteedy',), ('oteey',), ('oty',), ('y',)]
+B 2 44 1 [('otaiin', 'otain')]
+L 2 44 0 []
+observed, mean, count>=observed, N: 1 0.1906 897 5000
+B 3 8 0 []
+L 3 8 0 []
+R 1038 rows or panels, >=3: 7 trio: ['f103r.21']
+at least two of trio: [('f103r.21', ['okaly', 'okedy', 'otal']), ('f112v.5', ['okedy', 'otal'])]
+Z 12 rows or panels, >=3: 4 trio: []
+at least two of trio: [('f72r2', ['okaly', 'otal'])]
+L 11 rows or panels, >=3: 2 trio: []
+at least two of trio: []
+f103r.21 zodiac [('f72r2', ['okaly', 'otal'])]
+f103r.21 bath labels []
+f103v.35 zodiac [('f70v2', ['otaly', 'oty']), ('f72v1', ['okedy', 'okeey'])]
+f103v.35 bath labels [('f75v', ['okeey', 'oty']), ('f84r', ['okedy', 'otaly'])]
+f106v.41 zodiac []
+f106v.41 bath labels [('f75v', ['otedy', 'oteey'])]
+f106v.45 zodiac []
+f106v.45 bath labels [('f75v', ['okeey', 'oteey', 'oty'])]
+f112r.37 zodiac [('f72v1', ['okedy', 'okeey'])]
+f112r.37 bath labels []
+f112v.5 zodiac []
+f112v.5 bath labels []
+f114v.31 zodiac []
+f114v.31 bath labels []
+possible crossing quartets, observed rows, shuffled >= observed, mean: 3 1 29 0.0058

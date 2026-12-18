@@ -4,7 +4,7 @@
 
 ### 01 · [A guide to the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
 
-Explore six sections in eight Yale scans. Compare the herbal, circular diagrams, bathing scenes, vessels and entries marked with stars. [Read on GitHub](research/en/overview.md)
+How the book was sewn, what its six sections depict and which words on folio 103 also appear beside bathing figures and on zodiac wheels. [Read on GitHub](research/en/overview.md)
 
 [Research report through stage 432](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables, stages 422–432](experiments/422-432/)
 

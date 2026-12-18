@@ -1,10 +1,14 @@
 # A guide to the Voynich manuscript
 
-**ASTRA · Overview based on stages 1–432** · [Русский](../ru/overview.md) · [Website](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
+**ASTRA · Overview based on stages 1–433** · [Русский](../ru/overview.md) · [Website](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
 
 The Voynich manuscript is a book made of calfskin parchment. It measures about 22.5 × 16 cm and is roughly 5 cm thick. Its 102 surviving leaves form 18 sewn gatherings, or quires. Yale University’s Beinecke Library holds the book under the shelfmark [MS 408](https://collections.library.yale.edu/catalog/2002046).
 
-The text remains undeciphered. Researchers distinguish six broad sections by their illustrations and page layouts. [Binding and foliation](#binding).
+The book has 18 quires and six conventional sections. A quire consists of leaves sewn along a common fold. Scholars distinguish sections by their illustrations and page layouts. Drawings of plants, for example, occur both at the beginning of the book and again after the circular diagrams and bathing scenes.
+
+We are testing whether these sections formed a single medical guide. Entries on both sides of folio 103 contain words that also appear beside bathing figures and on zodiac wheels. The text remains undeciphered.
+
+[Binding and foliation](#binding) · [Proposed uses of the sections](#hypothesis) · [Folio 103 in detail](#folio103)
 
 [Herbal](#herbal) · [Astronomy and zodiac](#stars) · [Bathing scenes](#baths) · [Cosmology](#cosmos) · [Pharmacy](#pharmacy) · [Recipes?](#entries)
 
@@ -52,7 +56,7 @@ The book was in Prague in the seventeenth century. Jan Marek Marci sent it to At
 
 ### ASTRA’s central hypothesis
 
-We propose that the Voynich manuscript served as an illustrated guide to preparing medicines and carrying out treatments. The choice of remedy and the timing of treatment may have reflected the medical and astrological beliefs of the period. Some entries may also have served as teaching material.
+We propose that the Voynich manuscript served as an illustrated medical guide. A reader might have used the herbal to identify a plant, the drawings of roots and leaves to select the part to use, and a short entry marked with a star to find the ingredients of a remedy. Bathing scenes may have shown how to apply it and zodiac wheels when to administer it. Some entries may also have served as teaching material.
 
 **Which ingredients? How much? How should they be prepared? How should the remedy be used? When?**
 
@@ -67,7 +71,7 @@ The section names follow the illustrations and page layouts. The table gives our
 | [Astronomy and astrology](#stars) | When to gather ingredients, administer a remedy or perform a procedure |
 | [Cosmological](#cosmos) | How the compilers understood the natural world and the effects of medicines |
 
-If the bathing scenes show treatments and the zodiac diagrams indicate suitable times, we might find shared terms in an entry for a remedy and beside the relevant illustrations. A test would be to use the entry to pick out a specific bathing scene and zodiac diagram from several similar examples.
+In the final quire, marginal stars mark the beginnings of entries. On zodiac wheels, stars accompany human figures. To test whether the sections are related, we compared words in the entries with labels beside the figures. [See the comparison on folio 103](#folio103).
 
 The same layout can recur in different parts of the book. The examples below follow the present binding. Select any image to open the Yale scan.
 
@@ -171,6 +175,27 @@ In four lines attributed to Hand 3, a familiar label stands between two identica
 In the Hand 3 sample, the middle word matched a label in 4 of 15 triples with identical outer words and 8 of 222 with different outer words. The corresponding figures were 1 of 10 and 1 of 67 for Hand 1, and 0 of 11 and 3 of 118 for Hand 2. The search began with a known example. Two of the four matches involve `cheody`.
 
 Of [30 selected labels](https://astra-voynich.burblingblock8.chatgpt.site/cards.html), 28 recur in Quire 20. Yet a search for groups of at least three forms across hands yielded 10 matches against a shuffled mean of 11.95. We cannot reliably select a particular drawing from a proposed recipe.
+
+<a id="folio103"></a>
+
+### Folio 103. Recipes, bathing scenes and the zodiac
+
+We compared 299 zodiac labels, 110 labels in the bathing section and 1,038 lines from the final quire recorded in both transcriptions. The three samples share [12 forms](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/433/shared.tsv). For each form we required Takahashi (IT) and Zandbergen and Landini (ZL) to agree on its presence in at least one matching line per section.
+
+**Recto.** The paragraph on [f103r, lines 21–23](https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg) opens with `pcheam`. Words four, seven and ten in its first line are `otal`, `okedy` and `okaly`. None of the 12 forms occurs in the next two lines. Two of the three, `otal` and `okaly`, occur on zodiac wheel f72r2. In the bathing section the three forms appear on separate pages.
+
+**Verso.** Both transcriptions of [f103v.35](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg) give four shared forms in the same order. The excerpt `okeey … oty okedy otaly` omits three intervening words. Each row of the table represents a page of bathing scenes and each column a zodiac wheel.
+
+| Bathing page | Wheel f70v2 | Wheel f72v1 |
+|---|---|---|
+| [f75v](https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg) | `oty` | `okeey` |
+| [f84r](https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg) | `otaly` | `okedy` |
+
+For example, the labels on f75v include both `oty` and `okeey`. On the zodiac wheels they occur separately. Different figures on f70v2 have the labels `oty` and `otaly`, while f72v1 has `okeey` and `okedy`. We constructed this table for comparison. No such table appears in the manuscript.
+
+**Test.** Of 1,038 lines, [seven](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/433/lines.tsv) contain at least three distinct forms from the set of twelve. Only f103v.35 contains four. We shuffled the shared forms within each page of the final quire 5,000 times. In 29 trials a line contained four forms that could likewise be grouped across two bathing pages and two zodiac wheels. We chose the comparison after seeing the example. Independent confirmation requires fresh data.
+
+The matches do not identify a treatment or a date. No adjacent word pair occurs in both sets of short labels and the final quire. The previously noted pair `otaiin otain` at [f78v.31](https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg) occurs in the running text of the bathing section. [Stage 433 methods and data](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/433/README.md).
 
 <a id="medicine"></a>
 
