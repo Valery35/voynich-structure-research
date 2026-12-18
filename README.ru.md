@@ -24,13 +24,17 @@
 
 **Что можно проверить?** Мы проверили, можно ли по записям второго писца предсказать порядок слов у третьего и наоборот. В тесте с двумя вариантами ответа модель набрала 69–72% баллов. На f89v2 только одна читаемая подпись повторяется в тексте. В отчете по этапам 1–432 мы разобрали шесть предполагаемых числовых обозначений на f96r и сравнили их с описаниями у Авиценны. [Текст на GitHub](research/ru/astra-1.md) · [Таблицы 422–432](experiments/422-432/)
 
+**[ASTRA 467 · Шесть подписей и три абзаца на f77r](https://astra-voynich.burblingblock8.chatgpt.site/467.ru.html)**
+
+В каждом абзаце на f77r слово `qotedy` встречается трижды. Один раз в каждом абзаце перед ним стоит `qokeedy`. Обе транскрипции сохраняют этот порядок. Значение слов остается открытым. [Дополнение к отчету · Этапы 433–467](research/ru/astra-1.md) · [GitHub](research/ru/467.md) · [CSV / Python](experiments/467/)
+
 ### 04 · [Эссе и художественный цикл](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
 
 **Кто мог составить книгу?** Пятеро писцов берутся переписать для лекаря книгу. В первый же вечер Пьетро подсчитал, сколько заработает. Книгу обещали принести утром. [GitHub](stories/README.ru.md)
 
 **Короткометражная комедия · 78 секунд** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
+[ASTRA 1.0.8](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.8) · [Zenodo 1.0.7 · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.ru.html)
 
 ### Независимая проверка
 

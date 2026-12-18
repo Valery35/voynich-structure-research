@@ -8,6 +8,29 @@
 
 [Introduction](#intro) · [Notation](#terms) · [Reading the statistics](#stats) · [Materials and methods](#methods) · [Results](#results) · [Conclusions](#conclusions) · [Sources](#sources)
 
+
+
+## Report supplement · Stages 433–467
+
+### 433–437 · Links between sections
+
+Both transcriptions place `otaiin otain` on zodiac diagram f72r1.9, in the bathing section on f78v.31 and in the final quire on f106v.29. No triple spans all three in this test. The unfolded sheet joining f78v and f81r shows connections between pools. The sequence of procedures remains unknown.
+
+### 438–452 · Calendar
+
+Twelve diagrams preserve ten distinct month names. April and May occur twice each. The contents of missing folio 74 remain unknown. On the Cancer diagram f72r3, seven outer labels, three middle labels and no inner labels contain `aiin`. Label length also varies by ring.
+
+### 453–464 · Proposed quantities
+
+In two passages after `qokeey`, the count of i strokes plus the selected o totals three. Other bifolios showed no excess over chance. Only two marked paragraphs in quire 20 begin with `qokeey`. The reading “take” and the proposed dosage units remain hypothetical.
+
+### 465–467 · Three paragraphs on f77r
+
+Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open.
+
+[Six labels and three paragraphs on f77r](467.md)
+
+
 <a id="intro"></a>
 
 ## 1. Introduction

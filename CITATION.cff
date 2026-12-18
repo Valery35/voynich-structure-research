@@ -6,9 +6,8 @@ type: software
 authors:
   - name: "Valery35"
     website: "https://github.com/Valery35"
-version: "1.0.7"
-doi: "10.5281/zenodo.25344700"
-date-released: 2026-12-17
+version: "1.0.8"
+date-released: 2026-12-18
 license: MIT
 keywords:
   - Voynich manuscript

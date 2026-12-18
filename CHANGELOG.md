@@ -1,5 +1,9 @@
 # Change log · История версий
 
+## 1.0.8 · 2026-12-18
+
+Bilingual supplement 433–467 and reproducible f77r analysis. / Обзор 433–467 и проверка повторов на f77r.
+
 ## ASTRA 1.0.7 · 30 illustrated entries / 30 карточек с рисунками
 
 On f107v.26 the text reads `qokain cheody qokain`. On f111v.16 it reads `qokain sheol qokain`. What changes when the frame stays the same? Explore 30 label forms, 33 image crops and 541 sampled lines in IT and ZL. Roman numerals encode a proposed scale of endings. The labels do not establish 30 plant identities.

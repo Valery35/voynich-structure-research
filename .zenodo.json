@@ -1,7 +1,7 @@
 {
   "title": "ASTRA — Voynich Manuscript: Structural Analysis, Generative Models and Information Encoding",
   "upload_type": "software",
-  "description": "<p>Version 1.0.7. On f107v.26 the text reads qokain cheody qokain. On f111v.16 it reads qokain sheol qokain. What changes when the frame stays the same? Explore 30 label forms, 33 image crops and 541 sampled lines in IT and ZL. Roman numerals encode a proposed scale of endings. The labels do not establish 30 plant identities.</p><p>На f107v.26 читается qokain cheody qokain, на f111v.16 — qokain sheol qokain. Что меняется, когда края записи остаются прежними? В справочнике 30 форм подписей, 33 фрагмента рисунков и 541 строка в двух транскрипциях. Римскими цифрами отмечена предполагаемая шкала окончаний. Число разных растений неизвестно.</p><p>The bilingual index covers stages 1–421, including archival notes. The new stage 275 replay reproduces 35 error scenarios on coded pairs from Avicenna. The historical error rate is unknown.</p><p>Двуязычный реестр охватывает этапы 1–421, включая архивные заметки. Для опыта 275 опубликован пересчет 35 сценариев ошибок на парах из «Канона» Авиценны. Историческая частота ошибок неизвестна.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
+  "description": "<p>ASTRA 1.0.8. A bilingual supplement covers studies 433–467. On f77r each paragraph contains qotedy three times and qokeedy qotedy once. The result depends on exact spelling. Includes scans, code and controls. No translation is established.</p><p>Обзор этапов 433–467 и проверка трех абзацев f77r. В каждом трижды встречается qotedy, один раз после qokeedy. При объединении вариантов написания равенство исчезает. Значение слов неизвестно.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
   "creators": [
     {
       "name": "Valery35"
@@ -19,5 +19,5 @@
     "selection bias",
     "рукопись Войнича"
   ],
-  "version": "1.0.7"
+  "version": "1.0.8"
 }

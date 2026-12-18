@@ -1,0 +1,11 @@
+﻿source;test;forward;reverse;best;n_best
+ZL3b;exact;0;0;1;240
+ZL3b;q;1;1;2;240
+ZL3b;qe;1;1;2;240
+ZL3b;part;1;1;2;240
+ZL3b;edit;1;2;3;48
+IT2a;exact;0;0;1;240
+IT2a;q;1;1;2;240
+IT2a;qe;1;1;2;240
+IT2a;part;1;1;2;240
+IT2a;edit;1;2;3;48

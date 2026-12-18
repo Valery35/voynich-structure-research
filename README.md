@@ -26,13 +26,17 @@ How can we tell whether two entries concern the same plant? We trace recurring l
 
 **What can we verify?** Across Hands 2 and 3, word order scores 69–72% in a two-choice test. Only one legible label on f89v2 recurs in its running text. The report examines six possible numerical positions on f96r and tests proposed meanings against Avicenna. [GitHub](research/en/astra-1.md)
 
+**[ASTRA 467 · Six labels and three paragraphs on f77r](https://astra-voynich.burblingblock8.chatgpt.site/467.html)**
+
+Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open. [Report supplement · Stages 433–467](research/en/astra-1.md) · [GitHub](research/en/467.md) · [CSV / Python](experiments/467/)
+
 ### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
 **Who might have made it?** Five scribes agree to copy a physician’s book. That evening Pietro works out how much he will earn. The book is due to arrive in the morning. [GitHub](stories/README.md)
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.0.7](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.7) · [Zenodo · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
+[ASTRA 1.0.8](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.8) · [Zenodo 1.0.7 · DOI 10.5281/zenodo.25344700](https://doi.org/10.5281/zenodo.25344700) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
 
 ### Independent verification
 
