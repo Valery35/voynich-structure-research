@@ -319,11 +319,17 @@ Some patterns persisted after information was lost. A generator produced similar
 
 ## Provenance and limits of attribution
 
+<a id="accounts"></a>
+
 ### Two sums and a small barrel
 
 In [a letter to Athanasius Kircher](https://www.voynich.nu/letters.html#mm65), Jan Marek Marci recounted what Raphael Mnishovsky had told him. Emperor Rudolf II had owned the manuscript and given **600 ducats** to the person who brought it to him. Marci did not name the bearer. He also mentioned an attribution to Roger Bacon, on which he reserved judgment.
 
 [Stefan Guzy](https://ceur-ws.org/Vol-3313/paper16.pdf) followed a second trail through financial records. In 1599 Karl Widemann, a physician in Augsburg, sold Rudolf II a collection of books for **600 Rhenish gulden**. Zacharias Geizkofler helped arrange the transaction. An [entry dated 25 February 1600](https://www.voynich.nu/sources.html#wide) concerning shipping expenses mentions “a small barrel of all manner of curious books.”
+
+The [order of 1 March 1599](https://library.hungaricana.hu/en/view/FHKA_HF_527_1599R_prot/?pg=37&layout=s) and [payment record no. 127](https://www.voynich.nu/sources.html#wide) account for the two amounts. The 500 thalers and 600 Rhenish guilders represent a single payment. The [entry of 25 February 1600](https://library.hungaricana.hu/en/view/FHKA_HF_531_1600E_prot/?pg=43&layout=s) mentions another 24 guilders and names Hans Popp as the recipient of the shipment. The phrase “allerlai selzamen büchern” describes the rare books in the barrel. The entry says nothing about unreadable writing.
+
+On 8 April 1621 Philipp Hainhofer wrote to Duke August about Widemann’s encrypted manuscripts and high prices ([Guzy, section 5, note 50](https://ceur-ws.org/Vol-3313/paper16.pdf)). This was 22 years after the transaction. We can trace Baresch’s book through [Kircher’s reply of 12 March 1639](https://www.voynich.nu/letters.html#ak39) to the lost request of 1637 and through Baresch’s own letter that April.
 
 The number 600 matches. The currencies differ, as do the objects of the two accounts. The price of a collection tells us little about the price of any individual volume. Until someone identifies MS 408 among those books, Widemann remains a candidate for the sale of the manuscript. Whether Bacon’s name ever came up in the negotiations is unknown.
 

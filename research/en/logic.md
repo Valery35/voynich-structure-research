@@ -233,4 +233,20 @@ We tested meaning separately. [Stage 421](../../experiments/421/README.md) compa
 
 We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same object.
 
+<a id="rudolf"></a>
+
+## What did Rudolf II buy?
+
+In 1599 the emperor bought several books from Karl Widemann, a physician in Augsburg. In 1639 Georg Baresch of Prague asked a scholar in Rome to help him read one book. Records survive for both events. Was Baresch’s book among the emperor’s purchases?
+
+**The accounts** give the price as 500 thalers. Zacharias Geizkofler arranged payment in Rhenish guilders, which came to 600. A further 24 guilders secured the release of a small barrel of rare books held in Augsburg. The barrel went to Hans Popp, a courtier. We have no list of its contents.
+
+**In a letter** written in the mid-1660s, Jan Marek Marci repeated a story he had heard from Raphael Mnishovsky. Rudolf had given 600 ducats to the person who brought him the manuscript. Marci gave no name. Over the decades, the price of a collection might have become the price of a single volume in the telling. The figure 600 alone cannot establish that connection.
+
+**When did the book become a mystery?** Around 1637 Baresch sent a sample of the writing to Rome. Two years later he explained that the drawings of plants and stars suggested a medical work to him. We know what one owner made of the book. We have no record of how a seller might have described it to the emperor.
+
+The distinction matters for our account of the scribes. In a century and a half, the book could easily have outlived everyone who knew how to use it. Even if a collector prized it for its mystery, that tells us little about whether the scribes intended to puzzle a future reader.
+
+[Accounts and letters in the research appendix](appendix.md#accounts) · [Fictional interlude — Twenty-Four Guilders](../../stories/README.md#barrel)
+
 [Research report and methods](astra-1.md#findings) · [Locus table](../../experiments/review/loci.tsv) · [Essay](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en) · [Literary cycle](../../stories/README.md)

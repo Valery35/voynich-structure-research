@@ -29,6 +29,64 @@ Many years later, Matteo recalls how a sprig of mint made its way into three sec
 **[We read the Voynich manuscript](first-reading.md)**<br>
 An afterword by a man who was reading other people’s code back in the days of punched cards.
 
+<a id="barrel"></a>
+
+## Twenty-Four Guilders
+
+*Prague, February 1600. A fictional scene. The characters and dialogue are invented. We do not know whether the Voynich manuscript was in the shipment.*
+
+The chief accountant put on his spectacles.
+
+“Have we paid for the books?”
+
+“Last year, sir. Six hundred guilders.”
+
+“What more do they want?”
+
+“Twenty-four. For the little barrel they detained in Augsburg. We had to get it released.”
+
+“Who was executed?”
+
+“Only the barrel, sir.”
+
+The chief accountant took off his spectacles.
+
+“Were the hoops returned to the Treasury?”
+
+The clerk said nothing.
+
+“What sort of books?”
+
+“Rarities of all kinds. I saw one at Herr Popp’s. Herbs, baths, stars. I took it to our physician.”
+
+“What did he say?”
+
+“He recognised the handwriting.”
+
+“Thank God. Whose?”
+
+“He says they all write like that in their first year.”
+
+“Can he read it?”
+
+“He asked to keep it till Easter.”
+
+“Which Easter?”
+
+“I didn’t ask.”
+
+The old man drew the ledger towards him.
+
+“Put it down under ‘Sundry expenses for the carriage of books’. Twenty-four guilders. And in future, if you come across a book nobody can read, bring it straight to me.”
+
+“Can you read secret writing, sir?”
+
+“No, my boy. I can close the books.”
+
+*In April 1639 another letter went to Rome asking for help in reading the book.*
+
+[What did Rudolf II buy? The historical record](../research/en/logic.md#rudolf)
+
 ## On stage and screen
 
 [Much Ado About Nothing](play.md) · Five acts with a six-century interval.

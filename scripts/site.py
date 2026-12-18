@@ -104,6 +104,7 @@ for ru in [False,True]:
    if url.startswith(('https:','#')):return m[0]
    url,sep,frag=url.partition('#')
    target=Path(os.path.normpath(path.parent/url))
+   if target==Path('research')/lang/'appendix.md':return ']('+file('appendix')+sep+frag+')'
    return ']('+next((file(k) for k,v in paths.items() if v==target),base+'/blob/main/'+str(target))+sep+frag+')'
   body=re.sub(r'\]\(([^)]+)\)',link,'\n'.join(md[3:] if i!='report' else md[2:]))
   if i=='literature':
