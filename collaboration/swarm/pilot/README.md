@@ -2,7 +2,7 @@
 
 **Valery35** · [ASTRA](https://github.com/Valery35/voynich-structure-research) · 14 December 2026 · exploratory practice analysis
 
-Does the excess of one-edit neighbours on the preceding line survive removing exact matches and balancing the number of opportunities to match? This extends the measurement in [Voynich Swarm F-021](https://voynichswarm.com/x/F-021.html). The source of the contrast between lags 1 and 4 is Voynich Swarm. ASTRA independently implemented the count and added the two filters below. No new priority, hidden score or decipherment is claimed.
+Does the excess of one-edit neighbours on the preceding line survive removing exact matches and balancing the number of opportunities to match? This extends the measurement in [Voynich Swarm F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389). The source of the contrast between lags 1 and 4 is Voynich Swarm. ASTRA independently implemented the count and added the two filters below. No new priority, hidden score or decipherment is claimed.
 
 ## Reproduce
 

@@ -127,6 +127,14 @@
 
 [Верные решения, ошибки и ничьи](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/order.tsv) · [Контроль из 500 перестановок](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/positions.tsv)
 
+<a id="swarm"></a>
+
+### Похожие слова в соседних строках
+
+В опыте Voynich Swarm [F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389) для каждого слова длиной от четырех знаков искали вариант, отличающийся на один знак. На предыдущей строке такие варианты встречались чаще, чем на четвертой строке выше. Разница составила 2,63 процентного пункта по всей выборке, 0,34 для Currier A ([F-042](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088)) и 3,15 для Currier B ([F-044](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366)). Сравнение с перемешанным текстом подтвердило эффект для B. Для A результат укладывается в случайный разброс. Эти две проверки сами по себе не устанавливают различия между A и B.
+
+В [предварительной проверке ASTRA](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/swarm/pilot) мы исключили точные повторы и уравняли число слов каждой длины, с которыми возможно сравнение. На открытых страницах разница составила 1,95 процентного пункта для ZL и 1,35 для IT. Для IT интервал неопределенности включает ноль. [Журнал Voynich Swarm](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320) · [Сопоставление опытов](https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/swarm/README.ru.md)
+
 <a id="labels"></a>
 
 ## Рисунки, подписи и ссылки

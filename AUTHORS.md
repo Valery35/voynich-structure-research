@@ -18,6 +18,6 @@ For reuse of a result, identify the project, version, commit, stage, transcripti
 
 ## v0.3.0
 
-Valery35 directed the research. The assistant prepared and ran the analyses and helped draft both language versions. The lag comparison follows [Voynich Swarm F-021](https://voynichswarm.com/x/F-021.html). The exact-match filter and candidate balancing here are ASTRA’s exploratory extensions. Voynich Swarm has not reviewed or endorsed this release.
+Valery35 directed the research. The assistant prepared and ran the analyses and helped draft both language versions. The lag comparison follows [Voynich Swarm F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389). The exact-match filter and candidate balancing here are ASTRA’s exploratory extensions. Voynich Swarm has not reviewed or endorsed this release.
 
-Исследованием руководил Valery35. Ассистент подготовил и выполнил расчёты и участвовал в составлении обеих языковых версий. Сравнение расстояний взято из [Voynich Swarm F-021](https://voynichswarm.com/x/F-021.html). Исключение точных совпадений и выравнивание числа кандидатов — дополнительные поисковые проверки ASTRA. Этот выпуск не проходил рецензирования или одобрения Voynich Swarm.
+Исследованием руководил Valery35. Ассистент подготовил и выполнил расчёты и участвовал в составлении обеих языковых версий. Сравнение расстояний взято из [Voynich Swarm F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389). Исключение точных совпадений и выравнивание числа кандидатов — дополнительные поисковые проверки ASTRA. Этот выпуск не проходил рецензирования или одобрения Voynich Swarm.

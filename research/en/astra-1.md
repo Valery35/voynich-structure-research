@@ -127,6 +127,14 @@ In IT, 180 of 195 lines beginning with pch- or pol- open a paragraph. The rule h
 
 [Correct choices, errors and ties](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/order.tsv) · [Control with 500 permutations](https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/positions.tsv)
 
+<a id="swarm"></a>
+
+### Similar words on nearby lines
+
+In [F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389), Voynich Swarm looked for a one-edit variant of each word at least four characters long. Such matches occurred more often one line above than four lines above. The difference was 2.63 percentage points overall, 0.34 for Currier A ([F-042](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088)) and 3.15 for Currier B ([F-044](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366)). The result for B passed the shuffle test. The result for A was consistent with chance. These two tests alone cannot establish a difference between A and B.
+
+In [ASTRA’s exploratory test](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/swarm/pilot) we excluded exact repeats and balanced the number of candidate words of each length. On public practice pages the difference was 1.95 percentage points for ZL and 1.35 for IT. The interval for IT includes zero. [Voynich Swarm ledger](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320) · [Comparison of tests](https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/swarm/README.md)
+
 <a id="labels"></a>
 
 ## Drawings, labels and cross-references

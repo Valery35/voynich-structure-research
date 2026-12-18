@@ -4,7 +4,7 @@
 
 **Proposed by Valery35.** ASTRA has prepared an exploratory comparison for discussion. There is no agreed partnership, registered experiment or official hidden-page score. The source of the lag comparison is [Voynich Swarm](https://github.com/Ayan-Bandyopadhyay/voynich-swarm).
 
-The public [facts board](https://voynichswarm.com/facts) reports F-021, an excess of one-edit matches one line back over four lines back. F-042 and F-044 test the two Currier groups separately. Our proposed question is whether the pooled difference persists when exact copies are excluded from both comparisons and both lines offer equally many candidates of each relevant length.
+In [F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389), Voynich Swarm compared the frequency of one-edit matches one line above and four lines above. The team tested Currier A ([F-042](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088)) and Currier B ([F-044](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366)) separately. ASTRA tests whether the pooled difference persists when exact copies are excluded and both lines offer equally many candidates of each relevant length.
 
 |Public practice set|ZL|IT|
 |---|---:|---:|
@@ -15,7 +15,7 @@ The public [facts board](https://voynichswarm.com/facts) reports F-021, an exces
 
 Only 30 of the 34 public practice pages supply eligible windows. The balanced analysis was added after the initial results. Its IT interval includes zero. The [stage 104 forecast](../../research/en/third.md) measures a different outcome. It cannot be used to validate these percentages.
 
-The titles of P-L1-062 and K-135-open-1 on the [work board](https://voynichswarm.com/programs) indicate related work. Their detailed pages were unavailable during this review. An appropriate first step would be to ask about overlap, agree on paragraph boundaries and sheet assignment, then freeze one test for fresh material. [Source fingerprints](sources.tsv) identify the material consulted.
+Two proposals address K-135-open-1. [P-L1-062](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1485) considers scribal hand, line position and word boundaries. [P-L1-063](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1500) examines how fixing word lengths affects the shuffle test. The [authors’ ledger](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl) records both as step_proposed. [Five entries with line numbers](register.tsv) · [Original source fingerprints](sources.tsv).
 
 To rerun from the repository root with both [source files](../../data/README.md) already in data/
 

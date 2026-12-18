@@ -1,0 +1,6 @@
+id	program	step	kind	submission	ledger
+F-021	L2	M-L2	established	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320
+F-042	L2	M-L2	refuted	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L933
+F-044	L2	M-L2	established	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L1202
+P-L1-062	L1	K-135-open-1	step_proposed	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1485	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L1315
+P-L1-063	L1	K-135-open-1	step_proposed	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1500	https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L1330
