@@ -2,9 +2,9 @@
 
 **ASTRA · Overview based on stages 1–432** · [Русский](../ru/overview.md) · [Website](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
 
-On folio 96 a single plant fills most of the page. On folio 89 a scribe placed short labels beneath a row of drawings. Near the end of the book, the illustrations disappear and a star in the margin often marks the start of a paragraph.
+The Voynich manuscript is an illustrated book from the fifteenth century. Its text remains undeciphered, so researchers use the drawings and page layouts to distinguish six broad sections.
 
-**The illustrations and page layouts suggest six broad sections.** Their names are conventional. We can point to roots, vessels and zodiac signs. What the accompanying text says remains unknown.
+ASTRA proposes that part of the book served as a medical reference. The herbal may describe medicinal plants, the pharmaceutical section may list ingredients, and the final quire may contain recipes. How the astronomical charts, bathing scenes and cosmological diagrams relate to these sections remains unclear.
 
 [Herbal](#herbal) · [Astronomy and zodiac](#stars) · [Bathing scenes](#baths) · [Cosmology](#cosmos) · [Pharmacy](#pharmacy) · [Recipes?](#entries)
 
