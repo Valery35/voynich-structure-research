@@ -86,3 +86,6 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
 
  for k in ('pavia','467','500','503','appendix','archive','cards','overview','share'):
   write(k,P('docs/'+k+s+'.html').read_text())
+
+# Render the reader navigation and bilingual home and history after legacy content.
+subprocess.run(['python3','scripts/reader.py'],check=True)

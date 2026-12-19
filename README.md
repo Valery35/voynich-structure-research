@@ -1,6 +1,6 @@
 # ASTRA · The Voynich Manuscript
 
-**English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408
+**English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html)
 
 ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century medical manual. It brings together plants, the preparation of remedies, treatments and the choice of when to administer them.
 
