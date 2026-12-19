@@ -247,6 +247,18 @@ We tested meaning separately. [Stage 421](../../experiments/421/README.md) compa
 
 We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same object.
 
+<a id="languages"></a>
+
+## What languages might the sources have used?
+
+**Medical Latin is our leading hypothesis for written sources.** A physician might have taken a formula from a Latin treatise and recorded a bath attendant’s instructions in the local language. One [prescription by Montagnana](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) distinguishes oil mixed into mud from oil applied to the skin. This explains why a recipe might mention oil twice. The sequence of actions alone cannot identify its language.
+
+**French left a trace in the calendar.** We read `octe[m]bre` on f72v1. The full form `octembre` occurs both in Amiens and in a calendar for Mons. [The month names](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) point towards a northern French writing tradition. These later additions tell us about a reader of the book. Its compilers may have used another language.
+
+**The sources may have been multilingual.** If material came from Picardy and Hainaut, Middle Dutch would merit testing alongside French. If some sources concerned northern Italian baths, local Italian recipes would provide another comparison. Both regional hypotheses rest on analogies. Differences between Currier A and B could also reflect subject matter or scribal habits.
+
+**How can we test this?** In a control experiment with Latin, French and Middle Dutch recipes, a classifier trained on two simulated scribal profiles tried to identify the language of a third profile’s texts. When the source sample and writing table changed, it identified the language in 32.2% of cases using sign sequences and 70.6% using word lengths, repetitions and other features. Chance was 33.3%. These [results](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/504) concern texts of known language. The language of the main Voynich text remains unknown.
+
 <a id="rudolf"></a>
 
 ## What did Rudolf II buy?
