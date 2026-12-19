@@ -20,25 +20,17 @@ Pietro and I divided a hundred and twenty by five on the spot.
 
 “Matteo, let me be rich till morning.”
 
-On Tuesday the book arrived.
-
-To be precise, a basket arrived. A sprig of mint stuck out of it. Under the mint lay loose sheets, and under the sheets, to our relief, a second basket. We hoped it was lunch.
-
-By noon Pietro had found three beginnings to the book. I had found two endings.
-
-“Which shall we use?” I asked.
-
-“Will they pay for the second one?”
-
 ## From Matteo’s papers
 
-[The story of a startup](startup.md#ch1). The contract left a blank for the name of the man who would accept delivery. Nine chapters on the consequences of this foresight.
+[The story of a startup](startup.md#ch1) · Nine chapters. A physician orders a book that his sons can read only after his death. They are seven and nine.
 
-[It wasn’t in the contract](contract.md). Years later Matteo remembers how a sprig of mint found its way into three sections of the book and one invoice.
+[It Wasn’t in the Contract](contract.md) · Matteo remembers how a sprig of mint found its way into three sections and one invoice.
+
+[Much Ado About Nothing](play.md) · A play for five scribes, a bucket and someone who can whistle.
 
 <a id="barrel"></a>
 
-## A second invoice
+## Twenty-Four Guilders
 
 *Prague, February 1600. A fictional interlude. Whether the manuscript was in this shipment is unknown.*
 
@@ -50,27 +42,27 @@ By noon Pietro had found three beginnings to the book. I had found two endings.
 
 “Only the barrel, sir.”
 
-The chief accountant turned a page in the ledger.
+“What was in the barrel?”
 
-“What was in it?”
+“Books, sir.”
 
-“Herbs, baths, stars. All in one book. The physician asked to keep it until Easter.”
+“Then put down ‘one barrel of books’.”
 
-“Can he read it?”
+“Under which heading?”
 
-“I don’t know. He did find an old invoice inside.”
+The old man ran a finger down the ledger. Under Books there was a space for the author. Under Barrels the clerk was to enter the contents and their strength.
 
-“Let me see.”
+“Give it here.”
 
-The accountant read it twice and beckoned to the clerk.
+He dipped his pen.
 
-“That, young man, is how to write. Nearly two hundred years have passed and there isn’t the slightest doubt what we owe.”
+“One barrel. Learning. Neat.”
 
 [What did Rudolf II buy?](../research/en/logic.md#rudolf)
 
 ## Afterword
 
-[The first reading](first-reading.md) · [A play for five scribes](play.md) · [Take the examination](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en)
+[The first reading](first-reading.md) · [Take the examination](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en)
 
 *Fictional characters and scenes. [Testing the workshop hypothesis](../research/en/astra-1.md#compilation).*
 

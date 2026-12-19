@@ -58,16 +58,6 @@ Astra and I spent some time establishing which of us had proposed the rule, whic
 
 “In my day,” he said at last, “we had to walk all the way across town to have that argument.”
 
-## On the benefits of artificial intelligence
-
-I explained that in a matter of moments Astra could try more than a million tables, compare two readings of the manuscript and write a report in two languages.
-
-“How long did it take her to miss those two words?”
-
-“A fraction of a second.”
-
-“Dear God,” said Matteo wistfully. “Imagine how many mistakes you could have made by Easter!”
-
 He leafed through the report a little longer.
 
 “Where did you put the bit about those two words turning up?”

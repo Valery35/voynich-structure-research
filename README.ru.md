@@ -4,7 +4,20 @@
 
 По гипотезе ASTRA, рукопись Войнича — иллюстрированное медицинское руководство XV века. В нем собраны сведения о растениях, приготовлении средств, лечебных процедурах и выборе времени для них.
 
-[Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html) · [Устройство книги](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html) · [Логика](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html) · [Результаты](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#results) · [148 записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru.html)
+[Результаты](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#results) · [Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html) · [Устройство книги](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html) · [Логика](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html) · [148 записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru.html)
+
+## Темы исследований
+
+| Тема | Вопрос |
+|---|---|
+| [Пергамент и сборка](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html#binding) | Как складывали листы? |
+| [Писцы и мастерская](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#compilation) | Был ли у пяти писцов общий оригинал? |
+| [Структура записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru.html#guide) | Где начинается новая статья? |
+| [Слова и подписи](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#desk573) | Что можно узнать по одному слову? |
+| [Числа и меры](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#numbers) | Четыре штриха означают четыре единицы? |
+| [Медицина и купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) | Зачем направлять струю на человека в ванне? |
+| [Календарь и зодиак](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#calendar) | Почему диаграмм двенадцать, а месяцев десять? |
+| [Язык и Currier A/B](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#language573) | Можно ли отделить язык от почерка и темы? |
 
 ## О чем эта книга
 
@@ -39,9 +52,9 @@
 
 Автор проекта Valery35 предложил рассмотреть работу писцов в условиях книжной мастерской XV века. В диалоге с ИИ он связал изображения растений, купален и календаря с вопросами о составе и применении лекарств. Ассистент готовил расчеты и сопоставления. Результаты проверок заставили разделить узнавание формы, ее функцию и перевод.
 
-[Купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) · [30 объектов](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html) · [Проверки по темам](https://astra-voynich.burblingblock8.chatgpt.site/evidence.ru.html) · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
+[Купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) · [30 объектов](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html) · [Проверки по темам](https://astra-voynich.burblingblock8.chatgpt.site/evidence.ru.html)
 
-[Научный отчет](research/ru/astra-1.md) · [Логика](research/ru/logic.md) · [Словарь](research/ru/lexicon.md) · [Апокрифы](stories/README.ru.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
+[Научный отчет](research/ru/astra-1.md) · [Логика](research/ru/logic.md) · [Словарь](research/ru/lexicon.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
 
 <a id="water537"></a>
 
@@ -155,3 +168,7 @@ python scripts/run.py 42
 **Автор** — [Valery35](https://github.com/Valery35). **ИИ-ассистент** — Астра 6.3, проектное имя ассистента OpenAI. [Распределение работы и ограничения](AUTHORS.md).
 
 </details>
+
+---
+
+**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Читать на GitHub](stories/README.ru.md). Вымышленные сцены из жизни мастерской.

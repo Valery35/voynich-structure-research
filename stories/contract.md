@@ -2,7 +2,7 @@
 
 [Русский](contract.ru.md) · [Back to ASTRA](../README.md)
 
-*A short story. Bologna, autumn 1423.*
+*A short story. Bologna, 1423.*
 
 *From the recollections of Brother Matteo, who in his youth copied books in a workshop near the church of San Domenico.*
 
@@ -12,59 +12,7 @@ Now that my eyes have grown dim and my hands no longer do as I bid them, I often
 
 Our master was Messer Bartolomeo, a man of great piety on Sundays and a shrewd judge of costs on the other six days of the week.
 
-One day a gentleman came to see him who gave his profession as that of physician. He spoke Latin with a German accent, wore good broadcloth and had a habit of laying his palm over his papers whenever anyone drew near.
-
-The physician wanted a copy of his book. He would send the book round with his servant. He had brought a small wooden box.
-
-From the box he took two folded sheets of parchment, smoothed them out and announced that he had devised a manner of writing beyond the understanding of the uninitiated.
-
-Bartolomeo inquired how many leaves would be required.
-
-The physician replied that he thought a hundred and twenty would do.
-
-Bartolomeo then expressed his sincere admiration for the invention.
-
-## On the Manner of Writing
-
-The following day the five of us were assembled in the front room, where the light was better.
-
-The physician spread his tables on the workbench. Some of the signs in them resembled Latin letters, others the abbreviations used by apothecaries, and others still, so far as I could make out, resembled nothing at all.
-
-“The method is exceedingly simple,” he said.
-
-I have since heard these words many times from men of learning, and on each occasion I have found that the simplicity of which they speak is a blessing bestowed chiefly upon themselves.
-
-We were to find a letter or a group of letters in the table and set down the corresponding figure. Certain words had signs of their own. For others we were to use abbreviations.
-
-If the preceding figure ended in a sign resembling a nine, the next was in certain cases to begin with a loop.
-
-“Which cases, precisely?” asked Pietro.
-
-The physician pointed to the table.
-
-“Those in which a loop is necessary.”
-
-Pietro nodded.
-
-I nodded too, for Pietro was twelve years my senior and reputed to be the finest copyist in the shop.
-
-## On the Handwriting of Learned Men
-
-The physician left us a single copy of the table, drawn up, he assured us, in his own hand and with the greatest of care.
-
-As several of us were to work on the book at once, Bartolomeo ordered three copies to be made.
-
-By evening we had discovered that all three differed slightly from one another.
-
-We appealed to Pietro, who in his youth had copied medical treatises and therefore had some experience in such matters.
-
-He studied the original for a long time, then asked who had drawn it up.
-
-“A physician,” said Bartolomeo.
-
-“That explains it,” said Pietro.
-
-There the discussion ended.
+One day he engaged the five of us to copy a book for a physician.
 
 ## On the Division of Labour
 
@@ -94,24 +42,6 @@ I kept the drawing. Anselmo wrote down how to steep the mint. Pietro put in what
 
 “Matteo, you saw for yourself. There was only one leaf.”
 
-The five of us shared the three copies of the table.
-
-In time I discovered that in my copy two signs were joined by a stroke which was wanting in Pietro’s.
-
-We spent a long while examining the two pieces of parchment.
-
-“I suppose,” said Pietro, “that here we ought to write them separately.”
-
-“Then why are they joined?”
-
-“Because the man who copied the table did not lift his pen.”
-
-I found the argument convincing.
-
-I continued to join them, having by then covered three leaves of good calfskin in that fashion.
-
-*[How a single error can recur in several copies](../research/en/astra-1.md#copies)*
-
 ## Of March
 
 A week later Anselmo laid the wheels out in order on the floor, beginning with the Fishes. At supper we needed the space for the table, so I helped him gather up the leaves.
@@ -131,60 +61,6 @@ Pietro went to the sacristy and came back with a calendar.
 Anselmo dipped his pen and wrote “March” between the two fish.
 
 For the first time that week we had come upon a word we could check with somebody else.
-
-## On Diligence
-
-A fortnight later the physician visited the workshop.
-
-He inspected the drawings closely, took exception to the shape of the root of one plant and asked that the water in several vessels be painted green.
-
-Then he picked up one of my leaves.
-
-I held my breath.
-
-He studied it for a long time, ran a finger along several lines and asked me a question.
-
-“Is this the plant they drew with white flowers?”
-
-“Yes, sir.”
-
-“Excellent.”
-
-He handed me back the leaf.
-
-That evening, for the first time, I wondered whether he could read his own writing.
-
-The thought struck me as sinful, however, for a man who could afford so much parchment must surely have been endowed with an understanding superior to mine.
-
-## On Human Frailty
-
-We worked all winter.
-
-In the mornings the ink grew thick. By evening my eyes ached. Sometimes I had to mend my pen in the middle of a line, and when I took up my work again I could not always remember where I had been in the table.
-
-On such occasions I would look at the last word I had written.
-
-Usually that was enough.
-
-If I was still in doubt, I would find a similar passage a few lines above and follow the precedent I had set there.
-
-So I had been taught by my father, who had copied a great many books in his time and held that it was better to be consistent in one’s errors than disorderly in one’s corrections.
-
-Two signs gave me particular trouble. One had two short strokes and the other three.
-
-Towards the end of the job I took to using whichever fitted better into the space left on the line.
-
-Pietro, as I learnt later, had a different practice.
-
-## On Amendments
-
-Towards the end of February a letter came from the physician explaining how we were to proceed in the cases that had given us pause in October.
-
-Bartolomeo read the letter twice, then asked how many leaves we had finished.
-
-Pietro said thirty-seven.
-
-“In that case,” said Bartolomeo, “we shall take it that the good physician meant the rest.”
 
 ## On Verification
 
@@ -235,14 +111,6 @@ Beneath the sum the physician had added a single word in his own hand.
 “Thieves.”
 
 On the reading of that word Pietro and I were in perfect agreement.
-
----
-
-### A Note from the ASTRA Research Group
-
-No medieval scribe was interrogated and executed in the course of this study.
-
-We are therefore unable to verify our findings by the methods customary in the period under review.
 
 
 *The name of March does appear between the fish on f70v2, in a different hand from the main text. Who added it and when remain uncertain. Anselmo and the calendar are fictional.*

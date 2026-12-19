@@ -1,6 +1,6 @@
 """Rebuild reader-facing pages from bilingual sources and retained site layout."""
 from pathlib import Path as P
-import re,subprocess
+import re,subprocess,topics
 from bs4 import BeautifulSoup
 base='https://astra-voynich.burblingblock8.chatgpt.site/'
 repo='https://github.com/Valery35/voynich-structure-research/'
@@ -12,14 +12,19 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  def a(k,txt,anchor=''):return f'<a href="{k}{s}.html{anchor}">{txt}</a>'
  def read(k):return P(f'scripts/layout/{k}.{lang}.in').read_text()
  def write(k,h):
-  nav=''.join(a(k,z) for k,z in zip(['lexicon','overview','logic','report','literature'],t(['Словарь','Книга','Логика','Отчет','Апокрифы'],['Dictionary','Book','Logic','Report','Apocrypha'])))
+  nav=f'<a href="{home}.html#topics">{t("Темы","Topics")}</a>'+''.join(a(k,z) for k,z in zip(['report','lexicon','overview','logic'],t(['Результаты','Словарь','Книга','Логика'],['Results','Dictionary','Book','Logic'])))
+  nav=nav.replace('report'+s+'.html"', 'report'+s+'.html#results"')
+  if k in ('literature','play','story','matteo','startup'):nav+=a('literature',t('Апокрифы','Apocrypha'))
+  h=h.replace('/releases/tag/v1.0.9">v1.0.9','/releases/latest">'+t('Выпуск','Release'))
+  if k not in ('home','literature','play','story','matteo','startup') and 'href="literature'+s+'.html"' not in h.split('<footer>')[-1]:
+   h=h.replace('</footer>',a('literature',t('Апокрифы','Apocrypha'))+'</footer>')
   h=re.sub('<nav>.*?</nav>',lambda m:'<nav>'+nav+'</nav>',h,count=1,flags=re.S)
   P('docs/'+((home if k=='home' else k+s))+'.html').write_text(h)
  lead=P(f'scripts/lead.{lang}.txt').read_text()
  summary=pandoc(P(f'scripts/summary.{lang}.md').read_text())
  h=read('home')
  start=h.index('</h1>')+5;end=h.index('<figure>',start)
- h=h[:start]+f'<p>{lead}</p><div class="actions"><a class="button" href="lexicon{s}.html">{t("Словарь","Dictionary")} →</a><a class="textlink" href="report{s}.html#results">{t("Результаты","Results")} →</a></div></div>'+h[end:]
+ h=h[:start]+f'<p>{lead}</p><div class="actions"><a class="button" href="#topics">{t("Темы исследований","Research topics")} ↓</a><a class="textlink" href="report{s}.html#results">{t("Результаты","Results")} →</a></div></div>'+h[end:]
  h=re.sub(r'<meta name="description" content="[^"]+">',f'<meta name="description" content="{lead}">',h)
  m=h.index('</figure></section>')+len('</figure></section>')
  n=h.index('<section class="case"',m)
@@ -30,11 +35,13 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  summary=summary.replace('</table>', '</table></div><p id="water537">'+resources+'</p>').replace('<table','<div class="scroll"><table').replace('</h2>', '</h2>',1)
  sep=summary.index('<h2',summary.index('</h2>'))
  summary=summary[:sep]+'<div id="results"></div>'+summary[sep:]
- h=h[:m]+f'''<div class="edition" id="guide"><section id="lex520"><h2>{text}</h2><p>{desc}</p><div class="trio">{cards}</div><small>{t("Совпавшие адреса ZL и IT / все адреса хотя бы с одним таким чтением","Agreed loci in ZL and IT / all loci with this reading in either transcription")}</small></section>
-{summary}<p>{a("report",t("Научный отчет","Research report"),"#results")} · {a("lexicon",t("Язык и f58","Language and f58"),"#language573")} · {a("literature",t("Апокрифы","Apocrypha"))}</p>
+ grid=topics.build(ru)[0]
+ h=h[:m]+f'''<div class="edition" id="guide"><section id="topics"><h2>{t("Темы исследований","Research topics")}</h2><div class="topics">{grid}</div></section><section id="lex520"><h2>{text}</h2><p>{desc}</p><div class="trio">{cards}</div><small>{t("Совпавшие адреса ZL и IT / все адреса хотя бы с одним таким чтением","Agreed loci in ZL and IT / all loci with this reading in either transcription")}</small></section>
+{summary}<p>{a("report",t("Научный отчет","Research report"),"#results")} · {a("lexicon",t("Язык и f58","Language and f58"),"#language573")}</p>
 <details><summary>{t("Данные, авторство и архив","Data, credits and archive")}</summary><p>{a("archive",t("Архив 1–421","Archive 1–421"))} · {a("evidence",t("Тематические исследования","Studies by theme"))} · {a("500","Bouchard")} · {a("503","shey … chedy")} · {a("share",t("Тексты для публикаций","Social posts"))} · <a href="{repo}blob/main/AUTHORS.md">Valery35 / AI</a></p></details></div>
 <details class="examples"><summary>{t("Четыре интерактивные проверки","Four interactive tests")}</summary>'''+h[n:h.index('<section class="tools"',n)]+'</details>'+h[h.index('</main>',n):]
  h=h.replace('</head>','<link rel="stylesheet" href="edition.css"></head>').replace('</body>',"""<script>if(location.hash==='#folio'){document.querySelector('.examples').open=true;document.getElementById('folio').scrollIntoView()}</script></body>""")
+ h=h.replace('</main>',f'<aside class="fiction-link">{a("literature",t("Апокрифы","Apocrypha"))}<span>{t("Для отдыха. Рассказы и комедия из жизни вымышленной мастерской.","For a change of pace. Stories and a comedy set in an imaginary workshop.")}</span></aside></main>')
  write('home',h)
  for k,src in [('report',f'research/{lang}/astra-1.md'),('logic',f'research/{lang}/logic.md'),('literature',f'stories/README{s}.md')]:
   h=read(k);md=P(src).read_text()
@@ -58,7 +65,18 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
    for path,to in [('logic','logic'),('astra-1','report')]:body=body.replace('../research/'+lang+'/'+path+'.md',to+s+'.html')
    h=h[:h.index('</h1>')+5]+body+h[h.index('</article>'):]
   write(k,h)
- h=read('play')
- h=re.sub(r'<a class="button" href="literature[^"]+#film">.*?</a>',a('literature',t('К началу рассказа','Back to the story')),h)
- write('play',h)
+ for k,name in [('play','play'),('matteo','contract'),('story','first-reading')]:
+  h=read(k)
+  md=P('stories/'+name+s+'.md').read_text()
+  body=pandoc('\n'.join(md.splitlines()[3:])).replace('../research/'+lang+'/astra-1.md','report'+s+'.html')
+  if k=='play':
+   end=h.index('</article>')
+   body+=a('literature',t('К Апокрифам','Back to Apocrypha'))
+  else:end=h.index('<a class="button"')
+  h=h[:h.index('</h1>')+5]+body+h[end:]
+  write(k,h)
+ write('startup',P('docs/startup'+s+'.html').read_text())
  write('lexicon',P('docs/lexicon'+s+'.html').read_text())
+
+ for k in ('467','500','503','appendix','archive','cards','overview','share'):
+  write(k,P('docs/'+k+s+'.html').read_text())

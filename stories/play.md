@@ -2,166 +2,89 @@
 
 [Русский](play.ru.md) · [The story of a startup](startup.md) · [ASTRA](../README.md)
 
-*Or, The Mysterious Manuscript of Messer Bartolomeo*
+*Or, The Tenth Stream*
 
-A tragicomedy in five acts. Bologna, 1423. An interval of six centuries between Acts IV and V.
+A comedy in five acts for five scribes, a bucket and someone who can whistle. Bologna, 1423. An interval of six centuries follows Act IV.
 
 ## Dramatis personae
 
-- **The Physician**, a man of learning and therefore doubly dangerous.
-- **Bartolomeo**, master of the workshop, who took the job as soon as he understood the fee.
-- **Five Scribes**, each with a perfect grasp of one fifth of the plan.
-- **Brother Matteo**, who can read. This matters less and less as the play goes on.
-- **Valery**, a reader nobody expected.
-- **Astra**, an artificial intelligence called in somewhat late.
+**Bartolomeo**, master of the workshop. **Matteo**, a scribe. **Pietro**, another scribe, playing the patient today. **Three more scribes** play the plumbing. **Valery and Astra** arrive when everything is dry.
 
-*The scenes are fictional.*
-
-*[Comparing five hands](../research/en/astra-1.md#hands)*
+*All scenes are fictional.*
 
 ## I. On the nature of secrecy
 
-*The workshop. The Physician lays a weighty parcel on the desk. Bartolomeo goes on working. The Physician lays a purse beside it. Bartolomeo rises.*
+*An attic. Rain. Pietro sits in an empty barrel. Three scribes hold a plank with nine holes drilled in it over his head. Matteo sketches.*
 
-**Physician**
+**Bartolomeo** — The physician wants a picture of the baths at Pozzuoli. Has anyone here ever been to Pozzuoli?
 
-I bring the harvest of my sleepless nights,<br>
-My works on herbs, the stars and human ills.<br>
-I would the wisdom of the book to come<br>
-Lay open to the chosen one alone.
+*Pietro raises his hand.*
 
-**Bartolomeo** — And who, sir, is the chosen one?
+**Bartolomeo** — Praise be! What’s it like?
 
-**Physician** — I shall let you know in time.
-
-**Bartolomeo** — And when is it due?
-
-**Physician** — Thursday.
-
-*Silence.*
-
-**First Scribe** *(aside)* — O Lord, what moved thee to invent a Thursday?
-
-*Exit the Physician. Matteo unties the parcel. Loose papers fly across the stage.*
-
-**Bartolomeo** — The door! Quick, the door!
-
-**Brother Matteo** — A draught, sir?
-
-**Bartolomeo** — He’s getting away!
+**Pietro** — Warm.
 
 ## II. On the training of staff
 
-**Bartolomeo** — Tell me, good fellows, what is two and two?
+**Matteo** — I need ten women bathing.
 
-**All** — Four!
+**Bartolomeo** — You have Pietro. Draw him ten times.
 
-**Bartolomeo** — Excellent. Encipher it.
+**Matteo** — And the beard?
 
-*An hour passes. Five wax tablets lie on the desk.*
+**Bartolomeo** — Shave it off.
 
-**Bartolomeo** — What have you written?
-
-**First Scribe** — Four.
-
-**Bartolomeo** — And you?
-
-**Second Scribe** — Four.
-
-**Bartolomeo** — How comes it, then, your marks are so unlike?
-
-**Second Scribe** — Why, sir, it is a secret.
-
-*Bartolomeo turns the tablets face down, shuffles them and hands them back.*
-
-**Bartolomeo** — Read.
-
-**All** — Four!
-
-*Bartolomeo is pleased. Brother Matteo rubs the question off the board.*
+*Matteo starts scraping the parchment. Pietro lowers his chin in relief.*
 
 ## III. On quality assurance
 
-**Brother Matteo** — Pray let me read what you have written.
+*At a whistle, the bucket is emptied over the plank.*
 
-**Third Scribe** — You cannot.
+**Matteo** — One, two, three… Nine. Pietro, move a hand’s breadth to the left.
 
-**Brother Matteo** — By order of the master?
+**Pietro** — There’s a tenth one here.
 
-**Third Scribe** — By virtue of the writing.
+**Matteo** — There’s no hole there.
 
-**Brother Matteo** — Where is the table the physician gave you?
+**Pietro** — Tell it that.
 
-**Fourth Scribe** — We each have one. It saves us queuing.
-
-**Brother Matteo** — Then let me have the original.
-
-*He is handed three.*
-
-**Brother Matteo** — And who put in October?
-
-**Fourth Scribe** — I did.
-
-**Brother Matteo** — On whose authority?
-
-**Fourth Scribe** — September was over.
+*They look up. Bartolomeo holds his cap under the leak.*
 
 ## IV. On delivery
 
-*Thursday. The Physician leafs through the book. He stops at a drawing of a plant.*
+*Enter the landlord. Pietro rises in the barrel.*
 
-**Physician** — This here is mint. Am I right?
+**Pietro**
 
-**Fifth Scribe** — Quite right.
+O lord of all the walls that compass me,<br>
+Behold the state to which thy roof hath brought me!
 
-*The Physician covers the drawing with his hand.*
+**Landlord** — Is this about the roof again?
 
-**Physician** — And now?
+*Matteo hands him the drawing.*
 
-*The Fifth Scribe studies the hand.*
+**Landlord** — You told me there were five men living here.
 
-**Fifth Scribe** — You were pleased to say it was mint, sir.
-
-**Physician**
-
-I charged you so to guard this secret art<br>
-That none might fathom it without my leave!
-
-**Bartolomeo** — We have surpassed your wishes.
-
-**Physician** — How so?
-
-**Bartolomeo**
-
-Why, now, my lord, no living soul can fathom it<br>
-With your leave either.
-
-*Coins are heard to change hands. The manuscript is unclear as to the direction.*
+*Exit the landlord to count his tenants. Bartolomeo runs after him. The three scribes forget the plank and take a bow.*
 
 ## V. Six hundred years later
 
-*A screen on the desk. On the screen, the same sprig of mint.*
+*On a screen, ten figures under ten streams.*
 
-**Valery**
+**Valery** — Astra, why do all ten have a hand under their chin?
 
-We matched the hands and signs, held up the leaves<br>
-Against the light and counted every star.<br>
-Two hundred and sixty-four times we put<br>
-Our question to the dead. Now tell me, Astra,<br>
-What have we learnt?
+**Astra** — They were afraid of getting nicked.
 
-**Astra** — That people have changed very little, sir.
+*Valery turns slowly. Pietro is standing behind him.*
 
-*Valery covers the drawing with his hand.*
+**Valery** — You said it was warm in Pozzuoli.
 
-**Valery** — What does it say?
+**Pietro** — Then go there. Why do you keep sitting in our attic?
 
-**Astra** — You were pleased to say it was mint, sir.
+*Rain. Valery moves his laptop a hand’s breadth to the left.*
 
-*A pause.*
-
-**Valery** — And the manuscript?
-
-**Astra** — It could do with a rewrite.
+**Pietro** — Anywhere but there.
 
 *Curtain.*
+
+[What we can actually see on f75v](../research/en/astra-1.md#baths)

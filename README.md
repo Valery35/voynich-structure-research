@@ -4,7 +4,20 @@
 
 ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century medical manual. It brings together plants, the preparation of remedies, treatments and the choice of when to administer them.
 
-[Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [Manuscript guide](https://astra-voynich.burblingblock8.chatgpt.site/overview.html) · [Logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html) · [Results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#results) · [148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html)
+[Results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#results) · [Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [Manuscript guide](https://astra-voynich.burblingblock8.chatgpt.site/overview.html) · [Logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html) · [148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html)
+
+## Research topics
+
+| Topic | Question |
+|---|---|
+| [Parchment and binding](https://astra-voynich.burblingblock8.chatgpt.site/overview.html#binding) | How were the leaves folded? |
+| [Scribes and workshop](https://astra-voynich.burblingblock8.chatgpt.site/report.html#compilation) | Did five scribes share an exemplar? |
+| [Entry structure](https://astra-voynich.burblingblock8.chatgpt.site/entries.html#guide) | Where does an entry begin? |
+| [Words and labels](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#desk573) | What can one word tell us? |
+| [Numbers and measures](https://astra-voynich.burblingblock8.chatgpt.site/report.html#numbers) | Do four strokes mean four units? |
+| [Medicine and bathing](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) | Why direct a jet at someone already in a bath? |
+| [Calendar and zodiac](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) | Why twelve diagrams but ten months? |
+| [Language and Currier A/B](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#language573) | Can we separate language from hand and subject? |
 
 ## What the book may cover
 
@@ -39,9 +52,9 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 Project author Valery35 proposed looking at the constraints of a fifteenth-century workshop. In dialogue with an AI assistant he connected plants, baths and calendar drawings with questions about preparing and using remedies. The assistant ran calculations and comparisons. Those tests led us to distinguish written form, function and translation.
 
-[Baths](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) · [30 objects](https://astra-voynich.burblingblock8.chatgpt.site/cards.html) · [Evidence by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+[Baths](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) · [30 objects](https://astra-voynich.burblingblock8.chatgpt.site/cards.html) · [Evidence by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html)
 
-[Scientific report](research/en/astra-1.md) · [Logic](research/en/logic.md) · [Dictionary](research/en/lexicon.md) · [Apocrypha](stories/README.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
+[Scientific report](research/en/astra-1.md) · [Logic](research/en/logic.md) · [Dictionary](research/en/lexicon.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
 
 <a id="water537"></a>
 
@@ -155,3 +168,7 @@ python scripts/run.py 42
 **Author** — [Valery35](https://github.com/Valery35). **AI assistance** — Astra 6.3, the project name for an OpenAI assistant. [Roles and limitations](AUTHORS.md).
 
 </details>
+
+---
+
+**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [Read on GitHub](stories/README.md). Fictional scenes from the workshop.
