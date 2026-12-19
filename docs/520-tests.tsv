@@ -1,0 +1,13 @@
+v	hand	scope	n	observed	expected	p_upper
+ZL	1	page	10	6	6.5	0.8634
+ZL	1	hand	10	6	6.66	0.7842
+ZL	2	page	7	5	4.46	0.4892
+ZL	2	hand	7	5	3.79	0.2976
+ZL	3	page	7	4	3.26	0.4316
+ZL	3	hand	7	4	3.66	0.5468
+IT	1	page	11	8	7.93	0.6872
+IT	1	hand	11	8	7.55	0.5324
+IT	2	page	7	5	4.67	0.5664
+IT	2	hand	7	5	3.99	0.3476
+IT	3	page	9	5	3.88	0.329
+IT	3	hand	9	5	4.64	0.5364

@@ -1,7 +1,7 @@
 {
   "title": "ASTRA — Voynich Manuscript: Structural Analysis, Generative Models and Information Encoding",
   "upload_type": "software",
-  "description": "<p>ASTRA 1.1.0. We compare twelve recurring sequences in Currier B and test extensions to Alexandre Bouchard’s Voynich generator (commit 816e49d). Six of eight shey … chedy sequences contain a form of okain, compared with zero of ten chey … chedy sequences in ZL. The contrast is sensitive to bifolium controls. Includes a comparison of later month annotations with French calendars and an updated account of manuscript compilation.</p><p>Двенадцать сочетаний, проверка переменной позиции на f75r.22 и сравнение с генератором Александра Бушара. Французские формы в календарных приписках рассматриваются отдельно от языка основного текста.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
+  "description": "<p>ASTRA 1.1.1. A bilingual glossary of 71 entries, updated working hypothesis and an annotated comparison of the nine-rosette foldout with folios 75–84. Ten streams align with ten heads on f75v. Seven outlets appear above twelve figures on f84r. We document recurring labels otedy and otoly in two transcriptions. Their meanings remain unresolved.</p><p>Обновлены логика рукописи и словарь. Добавлены сопоставление купален и розеток, адреса подписей и проверка географической гипотезы.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
   "creators": [
     {
       "name": "Valery35"
@@ -19,5 +19,5 @@
     "selection bias",
     "рукопись Войнича"
   ],
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

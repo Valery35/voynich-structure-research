@@ -12,6 +12,14 @@ ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-cen
 
 How can we tell whether two entries concern the same plant? We trace recurring labels, compare the order of information and check which patterns survive a change of hand.
 
+<a id="water537"></a>
+
+### How the drawings show water in motion
+
+Recurring labels and what the positions of the figures tell us
+
+[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [Glossary on GitHub](research/en/lexicon.md)
+
 **[ASTRA 1.1 · What goes between shey and chedy?](https://astra-voynich.burblingblock8.chatgpt.site/503.html)**
 
 On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them. We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Montréal).
@@ -46,7 +54,7 @@ Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it 
 
 **Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
 
-[ASTRA 1.1.0](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.1.0) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
+[ASTRA 1.1.1](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.1.1) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
 
 ### Independent verification
 

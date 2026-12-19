@@ -1,5 +1,9 @@
 # Change log · История версий
 
+## 1.1.1 · 2026-12-19
+
+[Bathing scenes, rosettes and labels](experiments/504-537/README.md) · [Купальни, розетки и подписи](experiments/504-537/README.ru.md)
+
 ## 1.1.0 · 2026-12-18
 
 [Word sequences, calendar annotations and tests of Alexandre Bouchard’s generator](experiments/501-503/README.md) · [Сочетания слов, календарные приписки и проверка генератора Александра Бушара](experiments/501-503/README.ru.md)

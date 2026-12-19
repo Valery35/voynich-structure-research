@@ -1,0 +1,200 @@
+source	split	line	hand	before	triple	after
+ZL3b-n.txt	True	f10r.4	1	ctho	ckhy or aiin	chtchor
+ZL3b-n.txt	True	f20v.4	1		sho or aiin	shol
+ZL3b-n.txt	True	f31r.14	2	or	chedy daiin okeedy	
+ZL3b-n.txt	True	f31v.5	2	ykeos	cheeoy or aiin	
+ZL3b-n.txt	True	f33r.5	2		pair or aiin	otaiin
+ZL3b-n.txt	True	f33r.7	2	chos	aiin or aiin	cheekaiin
+ZL3b-n.txt	True	f33v.9	2		sar or aiin	chor
+ZL3b-n.txt	True	f34v.4	2	qoldar	chedy daiin otam	
+ZL3b-n.txt	True	f39v.1	2	ofchy	kar or aiin	dolky
+ZL3b-n.txt	True	f39v.3	2	fchody	saiin or aiin	qokaiin
+ZL3b-n.txt	True	f39v.5	2	kain	otar or aiin	okaiin
+ZL3b-n.txt	True	f43v.12	2	cthey	oteol or aiin	odain
+ZL3b-n.txt	True	f50r.7	2	qotal	kaiin otaiin otal	she
+ZL3b-n.txt	True	f55r.2	2		okair or aiin	chody
+ZL3b-n.txt	True	f55r.5	2		y or aiin	okal
+ZL3b-n.txt	True	f79r.13	2	opchedy	qotar or aiin	ol
+ZL3b-n.txt	True	f79v.39	2	sheey	or or aiin	yefaiin
+ZL3b-n.txt	True	f83v.13	2	chedy	chedy daiin chckhy	cheor
+ZL3b-n.txt	True	f84v.17	2	otol	chedy daiin dol	sheedy
+ZL3b-n.txt	True	f85r1.33	2	ytar	otedy or aiin	otar
+ZL3b-n.txt	True	f85r2.2	2	sain	or or aiin	opchdy
+ZL3b-n.txt	True	f85r2.22	2	qokshey	qose?y or aiin	og
+ZL3b-n.txt	True	f86v4.6	2	sheey	qokey or aiin	sheeor
+ZL3b-n.txt	True	f86v4.7	2	sh	s or aiin	ol
+ZL3b-n.txt	True	f86v6.7	2	y	lchedor or aiin	ol
+ZL3b-n.txt	True	f86v6.17	2		par or aiin	dar
+ZL3b-n.txt	True	f86v5.13	2	teody	cthy or aiin	otar
+ZL3b-n.txt	True	f86v5.23	2		ykaiin or aiin	okol
+ZL3b-n.txt	True	f86v5.23	2	qokar	cheey or aiin	ody
+ZL3b-n.txt	True	f86v5.32	2	qotal	shdy or aiin	chody
+ZL3b-n.txt	True	f86v5.35	2		ychey or aiin	ytair
+ZL3b-n.txt	True	f88r.27	1	chol	cheey or aiin	oldal
+ZL3b-n.txt	True	f95v2.3	3	shekoiin	okar or aiin	chckhy
+ZL3b-n.txt	True	f95v1.11	3	kshedy	qotches or aiin	shekaiin
+ZL3b-n.txt	True	f99v.34	1	olshy	qokeeor or aiin	doldam
+ZL3b-n.txt	True	f101r.5	1	cheol	okor or aiin	cheol
+ZL3b-n.txt	True	f101r.5	1	aiin	oteol or aiin	ol
+ZL3b-n.txt	True	f102v2.22	1		dain or aiin	cheol
+ZL3b-n.txt	True	f103r.17	3	qokal	oty or aiin	
+ZL3b-n.txt	True	f104r.28	3	s	or or aiin	atam
+ZL3b-n.txt	True	f104v.38	3	qokain	chey or aiin	cheo
+ZL3b-n.txt	True	f104v.38	3	aiin	cheo or aiin	chedain
+ZL3b-n.txt	True	f105v.5	3	daiin	chedy daiin okaildy	opchedaiin
+ZL3b-n.txt	True	f105v.26	3	otar	otal or aiin	chedor
+ZL3b-n.txt	True	f106v.23	3	chedy	qotaiin or aiin	okeedy
+ZL3b-n.txt	True	f108r.40	3	chol	qekeey or aiin	chckhom
+ZL3b-n.txt	True	f111r.46	3	al	olchal or aiin	che[o:?]m
+ZL3b-n.txt	True	f112r.1	3	@185;arally	oteedal or aiin	chcphy
+ZL3b-n.txt	True	f112r.20	3		qoaiin or aiin	cheol
+ZL3b-n.txt	True	f112v.13	3	otchedy	chedy daiin chedal	chedy
+ZL3b-n.txt	True	f112v.18	3		saiin or aiin	chey
+ZL3b-n.txt	True	f113v.42	3	qoeees	aiin or aiin	oteol
+ZL3b-n.txt	True	f113v.43	3	keey	lkeees or aiin	otaiin
+ZL3b-n.txt	True	f114r.6	3	doiiin	chedy daiin ykeedy	okeeedy
+ZL3b-n.txt	True	f114r.37	3		odar or aiin	otshedy
+ZL3b-n.txt	True	f114v.31	3	okol	okaiin otaiin otal	qotar
+ZL3b-n.txt	False	f10r.4	1	chcthy	cthockhy or aiin	chtchor
+ZL3b-n.txt	False	f20v.4	1		sho or aiin	shol
+ZL3b-n.txt	False	f31r.14	2	or	chedy daiin okeedy	
+ZL3b-n.txt	False	f33r.5	2		pair or aiin	otaiin
+ZL3b-n.txt	False	f33r.7	2	chos	aiin or aiin	cheekaiin
+ZL3b-n.txt	False	f34v.4	2	qoldar	chedy daiin otam	
+ZL3b-n.txt	False	f39v.1	2	ofchy	kar or aiin	dolky
+ZL3b-n.txt	False	f39v.5	2	kain	otar or aiin	okaiin
+ZL3b-n.txt	False	f50r.7	2	qotal	kaiin otaiin otal	she
+ZL3b-n.txt	False	f55r.2	2		okair or aiin	chody
+ZL3b-n.txt	False	f55r.5	2		y or aiin	okal
+ZL3b-n.txt	False	f79v.39	2	sheey	or or aiin	yefaiin
+ZL3b-n.txt	False	f83v.13	2	chedy	chedy daiin chckhy	cheor
+ZL3b-n.txt	False	f84v.17	2	otol	chedy daiin dol	sheedy
+ZL3b-n.txt	False	f85r1.33	2	ytar	otedy or aiin	otar
+ZL3b-n.txt	False	f86v4.6	2	olsheey	qokey or aiin	sheeor
+ZL3b-n.txt	False	f86v6.7	2	qokaiin	ylchedor or aiin	olor
+ZL3b-n.txt	False	f86v5.13	2	teody	cthy or aiin	otaraiiin
+ZL3b-n.txt	False	f86v5.32	2	qotal	shdy or aiin	chody
+ZL3b-n.txt	False	f86v5.35	2		ychey or aiin	ytair
+ZL3b-n.txt	False	f88r.27	1	chol	cheey or aiin	oldal
+ZL3b-n.txt	False	f95v2.3	3	shekoiin	okar or aiin	chckhy
+ZL3b-n.txt	False	f99v.34	1	olshy	qokeeor or aiin	doldam
+ZL3b-n.txt	False	f101r.5	1	cheol	okor or aiin	cheol
+ZL3b-n.txt	False	f102v2.22	1		dain or aiin	cheol
+ZL3b-n.txt	False	f105v.5	3	daiin	chedy daiin okaildy	opchedaiin
+ZL3b-n.txt	False	f105v.26	3	otar	otal or aiin	chedor
+ZL3b-n.txt	False	f111r.46	3	al	olchal or aiin	che[o:?]m
+ZL3b-n.txt	False	f112r.20	3		qoaiin or aiin	cheol
+ZL3b-n.txt	False	f112v.13	3	otchedy	chedy daiin chedal	chedy
+ZL3b-n.txt	False	f114r.6	3	doiiin	chedy daiin ykeedy	okeeedy
+ZL3b-n.txt	False	f114v.31	3	okol	okaiin otaiin otal	qotar
+ZL3b-n.txt	False	f114v.37	3	qokar	otaiin otal okaiin	chey
+IT2a-n.txt	True	f10r.4	1	ctho	ckhy or aiin	chtchor
+IT2a-n.txt	True	f20v.4	1		sho or aiin	shol
+IT2a-n.txt	True	f31r.14	2	or	chedy daiin okeedy	
+IT2a-n.txt	True	f33r.5	2		pair or aiin	otaiin
+IT2a-n.txt	True	f33r.7	2	chos	aiin or aiin	cheekaiin
+IT2a-n.txt	True	f33v.9	2		sar or aiin	chor
+IT2a-n.txt	True	f34v.4	2	qoldar	chedy daiin otam	
+IT2a-n.txt	True	f39v.1	2	ofchy	kar or aiin	dol
+IT2a-n.txt	True	f39v.3	2	okaiifchody	saiin or aiin	qokaiin
+IT2a-n.txt	True	f39v.4	2	qokedy	dal or aiin	shky
+IT2a-n.txt	True	f39v.5	2	kain	otar or aiin	okaiin
+IT2a-n.txt	True	f43v.12	2	cthey	oteol or aiin	odain
+IT2a-n.txt	True	f50r.7	2	qotal	kaiin otaiin otal	she
+IT2a-n.txt	True	f55r.2	2		okair or aiin	chody
+IT2a-n.txt	True	f55r.5	2		y or aiin	okal
+IT2a-n.txt	True	f79r.13	2	opchedy	qotar or aiin	ol
+IT2a-n.txt	True	f79v.39	2	sheey	or or aiin	yefaiin
+IT2a-n.txt	True	f83v.13	2	chedy	chedy daiin chckhey	cheor
+IT2a-n.txt	True	f84v.17	2	otol	chedy daiin dol	sheedy
+IT2a-n.txt	True	f85r1.33	2	ytar	otedy or aiin	otar
+IT2a-n.txt	True	f85r2.2	2	sain	or or aiin	opchdy
+IT2a-n.txt	True	f86v4.6	2	olsheey	qokey or aiin	sheeor
+IT2a-n.txt	True	f86v4.7	2	tol	shs or aiin	ol
+IT2a-n.txt	True	f86v6.7	2	qokaiin	ylchedor or aiin	ol
+IT2a-n.txt	True	f86v6.17	2		par or aiin	dar
+IT2a-n.txt	True	f86v5.13	2	teody	cthy or aiin	otar
+IT2a-n.txt	True	f86v5.23	2		ykaiin or aiin	okol
+IT2a-n.txt	True	f86v5.32	2	qotal	shdy or aiin	chody
+IT2a-n.txt	True	f86v5.35	2		ychey or aiin	ytair
+IT2a-n.txt	True	f88r.27	1	chol	cheey or aiin	oldal
+IT2a-n.txt	True	f94r.7	3		pchedar or aiin	cheor
+IT2a-n.txt	True	f95v2.3	3	shekain	okar or aiin	chckhy
+IT2a-n.txt	True	f95v1.11	3	kshedy	qotches or aiin	shekain
+IT2a-n.txt	True	f99v.34	1	olshy	qokeeor or aiin	dol
+IT2a-n.txt	True	f101r.2	1	shey	teol or aiin	chol
+IT2a-n.txt	True	f101r.5	1	cheol	okor or aiin	cheol
+IT2a-n.txt	True	f103r.17	3	qokal	oty or aiin	
+IT2a-n.txt	True	f104r.28	3	cheeol	sor or aiin	otam
+IT2a-n.txt	True	f104v.38	3	qokain	chey or aiin	cheo
+IT2a-n.txt	True	f104v.38	3	aiin	cheo or aiin	chedain
+IT2a-n.txt	True	f105v.5	3	daiin	chedy daiin okaildy	opchedaiin
+IT2a-n.txt	True	f105v.26	3	otar	otal or aiin	chedor
+IT2a-n.txt	True	f106r.17	3	qockhey	qokedain or aiin	chodar
+IT2a-n.txt	True	f107r.11	3	ykeeol	l or aiin	okaiin
+IT2a-n.txt	True	f108r.40	3	chol	qekeey or aiin	chckhom
+IT2a-n.txt	True	f111r.46	3	al	olchal or aiin	cheom
+IT2a-n.txt	True	f112r.1	3	ally	oteedal or aiin	chcphy
+IT2a-n.txt	True	f112r.20	3		qoaiin or aiin	cheol
+IT2a-n.txt	True	f112v.13	3	otchedy	chedy daiin chedal	chedy
+IT2a-n.txt	True	f112v.18	3		saiin or aiin	chey
+IT2a-n.txt	True	f113v.43	3	keey	lkeees or aiin	otaiin
+IT2a-n.txt	True	f114r.6	3	daiiin	chedy daiin ykeedy	okeeedy
+IT2a-n.txt	True	f114r.37	3		odar or aiin	otshedy
+IT2a-n.txt	True	f114v.31	3	okol	okaiin otaiin otal	qotar
+IT2a-n.txt	True	f114v.37	3	qokar	otaiin otal okaiin	chey
+IT2a-n.txt	False	f10r.4	1	ctho	ckhy or aiin	chtchor
+IT2a-n.txt	False	f20v.4	1		sho or aiin	shol
+IT2a-n.txt	False	f31r.14	2	or	chedy daiin okeedy	
+IT2a-n.txt	False	f33r.5	2		pair or aiin	otaiin
+IT2a-n.txt	False	f33r.7	2	chos	aiin or aiin	cheekaiin
+IT2a-n.txt	False	f33v.9	2		sar or aiin	chor
+IT2a-n.txt	False	f34v.4	2	qoldar	chedy daiin otam	
+IT2a-n.txt	False	f39v.1	2	ofchy	kar or aiin	dol
+IT2a-n.txt	False	f39v.3	2	okaiifchody	saiin or aiin	qokaiin
+IT2a-n.txt	False	f39v.4	2	qokedy	dal or aiin	shky
+IT2a-n.txt	False	f39v.5	2	kain	otar or aiin	okaiin
+IT2a-n.txt	False	f43v.12	2	cthey	oteol or aiin	odain
+IT2a-n.txt	False	f50r.7	2	qotal	kaiin otaiin otal	she
+IT2a-n.txt	False	f55r.2	2		okair or aiin	chody
+IT2a-n.txt	False	f55r.5	2		y or aiin	okal
+IT2a-n.txt	False	f79r.13	2	opchedy	qotar or aiin	ol
+IT2a-n.txt	False	f79v.39	2	sheey	or or aiin	yefaiin
+IT2a-n.txt	False	f83v.13	2	chedy	chedy daiin chckhey	cheor
+IT2a-n.txt	False	f84v.17	2	otol	chedy daiin dol	sheedy
+IT2a-n.txt	False	f85r1.33	2	ytar	otedy or aiin	otar
+IT2a-n.txt	False	f85r2.2	2	sain	or or aiin	opchdy
+IT2a-n.txt	False	f86v4.6	2	olsheey	qokey or aiin	sheeor
+IT2a-n.txt	False	f86v4.7	2	tol	shs or aiin	ol
+IT2a-n.txt	False	f86v6.7	2	qokaiin	ylchedor or aiin	ol
+IT2a-n.txt	False	f86v6.17	2		par or aiin	dar
+IT2a-n.txt	False	f86v5.13	2	teody	cthy or aiin	otar
+IT2a-n.txt	False	f86v5.23	2		ykaiin or aiin	okol
+IT2a-n.txt	False	f86v5.32	2	qotal	shdy or aiin	chody
+IT2a-n.txt	False	f86v5.35	2		ychey or aiin	ytair
+IT2a-n.txt	False	f88r.27	1	chol	cheey or aiin	oldal
+IT2a-n.txt	False	f94r.7	3		pchedar or aiin	cheor
+IT2a-n.txt	False	f95v2.3	3	shekain	okar or aiin	chckhy
+IT2a-n.txt	False	f95v1.11	3	kshedy	qotches or aiin	shekain
+IT2a-n.txt	False	f99v.34	1	olshy	qokeeor or aiin	dol
+IT2a-n.txt	False	f101r.2	1	shey	teol or aiin	chol
+IT2a-n.txt	False	f101r.5	1	cheol	okor or aiin	cheol
+IT2a-n.txt	False	f103r.17	3	qokal	oty or aiin	
+IT2a-n.txt	False	f104r.28	3	cheeol	sor or aiin	otam
+IT2a-n.txt	False	f104v.38	3	qokain	chey or aiin	cheo
+IT2a-n.txt	False	f104v.38	3	aiin	cheo or aiin	chedain
+IT2a-n.txt	False	f105v.5	3	daiin	chedy daiin okaildy	opchedaiin
+IT2a-n.txt	False	f105v.26	3	otar	otal or aiin	chedor
+IT2a-n.txt	False	f106r.17	3	qockhey	qokedain or aiin	chodar
+IT2a-n.txt	False	f107r.11	3	ykeeol	l or aiin	okaiin
+IT2a-n.txt	False	f108r.40	3	chol	qekeey or aiin	chckhom
+IT2a-n.txt	False	f111r.46	3	al	olchal or aiin	cheom
+IT2a-n.txt	False	f112r.1	3	ally	oteedal or aiin	chcphy
+IT2a-n.txt	False	f112r.20	3		qoaiin or aiin	cheol
+IT2a-n.txt	False	f112v.13	3	otchedy	chedy daiin chedal	chedy
+IT2a-n.txt	False	f112v.18	3		saiin or aiin	chey
+IT2a-n.txt	False	f113v.43	3	keey	lkeees or aiin	otaiin
+IT2a-n.txt	False	f114r.6	3	daiiin	chedy daiin ykeedy	okeeedy
+IT2a-n.txt	False	f114r.37	3		odar or aiin	otshedy
+IT2a-n.txt	False	f114v.31	3	okol	okaiin otaiin otal	qotar
+IT2a-n.txt	False	f114v.37	3	qokar	otaiin otal okaiin	chey

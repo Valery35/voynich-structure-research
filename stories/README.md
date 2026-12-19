@@ -43,7 +43,7 @@ The chief accountant put on his spectacles.
 
 “What more do they want?”
 
-“Twenty-four. For the little barrel they detained in Augsburg. We had to get it released.”
+“Twenty-four. For the little barrel they detained in Augsburg.”
 
 “Who was executed?”
 

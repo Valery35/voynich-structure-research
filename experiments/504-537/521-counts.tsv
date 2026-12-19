@@ -1,0 +1,267 @@
+source	scope	pattern	count	pages
+ZL3b-n.txt	all	chol	393	149
+ZL3b-n.txt	all	chor	211	108
+ZL3b-n.txt	all	cthor	42	32
+ZL3b-n.txt	all	chyty	4	4
+ZL3b-n.txt	all	choty	39	30
+ZL3b-n.txt	all	chity	0	0
+ZL3b-n.txt	all	chety	22	21
+ZL3b-n.txt	all	chol chor	7	7
+ZL3b-n.txt	all	chol cthor	2	2
+ZL3b-n.txt	all	chor chol	8	7
+ZL3b-n.txt	all	chor cthor	2	2
+ZL3b-n.txt	all	cthor chol	3	3
+ZL3b-n.txt	all	cthor chor	1	1
+ZL3b-n.txt	all	chol chor cthor	1	1
+ZL3b-n.txt	all	chol cthor chor	0	0
+ZL3b-n.txt	all	chor chol cthor	0	0
+ZL3b-n.txt	all	chor cthor chol	0	0
+ZL3b-n.txt	all	cthor chol chor	2	2
+ZL3b-n.txt	all	cthor chor chol	0	0
+ZL3b-n.txt	1	chol	267	92
+ZL3b-n.txt	1	chor	176	84
+ZL3b-n.txt	1	cthor	40	30
+ZL3b-n.txt	1	chyty	3	3
+ZL3b-n.txt	1	choty	23	18
+ZL3b-n.txt	1	chity	0	0
+ZL3b-n.txt	1	chety	6	6
+ZL3b-n.txt	1	chol chor	7	7
+ZL3b-n.txt	1	chol cthor	2	2
+ZL3b-n.txt	1	chor chol	8	7
+ZL3b-n.txt	1	chor cthor	2	2
+ZL3b-n.txt	1	cthor chol	3	3
+ZL3b-n.txt	1	cthor chor	1	1
+ZL3b-n.txt	1	chol chor cthor	1	1
+ZL3b-n.txt	1	chol cthor chor	0	0
+ZL3b-n.txt	1	chor chol cthor	0	0
+ZL3b-n.txt	1	chor cthor chol	0	0
+ZL3b-n.txt	1	cthor chol chor	2	2
+ZL3b-n.txt	1	cthor chor chol	0	0
+ZL3b-n.txt	2	chol	33	18
+ZL3b-n.txt	2	chor	9	7
+ZL3b-n.txt	2	cthor	2	2
+ZL3b-n.txt	2	chyty	1	1
+ZL3b-n.txt	2	choty	4	3
+ZL3b-n.txt	2	chity	0	0
+ZL3b-n.txt	2	chety	6	6
+ZL3b-n.txt	2	chol chor	0	0
+ZL3b-n.txt	2	chol cthor	0	0
+ZL3b-n.txt	2	chor chol	0	0
+ZL3b-n.txt	2	chor cthor	0	0
+ZL3b-n.txt	2	cthor chol	0	0
+ZL3b-n.txt	2	cthor chor	0	0
+ZL3b-n.txt	2	chol chor cthor	0	0
+ZL3b-n.txt	2	chol cthor chor	0	0
+ZL3b-n.txt	2	chor chol cthor	0	0
+ZL3b-n.txt	2	chor cthor chol	0	0
+ZL3b-n.txt	2	cthor chol chor	0	0
+ZL3b-n.txt	2	cthor chor chol	0	0
+ZL3b-n.txt	3	chol	67	25
+ZL3b-n.txt	3	chor	17	12
+ZL3b-n.txt	3	cthor	0	0
+ZL3b-n.txt	3	chyty	0	0
+ZL3b-n.txt	3	choty	8	5
+ZL3b-n.txt	3	chity	0	0
+ZL3b-n.txt	3	chety	2	2
+ZL3b-n.txt	3	chol chor	0	0
+ZL3b-n.txt	3	chol cthor	0	0
+ZL3b-n.txt	3	chor chol	0	0
+ZL3b-n.txt	3	chor cthor	0	0
+ZL3b-n.txt	3	cthor chol	0	0
+ZL3b-n.txt	3	cthor chor	0	0
+ZL3b-n.txt	3	chol chor cthor	0	0
+ZL3b-n.txt	3	chol cthor chor	0	0
+ZL3b-n.txt	3	chor chol cthor	0	0
+ZL3b-n.txt	3	chor cthor chol	0	0
+ZL3b-n.txt	3	cthor chol chor	0	0
+ZL3b-n.txt	3	cthor chor chol	0	0
+ZL3b-n.txt	4	chol	20	13
+ZL3b-n.txt	4	chor	5	3
+ZL3b-n.txt	4	cthor	0	0
+ZL3b-n.txt	4	chyty	0	0
+ZL3b-n.txt	4	choty	3	3
+ZL3b-n.txt	4	chity	0	0
+ZL3b-n.txt	4	chety	2	2
+ZL3b-n.txt	4	chol chor	0	0
+ZL3b-n.txt	4	chol cthor	0	0
+ZL3b-n.txt	4	chor chol	0	0
+ZL3b-n.txt	4	chor cthor	0	0
+ZL3b-n.txt	4	cthor chol	0	0
+ZL3b-n.txt	4	cthor chor	0	0
+ZL3b-n.txt	4	chol chor cthor	0	0
+ZL3b-n.txt	4	chol cthor chor	0	0
+ZL3b-n.txt	4	chor chol cthor	0	0
+ZL3b-n.txt	4	chor cthor chol	0	0
+ZL3b-n.txt	4	cthor chol chor	0	0
+ZL3b-n.txt	4	cthor chor chol	0	0
+ZL3b-n.txt	5	chol	0	0
+ZL3b-n.txt	5	chor	1	1
+ZL3b-n.txt	5	cthor	0	0
+ZL3b-n.txt	5	chyty	0	0
+ZL3b-n.txt	5	choty	1	1
+ZL3b-n.txt	5	chity	0	0
+ZL3b-n.txt	5	chety	5	4
+ZL3b-n.txt	5	chol chor	0	0
+ZL3b-n.txt	5	chol cthor	0	0
+ZL3b-n.txt	5	chor chol	0	0
+ZL3b-n.txt	5	chor cthor	0	0
+ZL3b-n.txt	5	cthor chol	0	0
+ZL3b-n.txt	5	cthor chor	0	0
+ZL3b-n.txt	5	chol chor cthor	0	0
+ZL3b-n.txt	5	chol cthor chor	0	0
+ZL3b-n.txt	5	chor chol cthor	0	0
+ZL3b-n.txt	5	chor cthor chol	0	0
+ZL3b-n.txt	5	cthor chol chor	0	0
+ZL3b-n.txt	5	cthor chor chol	0	0
+ZL3b-n.txt	other	chol	6	1
+ZL3b-n.txt	other	chor	3	1
+ZL3b-n.txt	other	cthor	0	0
+ZL3b-n.txt	other	chyty	0	0
+ZL3b-n.txt	other	choty	0	0
+ZL3b-n.txt	other	chity	0	0
+ZL3b-n.txt	other	chety	1	1
+ZL3b-n.txt	other	chol chor	0	0
+ZL3b-n.txt	other	chol cthor	0	0
+ZL3b-n.txt	other	chor chol	0	0
+ZL3b-n.txt	other	chor cthor	0	0
+ZL3b-n.txt	other	cthor chol	0	0
+ZL3b-n.txt	other	cthor chor	0	0
+ZL3b-n.txt	other	chol chor cthor	0	0
+ZL3b-n.txt	other	chol cthor chor	0	0
+ZL3b-n.txt	other	chor chol cthor	0	0
+ZL3b-n.txt	other	chor cthor chol	0	0
+ZL3b-n.txt	other	cthor chol chor	0	0
+ZL3b-n.txt	other	cthor chor chol	0	0
+IT2a-n.txt	all	chol	396	151
+IT2a-n.txt	all	chor	219	113
+IT2a-n.txt	all	cthor	45	35
+IT2a-n.txt	all	chyty	4	4
+IT2a-n.txt	all	choty	37	28
+IT2a-n.txt	all	chity	0	0
+IT2a-n.txt	all	chety	25	25
+IT2a-n.txt	all	chol chor	7	7
+IT2a-n.txt	all	chol cthor	2	2
+IT2a-n.txt	all	chor chol	9	8
+IT2a-n.txt	all	chor cthor	3	3
+IT2a-n.txt	all	cthor chol	4	4
+IT2a-n.txt	all	cthor chor	1	1
+IT2a-n.txt	all	chol chor cthor	1	1
+IT2a-n.txt	all	chol cthor chor	0	0
+IT2a-n.txt	all	chor chol cthor	0	0
+IT2a-n.txt	all	chor cthor chol	0	0
+IT2a-n.txt	all	cthor chol chor	2	2
+IT2a-n.txt	all	cthor chor chol	0	0
+IT2a-n.txt	1	chol	273	93
+IT2a-n.txt	1	chor	179	85
+IT2a-n.txt	1	cthor	42	32
+IT2a-n.txt	1	chyty	3	3
+IT2a-n.txt	1	choty	21	16
+IT2a-n.txt	1	chity	0	0
+IT2a-n.txt	1	chety	7	7
+IT2a-n.txt	1	chol chor	7	7
+IT2a-n.txt	1	chol cthor	2	2
+IT2a-n.txt	1	chor chol	9	8
+IT2a-n.txt	1	chor cthor	3	3
+IT2a-n.txt	1	cthor chol	4	4
+IT2a-n.txt	1	cthor chor	1	1
+IT2a-n.txt	1	chol chor cthor	1	1
+IT2a-n.txt	1	chol cthor chor	0	0
+IT2a-n.txt	1	chor chol cthor	0	0
+IT2a-n.txt	1	chor cthor chol	0	0
+IT2a-n.txt	1	cthor chol chor	2	2
+IT2a-n.txt	1	cthor chor chol	0	0
+IT2a-n.txt	2	chol	31	18
+IT2a-n.txt	2	chor	11	9
+IT2a-n.txt	2	cthor	2	2
+IT2a-n.txt	2	chyty	1	1
+IT2a-n.txt	2	choty	4	3
+IT2a-n.txt	2	chity	0	0
+IT2a-n.txt	2	chety	7	7
+IT2a-n.txt	2	chol chor	0	0
+IT2a-n.txt	2	chol cthor	0	0
+IT2a-n.txt	2	chor chol	0	0
+IT2a-n.txt	2	chor cthor	0	0
+IT2a-n.txt	2	cthor chol	0	0
+IT2a-n.txt	2	cthor chor	0	0
+IT2a-n.txt	2	chol chor cthor	0	0
+IT2a-n.txt	2	chol cthor chor	0	0
+IT2a-n.txt	2	chor chol cthor	0	0
+IT2a-n.txt	2	chor cthor chol	0	0
+IT2a-n.txt	2	cthor chol chor	0	0
+IT2a-n.txt	2	cthor chor chol	0	0
+IT2a-n.txt	3	chol	69	25
+IT2a-n.txt	3	chor	20	14
+IT2a-n.txt	3	cthor	1	1
+IT2a-n.txt	3	chyty	0	0
+IT2a-n.txt	3	choty	8	5
+IT2a-n.txt	3	chity	0	0
+IT2a-n.txt	3	chety	4	4
+IT2a-n.txt	3	chol chor	0	0
+IT2a-n.txt	3	chol cthor	0	0
+IT2a-n.txt	3	chor chol	0	0
+IT2a-n.txt	3	chor cthor	0	0
+IT2a-n.txt	3	cthor chol	0	0
+IT2a-n.txt	3	cthor chor	0	0
+IT2a-n.txt	3	chol chor cthor	0	0
+IT2a-n.txt	3	chol cthor chor	0	0
+IT2a-n.txt	3	chor chol cthor	0	0
+IT2a-n.txt	3	chor cthor chol	0	0
+IT2a-n.txt	3	cthor chol chor	0	0
+IT2a-n.txt	3	cthor chor chol	0	0
+IT2a-n.txt	4	chol	17	12
+IT2a-n.txt	4	chor	5	3
+IT2a-n.txt	4	cthor	0	0
+IT2a-n.txt	4	chyty	0	0
+IT2a-n.txt	4	choty	3	3
+IT2a-n.txt	4	chity	0	0
+IT2a-n.txt	4	chety	2	2
+IT2a-n.txt	4	chol chor	0	0
+IT2a-n.txt	4	chol cthor	0	0
+IT2a-n.txt	4	chor chol	0	0
+IT2a-n.txt	4	chor cthor	0	0
+IT2a-n.txt	4	cthor chol	0	0
+IT2a-n.txt	4	cthor chor	0	0
+IT2a-n.txt	4	chol chor cthor	0	0
+IT2a-n.txt	4	chol cthor chor	0	0
+IT2a-n.txt	4	chor chol cthor	0	0
+IT2a-n.txt	4	chor cthor chol	0	0
+IT2a-n.txt	4	cthor chol chor	0	0
+IT2a-n.txt	4	cthor chor chol	0	0
+IT2a-n.txt	5	chol	2	2
+IT2a-n.txt	5	chor	1	1
+IT2a-n.txt	5	cthor	0	0
+IT2a-n.txt	5	chyty	0	0
+IT2a-n.txt	5	choty	1	1
+IT2a-n.txt	5	chity	0	0
+IT2a-n.txt	5	chety	4	4
+IT2a-n.txt	5	chol chor	0	0
+IT2a-n.txt	5	chol cthor	0	0
+IT2a-n.txt	5	chor chol	0	0
+IT2a-n.txt	5	chor cthor	0	0
+IT2a-n.txt	5	cthor chol	0	0
+IT2a-n.txt	5	cthor chor	0	0
+IT2a-n.txt	5	chol chor cthor	0	0
+IT2a-n.txt	5	chol cthor chor	0	0
+IT2a-n.txt	5	chor chol cthor	0	0
+IT2a-n.txt	5	chor cthor chol	0	0
+IT2a-n.txt	5	cthor chol chor	0	0
+IT2a-n.txt	5	cthor chor chol	0	0
+IT2a-n.txt	other	chol	4	1
+IT2a-n.txt	other	chor	3	1
+IT2a-n.txt	other	cthor	0	0
+IT2a-n.txt	other	chyty	0	0
+IT2a-n.txt	other	choty	0	0
+IT2a-n.txt	other	chity	0	0
+IT2a-n.txt	other	chety	1	1
+IT2a-n.txt	other	chol chor	0	0
+IT2a-n.txt	other	chol cthor	0	0
+IT2a-n.txt	other	chor chol	0	0
+IT2a-n.txt	other	chor cthor	0	0
+IT2a-n.txt	other	cthor chol	0	0
+IT2a-n.txt	other	cthor chor	0	0
+IT2a-n.txt	other	chol chor cthor	0	0
+IT2a-n.txt	other	chol cthor chor	0	0
+IT2a-n.txt	other	chor chol cthor	0	0
+IT2a-n.txt	other	chor cthor chol	0	0
+IT2a-n.txt	other	cthor chol chor	0	0
+IT2a-n.txt	other	cthor chor chol	0	0

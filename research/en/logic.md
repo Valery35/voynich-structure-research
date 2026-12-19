@@ -20,6 +20,18 @@ We examined which parts of an entry recur across scribal hands and whether these
 
 <a id="fields503"></a>
 
+
+<a id="water537"></a>
+
+### How the drawings show water in motion
+
+On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Their positions help us locate the stream. Counting outlets alone cannot tell us how many people took part.
+
+The upper middle rosette on f85v–f86r repeats a detail from f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. In the rosette the lines extend towards starry sectors. The illustrator may have used one convention for different processes. It does not identify a star associated with a particular treatment.
+
+[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [GitHub](lexicon.md)
+
+
 ## What goes between shey and chedy?
 
 A scribe compiling separate notes into a reference book might keep the order of information while changing individual words. One line gives us a test case.
