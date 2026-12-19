@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>How the Voynich manuscript is organized · ASTRA</title><link href="mark.svg" rel="icon"/><meta content="We studied how scribes divided the text into entries and connected them to drawings. We compared hands, labels and recurring passages across the manuscript." name="description"/><meta content="How the Voynich manuscript is organized · ASTRA" property="og:title"/><meta content="We studied how scribes divided the text into entries and connected them to drawings. We compared hands, labels and recurring passages across the manuscript." property="og:description"/><meta content="https://astra-voynich.burblingblock8.chatgpt.site/herb.svg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><link href="report.ru.html" hreflang="ru" rel="alternate"/><link href="style.css" rel="stylesheet"/><style>.scroll432{overflow:auto;margin:1.2em 0;clear:both}.scroll432 table{min-width:540px}.scroll432 th,.scroll432 td{padding:9px;text-align:left;vertical-align:top}article h2{clear:both}@media(max-width:540px){article img[src="f96r.jpg"]{float:none!important;width:80%!important;margin:auto!important;display:block}}</style><style>article .guide432{font:500 17px/2 Plex,sans-serif;border-block:1px solid #bcb59f;padding:12px 0}article h3{line-height:1.28;margin-top:1.65em}article details>summary{cursor:pointer;color:var(--red);font-weight:bold;padding:.7em 0;border-top:1px solid #bcb59f}article a[id]{scroll-margin-top:2em}article .scroll432 th{background:#24483e;color:white}article .scroll432 tr:nth-child(even){background:#eee7d466}article li{margin-bottom:.55em}article .scroll432 td:first-child{font-weight:600}@media(max-width:600px){article .scroll432 table{min-width:0;font-size:14px}article .scroll432 td,article .scroll432 th{padding:5px;line-height:1.4}article h2{font-size:30px}}</style><style>article pre{overflow:auto;line-height:1.55;padding:12px;background:#eee7d466}article pre code{font-size:.84em}</style><style>article .contents{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 20px;font:500 16px/1.45 Plex,sans-serif}article .contents a{display:block;padding:10px 0;text-decoration:none!important;border-bottom:1px solid var(--line)}article h2{border-top:1px solid var(--line);padding-top:.6em;margin-top:1.55em}article pre{overflow:auto;background:#eee7d4;padding:1em;font-size:15px}article .note{font:500 18px/1.55 Plex,sans-serif}article .scroll432 table{min-width:0}article code{font-size:.91em}article a[id]{display:block;scroll-margin-top:24px}@media(max-width:620px){article .contents{grid-template-columns:1fr}article h2{font-size:30px}}</style><style>
+article .months{width:100%;font-size:15px}
+article .months td,article .months th{padding:9px 5px;text-align:left;vertical-align:top}
+article .months tr:nth-child(even){background:#eee7d466}
+@media(max-width:740px){
+article .months,article .months tbody{display:block}
+article .months thead{display:none}
+article .months tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid #b8ac91}
+article .months td,article .months td:last-child{min-width:0;border:none;overflow-wrap:anywhere}
+article .months td:first-child{grid-column:span 2}
+article .months td:before{content:attr(data-caption);display:block;font:12px/1.5 sans-serif;color:#475f56}
+}
+</style>
+</head>
+<body><header><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html">Logic</a><a aria-current="page" href="report.html">Report</a><a href="archive.html">Research</a><a href="literature.html">Essays &amp; fiction</a></nav><div class="langs"><a aria-current="page" href="report.html">EN</a> / <a href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
+<main><article><div class="eyebrow">ASTRA · Research report</div><h1>How the Voynich manuscript is organized</h1><a id="findings"></a>
+<a id="intro"></a><h2 style="font:500 19px Plex,sans-serif;border:0;color:var(--red)">Introduction</h2>
+<p>We studied how scribes divided the text into entries and connected them to drawings. We compared hands, labels and recurring passages across the manuscript.</p>
+<p class="note"><strong>Main finding.</strong> Text by one scribe helps predict the order in which another scribe wrote two adjacent words. Across Hands 2 and 3, the model scored 69–72% of the available points. After shuffling, the score was close to 51%.</p>
+<p>On individual folios we can link a label to a particular line. A book-wide system of references has yet to emerge. The language, word meanings and proposed numerical scale remain unresolved.</p>
+<h2 id="contents">Contents</h2>
+
+<ul class="contents">
+<li><a href="#terms">Notation and terminology</a></li>
+<li><a href="#methods">Materials and methods</a></li>
+<li><a href="#boundaries">Word and paragraph boundaries</a></li>
+<li><a href="#order">Word order across scribes</a></li>
+<li><a href="#labels">Drawings, labels and cross-references</a></li>
+<li><a href="#numbers">Numbers, doses and plant properties</a></li>
+<li><a href="#calendar">Calendar and zodiac</a></li>
+<li><a href="#baths">Baths and treatment methods</a></li>
+<li><a href="#compilation">Compilation and copying errors</a></li>
+<li><a href="#checks">Tests of individual hypotheses</a></li>
+<li><a href="#conclusions">Conclusions</a></li>
+<li><a href="#sources">Sources and data</a></li>
+</ul>
+
+<a id="terms"></a>
+<h2 id="notation-and-terminology">Notation and terminology</h2>
+<p><strong>How to read <code>f89v2.5 — sheol</code>.</strong> Turn to the second panel on the back of folio 89. Position 5 in the transcription is a label beneath a drawing. The Latin letters on the right represent written signs. Their pronunciation is unknown.</p>
+<div class="scroll432"><table>
+<thead>
+<tr class="header">
+<th>Notation</th>
+<th>Meaning in this report</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MS 408</td>
+<td>Shelfmark of the manuscript at Yale University’s Beinecke Library</td>
+</tr>
+<tr class="even">
+<td>f116, f116r, f116v</td>
+<td>Folio 116, its front (recto) and its back (verso). A folio is a leaf with two sides</td>
+</tr>
+<tr class="odd">
+<td>f80r.45</td>
+<td>Line 45 on the front of folio 80. For a label, the number after the dot identifies its position in the transcription</td>
+</tr>
+<tr class="even">
+<td>EVA</td>
+<td>European Voynich Alphabet, a way to represent the signs in Latin letters. Two letters such as ch can represent a single manuscript sign</td>
+</tr>
+<tr class="odd">
+<td>IT, ZL</td>
+<td>Two transcriptions of the same manuscript. IT is Takeshi Takahashi’s reading. ZL is the reading by René Zandbergen and Gabriel Landini</td>
+</tr>
+<tr class="even">
+<td>Word, stem, ending</td>
+<td>A word is a group of signs between transcribed spaces. We separate stems and endings to compare similar forms. Their grammatical functions are unknown</td>
+</tr>
+<tr class="odd">
+<td>pch-, -ain, q…n</td>
+<td>A word beginning, an ending and a form with known outer signs. The ellipsis stands for a variable sequence</td>
+</tr>
+<tr class="even">
+<td>Hands 1–5</td>
+<td>Groups of pages attributed on handwriting evidence to five proposed scribes</td>
+</tr>
+<tr class="odd">
+<td>Currier A and B</td>
+<td>Two text groups with different sign frequencies and combinations. The code 2B combines the hand number with the text group</td>
+</tr>
+<tr class="even">
+<td>Bifolium, quire</td>
+<td>One folded sheet of parchment makes two leaves, a bifolium. Nested sheets form a quire. T1–T6 are ASTRA’s codes for the bifolia of Quire 20</td>
+</tr>
+<tr class="odd">
+<td>I, II, III, IV</td>
+<td>Provisional levels assigned by the researchers. We have no independent evidence that the manuscript uses Roman numerals</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reading-a-transcription">Reading a transcription</h3>
+<p><strong>IVTFF</strong> stands for Intermediate Voynich Transliteration File Format. EVA specifies how to represent signs. IVTFF stores those readings alongside their location and layout. The following IT excerpt shows a label and the first four words of the paragraph below the drawings.</p>
+<pre class="text"><code>&lt;f89v2.5,@Lf&gt;     sheol
+&lt;f89v2.7,@P0&gt;     &lt;%&gt;kosar.sheol.s.aiin</code></pre>
+<ul>
+<li><strong>f116r</strong> refers to the entire front of folio 116. No line number is specified.</li>
+<li><strong>f89v2.7</strong> is position 7 on the second panel of the verso of folio 89. The numbering includes labels, so the first line of running text here is numbered 7.</li>
+<li><strong>Lf</strong> identifies a label and <strong>P0</strong> a line of paragraph text in this example. The marker <code>&lt;%&gt;</code> indicates a paragraph opening. Transcribers supplied the markup.</li>
+<li>A dot within the text marks a clear space and a comma an uncertain one. IT reads <code>s.aiin</code> and ZL reads <code>s,aiin</code>. Both agree on <code>kosar.sheol</code>, so the later disagreement leaves the label match intact.</li>
+<li><strong>M5</strong> and <strong>T1</strong> identify sheets in ASTRA. For example, f80r belongs to M5 in Quire 13 and f103v to T1 in Quire 20. These codes let us exclude every side of a sheet from training together.</li>
+</ul>
+<p id="lex520"><a href="lexicon.html"><strong>Voynich manuscript glossary →</strong></a> Fragments, 30 labels, month names and a test of the provisional I–IV scale.</p><a id="methods"></a>
+<h2 id="materials-and-methods">Materials and methods</h2>
+<p>We used <a href="https://collections.library.yale.edu/catalog/2002046">manuscript images</a>, the <a href="https://www.voynich.nu/data/IT2a-n.txt">IT 2a</a> and <a href="https://www.voynich.nu/data/ZL3b-n.txt">ZL 3b</a> transcriptions and <a href="https://www.voynich.nu/writing.html#davis">hand attributions</a>. Each question required a different sample. Boundary tests needed continuous text, paragraph comparisons needed consistent markup, and matches to illustrations required legible labels.</p>
+<p>For prediction tests we separated the data used to estimate frequencies from the test material. Both leaves of a sheet, including their reverse sides, stayed together. For tests across hands we estimated frequencies from a different scribe. Individual case studies report the relevant positions, including disagreements between IT and ZL. Agreement means two readers transcribed the same artifact alike.</p>
+<a id="stats"></a>
+<h3 id="reading-the-statistics">Reading the statistics</h3>
+<p><strong>Precision</strong> is the fraction of proposed matches that are correct. <strong>Recall</strong> is the fraction of known cases found. A rule that finds 180 genuine beginnings and flags 15 additional lines has precision 180 / 195. With 652 known beginnings, its recall is 180 / 652. <strong>F1</strong> is their harmonic mean. A low value for either measure brings it down.</p>
+<p>A <strong>randomized control</strong> repeats a calculation after shuffling the data. The fraction of permutations giving a result at least as strong as the observed one estimates the p-value. It does not give the probability that a hypothesis is true. <strong>Loss in bits</strong> increases when a model assigns less probability to the outcome that actually occurs. On the same examples, lower loss is better.</p>
+<a id="results"></a>
+<a id="boundaries"></a>
+<h2 id="word-and-paragraph-boundaries">Word and paragraph boundaries</h2>
+<ol type="1">
+<li><strong>Spaces.</strong> We removed separators. At each position one model estimated the likelihood of a boundary from preceding signs and a second model used following signs. We compared the recovered spaces with the transcription, counting extra spaces, missing spaces and entire passages with no boundary errors.</li>
+<li><strong>Paragraphs.</strong> In 652 paragraphs with matching boundaries we flagged lines whose first word began with pch- or pol-. How often did a flagged line open a paragraph? How many of all paragraph openings did this find?</li>
+</ol>
+<p>The model recovered <strong>25,864 of 29,166 spaces (88.7%)</strong>. It missed 3,302 boundaries and inserted 2,648 extra spaces. Of the spaces it supplied, 90.7% matched the transcription. Among passages at least 20 signs long, only <strong>29.1%</strong> had every boundary correct. Errors can accumulate even when individual predictions are accurate.</p>
+<p>In IT, 180 of 195 lines beginning with pch- or pol- open a paragraph. The rule has 92.3% precision and finds 180 of 652 openings, or 27.6%. The other 472 paragraphs begin differently. In ZL, 159 of 173 flagged lines open paragraphs.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md">Boundary experiment</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/control.tsv">Openings by hand</a></p>
+<a id="order"></a>
+<h2 id="word-order-across-scribes">Word order across scribes</h2>
+<ol type="1">
+<li><strong>Order.</strong> We divided continuous runs in long lines into groups of eight words. We swapped positions 2 and 3, 4 and 5, and 6 and 7 in separate trials, excluding identical words. For each arrangement we examined the three affected joins. From another hand we counted how often each final sign occurred next to the following initial sign. We added 0.5 to each count so an unseen pair would not bring the score to zero. We multiplied the three values and selected the higher scoring order.</li>
+<li><strong>Control.</strong> For each of the eight positions we shuffled words between groups from the same hand and sheet. This preserved word frequencies by position while disrupting adjacency. We repeated the procedure 500 times. This tests the contribution of neighboring words. Grammar, thematic repetition and copying habits could all contribute.</li>
+</ol>
+<div class="scroll432"><table>
+<thead>
+<tr class="header">
+<th>Training → test hand</th>
+<th style="text-align: right;">IT</th>
+<th style="text-align: right;">ZL</th>
+<th style="text-align: right;">Mean after shuffling, IT / ZL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hand 2 → 3</td>
+<td style="text-align: right;">71.96%</td>
+<td style="text-align: right;">70.84%</td>
+<td style="text-align: right;">50.86 / 50.65%</td>
+</tr>
+<tr class="even">
+<td>Hand 3 → 2</td>
+<td style="text-align: right;">71.13%</td>
+<td style="text-align: right;">69.32%</td>
+<td style="text-align: right;">50.79 / 50.75%</td>
+</tr>
+<tr class="odd">
+<td>Hand 1 → 3</td>
+<td style="text-align: right;">69.07%</td>
+<td style="text-align: right;">65.49%</td>
+<td style="text-align: right;">50.61 / 50.37%</td>
+</tr>
+<tr class="even">
+<td>Hand 3 → 1</td>
+<td style="text-align: right;">63.01%</td>
+<td style="text-align: right;">59.60%</td>
+<td style="text-align: right;">50.65 / 50.73%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where 71.96% comes from.</strong> On seven sheets attributed to Hand 3, the Hand 2 model preferred the manuscript order 1,619 times and the swap 451 times. It gave equal scores 589 times. Awarding half a point for each tie gives (1,619 + 589 / 2) / 2,659 = 71.96%. Several swaps could come from one line, so the 2,659 comparisons are not independent observations.</p>
+<p><strong>When the two orders score equally.</strong> Line f80r.45 reads <code>shedy qokan chedy qotain</code>. Swapping qokan and qotain preserves every join because both words start with q and end with n. Distinguishing them requires evidence about their interiors. Equal scores tell us nothing about whether they mean the same thing.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/order.tsv">Correct choices, errors and ties</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/422/positions.tsv">Control with 500 permutations</a></p>
+<a id="swarm"></a>
+<h3 id="similar-words-on-nearby-lines">Similar words on nearby lines</h3>
+<p>In <a href="https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389">F-021</a>, Voynich Swarm looked for a one-edit variant of each word at least four characters long. Such matches occurred more often one line above than four lines above. The difference was 2.63 percentage points overall, 0.34 for Currier A (<a href="https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088">F-042</a>) and 3.15 for Currier B (<a href="https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366">F-044</a>). The result for B passed the shuffle test. The result for A was consistent with chance. These two tests alone cannot establish a difference between A and B.</p>
+<p>In <a href="https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/swarm/pilot">ASTRA’s exploratory test</a> we excluded exact repeats and balanced the number of candidate words of each length. On public practice pages the difference was 1.95 percentage points for ZL and 1.35 for IT. The interval for IT includes zero. <a href="https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320">Voynich Swarm ledger</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/swarm/README.md">Comparison of tests</a></p>
+<section id="results503"><h3 id="what-goes-between-shey-and-chedy">What goes between shey and chedy?</h3>
+<p>On f75r.22 a scribe wrote <code>shey … chedy</code> twice, first with <code>qokain</code> in the middle and then with <code>kar</code>. Across two hands we found eight instances. Four closely related forms account for six of them.</p>
+<p>We used <a href="https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication">Alexandre Bouchard’s generator</a> (<a href="https://paz.team/">PAZ</a>, Montréal). When we preserve adjacent pair counts on each B page and shuffle right neighbours for a given middle word, 500 trials yield an average of 11.42 frequent triples. The manuscript has 12. The count alone cannot establish that the scribes followed a shared instruction.</p>
+<p><a href="503.html">Twelve sequences and the model test</a></p>
+</section><a id="labels"></a>
+<h2 id="drawings-labels-and-cross-references">Drawings, labels and cross-references</h2>
+<p><strong>Illustrations and entries.</strong> We compared each legible label with whole words in running text on the same panel. Matches requiring an omitted sign counted separately. Across sections we looked for sets of at least three shared forms and compared their number with the count after shuffling words.</p>
+<p>We checked 16 label positions against 12 lines in three paragraphs on f89v2. IT has 15 fully legible labels and ZL has 14. Both transcriptions yield the same single exact match.</p>
+<div class="scroll432"><table>
+<thead>
+<tr class="header">
+<th>Label position</th>
+<th>Running text</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5, sheol</td>
+<td>Line 7, kosar sheol …</td>
+<td>Exact match at the second word</td>
+</tr>
+<tr class="even">
+<td>6, chokam</td>
+<td>Line 10, … daiin chkam</td>
+<td>One o is missing in the text</td>
+</tr>
+</tbody>
+</table></div>
+<p>We can identify the repeated label. This occurrence alone cannot tell us whether sheol names a plant, part of it or a product derived from it.</p>
+<p>A wider search across 58 label series and 652 paragraphs found <strong>10 matching sets across hands</strong>. Shuffling words yielded an average of 11.95. Sets of this size give us no reliable way to assign recipes to drawings.</p>
+<p><a href="https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg">Yale image</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/432/panel_check.tsv">All 16 positions</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/results/265-283/280-tests.tsv">Shuffled comparison</a></p>
+<h3 id="links-between-sections">Links between sections</h3>
+<p>Both transcriptions place <code>otaiin otain</code> on zodiac diagram f72r1.9, in the bathing section on f78v.31 and in the final quire on f106v.29. No triple spans all three in this test.</p>
+<p>Identifying an object requires using its label to distinguish the right description from similar entries. A shared pair alone cannot do that.</p>
+<a id="numbers"></a>
+<h2 id="numbers-doses-and-plant-properties">Numbers, doses and plant properties</h2>
+<h3 id="six-positions-on-folio-96">Six positions on folio 96</h3>
+<p>The plant on f96r has a drooping tip. Line 5 contains <code>daiin chodaiin</code>. Removing the shared ending aiin leaves the stems d and chod. The proposed scale assigns I to an, II to ain, III to aiin and IV to aiiin. This gives a tentative reading of “property D, degree III” and “property CHOD, degree III.” Splitting the second word as cho plus daiin allows a different interpretation, a qualified repetition of the first form.</p>
+<div class="scroll432"><table>
+<thead>
+<tr class="header">
+<th>Line on f96r</th>
+<th>IT</th>
+<th>ZL</th>
+<th>Proposed degrees IT / ZL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3</td>
+<td>toaiin</td>
+<td>toaiin</td>
+<td>III / III</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>daiin</td>
+<td>daiin</td>
+<td>III / III</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>chodaiin</td>
+<td>chodaiin</td>
+<td>III / III</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>daiin</td>
+<td>daiin</td>
+<td>III / III</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>aiin</td>
+<td>aiin</td>
+<td>III / III</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>cheodain</td>
+<td>cheodaiin</td>
+<td>II / III</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five agreements show that both transcribers recorded the same endings there. The last line shows what one disputed stroke can change. Even unanimous readings would still require an external check on III, such as an independently established count of the objects described.</p>
+<p><a href="https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r">Drawing and line comparison on f96r</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/cards.html">30 illustrated entries</a></p>
+<h3 id="distinguishing-an-index-a-count-and-a-dose">Distinguishing an index, a count and a dose</h3>
+<p>An index can be checked against the order of drawings, a count against visible parts and a dose against proportions in related recipes. Each proposed reading needs its own test.</p>
+<p>In two passages after <code>qokeey</code>, the count of i strokes plus the selected o totals three. Other bifolios showed no excess over chance. Only two marked paragraphs in quire 20 begin with <code>qokeey</code>. The reading “take” and the proposed dosage units remain hypothetical.</p>
+<h3 id="comparison-with-avicennas-canon">Comparison with Avicenna’s Canon</h3>
+<p><strong>Numbers and properties.</strong> We assigned provisional levels by counting i signs before n, then checked whether readings survived a change of transcription. For an external comparison we used Book II of Avicenna’s <em>Canon of Medicine</em>. First we tested whether frequency and position would reveal known headings. Next we tested eight ways to map two pairs of manuscript forms to four medicinal qualities. Success required improved predictions of a masked degree on another sheet.</p>
+<p>After we removed the drug names, the heading “Essence” stood out in initial position in 594 of 789 entries of the <em>Canon</em>. “Nature” opened the second segment in 212 of 729 entries with a continuation. Randomizing internal segments gave a mean of 70.5. Position can recover headings in a known reference book.</p>
+<p>In the manuscript the most frequent second-line openings differ across Hands 1, 2 and 3, respectively dsh-, ytc- and ych-. The comparison has a limitation. A physical line break may fall within a single topic.</p>
+<p>Using 121 manuscript passages and 88 formulas from Avicenna, we tested whether al/ar and ch/sh might represent heat, cold, dryness and moisture. Approximately 94% of 2,000 random permutations matched or exceeded the observed fit. On held-out sheets the average loss rose from 1.132 to 1.237 bits per example. The proposed meanings made degree predictions worse.</p>
+<p><a href="421.html">Compare mappings in the interactive table</a> · <a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/421">Four qualities</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/422-432/429/order.tsv">Order of headings</a></p>
+<a id="calendar"></a>
+<h2 id="calendar-and-zodiac">Calendar and zodiac</h2>
+<h3>The month names are unencrypted later additions</h3>
+<p>The names in the centres of the diagrams include mars and may, written in the Latin alphabet. <a href="https://www.voynich.nu/writing.html#zodiac">René Zandbergen</a> attributes them to a later hand on palaeographic grounds. The writer and the date remain unknown. The French features of these words tell us about the annotations. The language of the main text remains unidentified.</p>
+<p>Twelve zodiac diagrams preserve ten month names. Aries has two April inscriptions and Taurus has two May inscriptions. January and February are missing from the surviving sequence. The contents of the lost folio 74 are unknown.</p>
+<p>Two fifteenth-century calendars in French provide the comparison. The Walters Art Museum holds both the <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W262_tei.xml">Hours of the Use of Amiens, W.262</a>, folios 3r–12r, and the <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W269_tei.xml">Book of Hours W.269</a>, folios 6r–15r. Select a folio number or a French word to inspect the scan.</p>
+<a id="calendar520"></a><table class="months"><thead><tr><th scope="col">Month and sign</th><th scope="col">Folios</th><th scope="col">Voynich</th><th scope="col">W.262</th><th scope="col">W.269</th></tr></thead><tbody>
+<tr><td data-caption="Month and sign">March · Pisces</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg">f70v2</a></td><td data-caption="Voynich"><code>mars</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000009_sap.jpg">mars</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000013_sap.jpg">mars</a></td></tr>
+<tr><td data-caption="Month and sign">April · Aries</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg">f70v1</a> · <a href="https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg">f71r</a></td><td data-caption="Voynich"><code>aberil</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000011_sap.jpg">avril</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000015_sap.jpg">avril</a></td></tr>
+<tr><td data-caption="Month and sign">May · Taurus</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg">f71v</a> · <a href="https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg">f72r1</a></td><td data-caption="Voynich"><code>may</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000013_sap.jpg">may</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000017_sap.jpg">may</a></td></tr>
+<tr><td data-caption="Month and sign">June · Gemini</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg">f72r2</a></td><td data-caption="Voynich"><code>jong</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000015_sap.jpg">juing?</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000019_sap.jpg">juing</a></td></tr>
+<tr><td data-caption="Month and sign">July · Cancer</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg">f72r3</a></td><td data-caption="Voynich"><code>iollet</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000017_sap.jpg">juillet?</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000021_sap.jpg">juillet</a></td></tr>
+<tr><td data-caption="Month and sign">August · Leo</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg">f72v3</a></td><td data-caption="Voynich"><code>augst</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000019_sap.jpg">aoust</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000023_sap.jpg">aoust</a></td></tr>
+<tr><td data-caption="Month and sign">September · Virgo</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg">f72v2</a></td><td data-caption="Voynich"><code>septe[m]b[re]</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000021_sap.jpg">septembre</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000025_sap.jpg">septembre</a></td></tr>
+<tr><td data-caption="Month and sign">October · Libra</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg">f72v1</a></td><td data-caption="Voynich"><code>octe[m]bre</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000023_sap.jpg">octembre</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000027_sap.jpg">octobre</a></td></tr>
+<tr><td data-caption="Month and sign">November · Scorpio</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg">f73r</a></td><td data-caption="Voynich"><code>nove[m]bre</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000025_sap.jpg">novembre</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000029_sap.jpg">novembre</a></td></tr>
+<tr><td data-caption="Month and sign">December · Sagittarius</td><td data-caption="Folios"><a href="https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg">f73v</a></td><td data-caption="Voynich"><code>decebre</code></td><td data-caption="W.262"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W262/data/W.262/sap/W262_000027_sap.jpg">decembre</a></td><td data-caption="W.269"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W269/data/W.269/sap/W269_000031_sap.jpg">decembre</a></td></tr>
+</tbody></table>
+<p>The Voynich readings follow <a href="https://www.voynich.nu/writing.html#zodiac">René Zandbergen’s table</a>. Brackets mark supplied letters. For September we also tentatively supply a final e. We use lowercase and modern i/j and u/v conventions for the Books of Hours. Question marks flag letters obscured by glare on the gold.</p>
+<p><strong>October.</strong> The reading octe[m]bre on f72v1 has a full counterpart in W.262, folio 10r, octembre. W.269, folio 13r, reads octobre. The first example supports the expansion. The <a href="https://www.cnrtl.fr/etymologie/octobre">Trésor de la langue française</a> records octembre from the thirteenth to the fifteenth century.</p>
+<p><strong>June and August.</strong> The outer scale of a <a href="https://brunelleschi.imss.fi.it/galileopalazzostrozzi/object/AnonymousFrenchGearedAstrolabeZoom.html">fourteenth-century French astrolabe</a> reads jong, a <a href="https://voynichanalysis.wordpress.com/2012/03/25/about-month-names/">parallel noted in 2012</a>. W.269 reads juing. The Anglo-Norman Dictionary gives <a href="https://anglo-norman.net/entry/juin_1">joing and jung</a> as well as <a href="https://anglo-norman.net/entry/august">augst</a>. Related forms thus circulated beyond continental France. Both calendars read avril, leaving the two Voynich occurrences of aberil without an exact match here.</p>
+<h3>Which month goes with each sign?</h3>
+<p>In two books of hours from Bruges, <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W196_tei.xml">W.196</a> and <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W197_tei.xml">W.197</a>, the Walters catalogue assigns Pisces to February, Aries to March and Taurus to April. The Voynich annotations give March, April and May respectively. The one-month difference holds through Sagittarius. The ten signs form a single sequence. We counted the paired diagrams for Aries and Taurus once per sign.</p>
+
+
+<h3 id="mons-tournai">Mons and Tournai in the fifteenth century</h3>
+<p>The museum links the calendar of <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W267_tei.xml">W.267</a> from Hainaut (c. 1450–1460) to Mons through local feasts, including that of St Waltrude, patron saint of Mons. The catalogue tentatively assigns <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W263_tei.xml">W.263</a> (c. 1440–1450) to Tournai. Its calendar includes feasts associated with the dioceses of Tournai and Cambrai. Both cities are in present-day Belgium. The feasts alone cannot locate the workshops.</p>
+<table class="months"><thead><tr><th scope="col">Month</th><th scope="col">Voynich</th><th scope="col">Mons · W.267</th><th scope="col">Tournai (?) · W.263</th></tr></thead><tbody>
+<tr><td data-caption="Month">March</td><td data-caption="Voynich">mars</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000400_sap.jpg">mars</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000011_sap.jpg">mars</a></td></tr>
+<tr><td data-caption="Month">April</td><td data-caption="Voynich">aberil</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000014_sap.jpg">avril</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000012_sap.jpg">avril</a></td></tr>
+<tr><td data-caption="Month">May</td><td data-caption="Voynich">may</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000016_sap.jpg">may</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000013_sap.jpg">may</a></td></tr>
+<tr><td data-caption="Month">June</td><td data-caption="Voynich">jong</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000018_sap.jpg">juing</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000014_sap.jpg">juing</a></td></tr>
+<tr><td data-caption="Month">July</td><td data-caption="Voynich">iollet</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000020_sap.jpg">jullet</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000015_sap.jpg">jullet</a></td></tr>
+<tr><td data-caption="Month">August</td><td data-caption="Voynich">augst</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000022_sap.jpg">aoust</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000016_sap.jpg">aoust</a></td></tr>
+<tr><td data-caption="Month">September</td><td data-caption="Voynich">septe[m]b[re]</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000024_sap.jpg">septembre</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000017_sap.jpg">…</a></td></tr>
+<tr><td data-caption="Month">October</td><td data-caption="Voynich">octe[m]bre</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000026_sap.jpg">octembre</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000018_sap.jpg">octobre</a></td></tr>
+<tr><td data-caption="Month">November</td><td data-caption="Voynich">nove[m]bre</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000028_sap.jpg">novembre</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000019_sap.jpg">novembre</a></td></tr>
+<tr><td data-caption="Month">December</td><td data-caption="Voynich">decebre</td><td data-caption="Mons · W.267"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W267/data/W.267/sap/W267_000030_sap.jpg">decembre</a></td><td data-caption="Tournai (?) · W.263"><a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W263/data/W.263/sap/W263_000020_sap.jpg">decembre</a></td></tr>
+</tbody></table>
+<p>The September heading in W.263 is too faint to read confidently. The ellipsis marks that gap. Links in both tables open the corresponding scans.</p>
+<p>June and July read juing and jullet in both calendars. The proposed Voynich readings jong and iollet differ from these forms. We checked selected months in a third manuscript, <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W277_tei.xml">W.277</a> (c. 1480, possibly Tournai). June on folio 9r appears to read <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000023_sap.jpg">jung</a>. October on 13r reads <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W277/data/W.277/sap/W277_000031_sap.jpg">octembre</a>. Even the two books tentatively linked to Tournai thus differ in their spelling of October.</p>
+<p><strong>Region and date.</strong> The annotations fit northern French writing traditions. Picardy and the neighbouring <a href="https://en.wikipedia.org/wiki/County_of_Hainaut">County of Hainaut</a>, then part of the Holy Roman Empire, merit comparison. The Use of Amiens identifies the liturgical practice of the Book of Hours. It cannot locate the Voynich annotator. The spelling octembre occurs in Amiens and in the calendar for Mons. It cannot distinguish Picardy from Hainaut.</p>
+<p>Zandbergen attributes the month names to a later hand. The <a href="https://www.voynich.nu/origin.html#creation">radiocarbon interval of 1404–1438</a> applies to the parchment. A fifteenth-century date for the annotations is possible, but later dates remain open. <a href="https://www.voynich.nu/history.html">Evidence from Prague</a> dates to the early seventeenth century. No documented route leads from the Low Countries to Prague. The language of the main text remains unknown.</p>
+<h3 id="can-the-zodiac-determine-the-timing-of-a-treatment">Can the zodiac determine the timing of a treatment?</h3><p>On the Cancer diagram f72r3, seven outer labels, three middle labels and no inner labels contain <code>aiin</code>. Label length also varies by ring.</p>
+<p>Testing a calendar of treatments requires a link between a particular entry, procedure and date. We have yet to find one.</p>
+<h3>Baths, recipes and timing in medieval medicine</h3><p>In Aldobrandino of Siena’s Régime du corps, the <a href="https://archive.org/details/b24866854/page/n126/mode/1up">chapter on cupping</a> specifies who should bathe beforehand and recommends cupping at the full moon. The same work includes <a href="https://archive.org/details/b24866854/page/n147/mode/1up">a recipe with ingredient proportions</a> and <a href="https://archive.org/details/b24866854/page/n148/mode/1up">a seasonal calendar based on zodiac signs</a>. The links refer to the 1911 edition. In <a href="https://wellcomecollection.org/works/s3rkhn4x">Wellcome MS.626</a>, produced in French Flanders or Picardy around 1470, recipes follow an illustrated guide to medicinal substances. Readers added recipes in blank spaces. Both works offer historical parallels for the combination of subjects in the Voynich manuscript. Links between individual illustrations and prescriptions remain unverified.</p><a id="update467"></a>
+<a id="baths"></a>
+<h2 id="baths-and-treatment-methods">Baths and treatment methods</h2>
+
+<p>We inspected both sides of folios 75–84. Nineteen of the twenty sides have drawings. Folio 76r contains text only. We examined eight outer bands, four possible links to the centre and twelve details on the foldout. Several crops overlap, so the 24 views do not constitute independent observations.</p>
+<a id="water537"></a><h3 id="how-the-drawings-show-water-in-motion">Where the streams reach the bathers</h3>
+<p>On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Outlet counts do not consistently predict the number of bathers.</p>
+<p>The upper middle rosette on f85v–f86r shares a detail with f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. On the foldout the lines lead to starry sectors. This resemblance does not establish a link between a particular treatment and a star or date.</p>
+<h3 id="connections-between-pools">Connections between pools</h3>
+<p>On f78r two upper branches meet above a pool. A blue band below the last cylinder touches the outline of a shoulder. A line runs from the pool to a second group. On f78v a band reaches the edge of a pool. On f81r it connects two pools. These drawings do not establish which way the water flowed or the order in which a person visited the baths.</p>
+<h3 id="immersion-directed-streams-and-rinsing">Immersion, directed streams and rinsing</h3>
+<p>On f79r a stream falls from an outlet beneath a bowl towards a green pool. A bather might have gone up to rinse or started above and gone down. There are no stairs and we cannot trace one person across both bowls. Different people may have used them.</p>
+<p>In <a href="https://archive.org/details/bub_gb_J610q6q8nE0C/page/n113/mode/1up">Montagnana’s prescription 304</a>, after bathing and resting the patient immersed his leg in a mixture of one third water and two thirds mud. The leg was washed with clean hot bath water and dried. <a href="https://archive.org/details/bub_gb_J610q6q8nE0C/page/n111/mode/1up">Rule 12</a> describes a therapeutic stream aimed at the head. On f75v streams reach people’s heads while they are standing in water.</p>
+<p>On f78r and f81r both connected pools are green. On f84v both are blue. Colour alone cannot establish salinity, temperature or the presence of a medicine. <a href="https://archive.org/details/4213406/page/n270/mode/1up">Savonarola, 1498, f. 134r</a> describes clear water turning green after about two days.</p>
+<p><a href="baths.html">Bathing in the Voynich manuscript</a></p>
+<h3 id="six-labels-and-three-paragraphs-on-f77r">Six labels and three paragraphs on f77r</h3>
+<p>We tested whether the six labels under the arch correspond to the three paragraphs on the same page.</p><p><img alt="Six labels beneath the arch on f77r" src="f77r/header.jpg"/></p>
+<p>Only one label, <code>otedy</code>, recurs verbatim in the body text. It opens line 25. The paragraphs give no clear basis for dividing six labels into three pairs.</p>
+<div class="scroll432"><table>
+<thead>
+<tr class="header">
+<th>Paragraph lines</th>
+<th>Lines containing <code>qotedy</code></th>
+<th>Immediately after <code>qokeedy</code></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>9–24</td>
+<td>10, 14, 20</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>25–37</td>
+<td>27, 31, 31</td>
+<td>27</td>
+</tr>
+<tr class="odd">
+<td>38–48</td>
+<td>41, 42, 43</td>
+<td>42</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each paragraph has three instances of <code>qotedy</code>. Line 31 contains two consecutive occurrences. Removing initial q and collapsing runs of e gives counts of 10, 7 and 4. The equal counts depend on the exact spelling.</p>
+<p>Avicenna describes pouring water on a person and wetting the bathhouse floor to generate steam. To distinguish these actions in a drawing we would need to see where the water lands. The shape of the streams on f77r alone cannot identify the procedure.</p>
+<h3 id="what-the-labels-tell-us">Labels that recur on other folios</h3>
+<p>Both transcriptions read <code>otedy</code> at f77r.3 and f84r.8. On f75v the word belongs to a separate group of labels (f75v.54). It is absent from the labels by the bathers’ heads (f75v.18–37). The proposed meaning “stream” remains unconfirmed.</p>
+<p>Both transcribers read <code>otoly</code> at f75v.37 and f84r.11. Both scenes show water coming from several outlets. We cannot yet identify the feature named by the label.</p>
+<p>At f84r.6 ZL reads <code>doiir</code> and IT reads <code>doiis</code>. At f84r.7 the transcriptions disagree on the boundary between <code>ol</code> and <code>shy</code>. We keep the readings separate.</p><p><strong><code>shedy qotain oteedy</code></strong>. On f79r.41 in the bathing section and f108v.30 in a starred entry, Hands 2 and 3 wrote the same three words. Outside this triple the entries share no adjacent pairs. The match does not identify a remedy used in the bath. <a href="studies/568.html">f79r / f108v</a></p>
+<h3 id="bathing-scenes-transcriptions-and-calculations">Bathing scenes, transcriptions and calculations</h3><p><a href="467.html">Drawings and all lines of f77r</a> · <a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/467">Tables and code</a></p><p><a href="537.html">Compare the scans</a> · <a href="lexicon.html#g0">Glossary</a></p>
+<a id="compilation"></a>
+<h2 id="compilation-and-copying-errors">Compilation and copying errors</h2>
+<h3 id="did-the-scribes-share-an-exemplar">Did the scribes share an exemplar?</h3>
+<p>ASTRA proposes that scribes compiled separate materials and encoded entries as they worked. An alternative is that they copied an existing book.</p>
+<p>Copying a finished book could preserve long sequences of rare details in the same order, including shared omissions. Compiling notes under common instructions could preserve short labels while the surrounding details change order. A test must specify these features in advance and compare them on other bifolia while accounting for hand, section and entry length.</p>
+<p>Lines f81r.15 and f108r.38 share three consecutive words. In both transcriptions this is the only such match between f81r and the third hand in quire 20. On f84r.13 only the last of the three words recurs in the same relative position. Such a short match fits both models and cannot establish whether a common original existed.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/compilation/">Check the match in both transcriptions</a></p>
+<h3 id="errors-in-a-shared-table">Errors in a shared table</h3>
+<p><strong>Copying errors.</strong> A separate experiment started with known pairs of qualities in 299 entries from Avicenna. We simulated three copies of a table. In one scenario individual signs changed independently. In the other each copy retained its own systematic error. We inferred opposite pairs separately in samples of 161 and 138 entries, selecting the pairing with the lowest frequency-adjusted co-occurrence. We counted how often both samples produced the same incorrect scheme.</p>
+<p>With similar overall rates of alteration, about a quarter of the signs, the two samples yielded the same incorrect scheme in <strong>5 of 5,000 trials</strong> with independent slips and <strong>1,653 of 5,000</strong> with persistent errors in the copies. These rates are 0.10% and 33.06%, respectively.</p>
+<p>An error in a shared exemplar can survive a check across two groups of records. This is why the origins of the copies matter. The experiment does not establish that the Voynich scribes used such tables. The error rate in the manuscript remains unknown.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/275">Simulation code, inputs and assumptions</a></p>
+<p><a href="logic.html#ideas467">How the ASTRA hypothesis changed</a></p>
+<a id="checks"></a><h2 id="tests-of-individual-hypotheses">Tests of individual hypotheses</h2>
+<p><a id="hands"></a></p>
+<p><strong><a href="appendix.html#hands">Five hands</a></strong> · Comparison of five hands found no scribe who consistently set the pattern for the others.</p>
+<p><a id="copies"></a></p>
+<p><strong><a href="appendix.html#copies">Related copies</a></strong> · Similarities between entries do not establish who copied whom.</p>
+<p><a id="errors"></a></p>
+<p><strong><a href="appendix.html#errors">Table errors</a></strong> · In the simulation, a single error in a shared table recurred across many entries.</p>
+<p><a id="trial"></a></p>
+<p><strong><a href="appendix.html#trial">Testing a key</a></strong> · Testing candidate keys yielded matches but no verified reading.</p>
+<p><a id="selection"></a></p>
+<p><strong><a href="appendix.html#selection">Pair selection</a></strong> · On f17v, including line starts changed the match count from 82 out of 82 to 82 out of 107.</p>
+<p><a id="canon"></a></p>
+<p><strong><a href="appendix.html#canon">Sampling the Canon</a></strong> · The two samples from Avicenna’s Canon used different rules for selecting formulas.</p>
+<h2 id="conclusions">Conclusions</h2>
+<p><strong>What we can recover.</strong> Adjacent signs help locate spaces, some word openings mark paragraph boundaries, and word order is partly predictable across hands. These features allow comparison of entries even when their meanings remain unknown.</p>
+<p><strong>What remains hypothetical.</strong> Repetitions on f89v2 and f77r are consistent with an illustrated reference work. They do not distinguish medical instructions from other types of entries. Comparison with Avicenna failed to confirm the proposed properties and degrees.</p>
+<p><strong>Limitations.</strong> Some hypotheses arose from the same folios used to test them. Reexamining those folios offers no independent confirmation. Local patterns cannot distinguish encryption from rule-based text generation.</p>
+<a id="sources"></a>
+<h2 id="sources-and-data">Sources and data</h2>
+<h3 id="manuscript-and-historical-documents">Manuscript and historical documents</h3>
+<ul>
+<li><a href="https://collections.library.yale.edu/catalog/2002046">Beinecke MS 408, Yale University</a>. Compare the lines on <a href="https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg">f80r</a> and <a href="https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg">f103v</a>.</li>
+<li><a href="https://www.voynich.nu/letters.html#mm65">Marci’s letter to Kircher</a> reports a purchase. The <a href="https://www.voynich.nu/sources.html#wide">shipping record</a> concerns a consignment of books. These documents do not establish that it included MS 408.</li>
+<li><a href="https://github.com/OpenITI/0450AH/tree/master/data/0428IbnSina/0428IbnSina.QanunFiTibb">Avicenna, Canon of Medicine, OpenITI</a>. The comparison of properties used lines 9048–19629 of the <a href="https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed">digital text</a>.</li>
+</ul>
+<h3 id="transcriptions-and-scholarship">Transcriptions and scholarship</h3>
+<ul>
+<li><a href="https://www.voynich.nu/transcr.html">IT 2a and ZL 3b</a>, <a href="https://www.voynich.nu/writing.html#davis">Lisa Fagin Davis’s attribution of hands</a> and <a href="https://www.voynich.nu/q03/index.html#f17v">folio f17v</a>. The <a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">ASTRA data register</a> lists versions and credits.</li>
+<li><a href="https://www.getty.edu/art/exhibitions/making/">The Getty Museum</a> describes manuscript production. <a href="https://ceur-ws.org/Vol-3313/paper16.pdf">Stefan Guzy</a> examines records of the 1599 transaction.</li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344">Montemurro and Zanette</a> study word distribution, <a href="https://arxiv.org/abs/2107.02858">Sterneck, Polish and Bowern</a> compare page clusters and <a href="https://arxiv.org/abs/1407.6639">Timm</a> examines copying of similar forms.</li>
+</ul>
+<p><a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/422-432/">Tables and calculations</a> · <a href="appendix.html">Detailed tests and provenance</a> · <a href="archive.html">Project archive</a></p>
+<hr/>
+<p>Fictional illustration · <a href="startup.html#ch3">Chapter III. On
+version control</a></p>
+</article></main>
+<footer><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><span>Valery35 · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Credits &amp; AI assistance</a></span><a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Sources →</a><a href="https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.9">v1.0.9 →</a><a href="https://doi.org/10.5281/zenodo.25252699">DOI 10.5281/zenodo.25252699</a></footer><script src="site.js"></script><script>function oldRef(){let k=decodeURIComponent(location.hash.slice(1));if(['result-1', 'result-2', 'result-3', 'result-4', 'result-5', 'result-6', 'findings-through-stage-421', 'predictive-results', 'links-between-text-and-drawings', 'what-can-be-counted', 'simulating-errors', 'scope-of-external-verification', 'results-and-limitations', 'recurrent-forms-on-f80r-and-f103v', 'astra-376378--one-plant-two-readings', 'general-hypothesis', 'who-was-learning-from-the-book', 'principle', 'the-astra-principle-and-human-factors', 'what-we-recovered', 'tests-that-shaped-the-conclusion', 'provenance-and-limits-of-attribution', 'two-sums-and-a-small-barrel', 'from-the-first-leaf-to-yale', 'how-to-test-the-augsburg-lead', 'selection-bias-and-reproducibility', 'sources-and-supporting-tests', 'astra-tests', 'canon', 'fields', 'hands', 'copies', 'task', 'images', 'errors', 'limits', 'common', 'trial', 'selection'].includes(k))location.replace("appendix.html"+location.hash)}oldRef();addEventListener("hashchange",oldRef)</script></body></html>

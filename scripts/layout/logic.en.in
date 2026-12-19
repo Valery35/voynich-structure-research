@@ -1,0 +1,405 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Logic of the Voynich Manuscript · ASTRA</title><link rel="icon" href="mark.svg"><meta name="description" content="A reference entry for f96r, candidate degrees and related folios."><meta property="og:title" content="The Logic of the Voynich Manuscript · ASTRA"><meta property="og:description" content="A reference entry for f96r, candidate degrees and related folios."><meta property="og:image" content="https://astra-voynich.burblingblock8.chatgpt.site/herb.svg"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="ru" href="logic.ru.html"><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html" aria-current=page>Logic</a><a href="report.html" >Report</a><a href="archive.html" >Research</a><a href="literature.html" >Essays & fiction</a></nav><div class="langs"><a aria-current=page href="logic.html">EN</a> / <a  href="logic.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
+<main><p id="lex520" style="max-width:920px;margin:1.25rem auto;padding:0 5%"><a href="lexicon.html"><strong>Voynich manuscript glossary →</strong></a> Fragments, 30 labels, month names and a test of the provisional I–IV scale.</p><article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>The Logic of the Voynich Manuscript</h1><p>A fifteenth-century working book</p>
+<p>ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.</p>
+<p>Imagine a drawing of mint, a recipe for a decoction and instructions for bathing in it on three slips of paper. The compiler puts the drawing in the herbal, the ingredients among the recipes and the instructions beside a bath scene. Repeating the name of mint could connect all three entries even if nobody had ever written a continuous account of the plant.</p>
+<p>Mint is an invented example. On f84r, otedy appears both in a label above figures in water and in the first line below the drawing. On f81r and f108r it occurs in the same sequence, cheedy qokeedy otedy. These matches do not identify a plant or treatment.</p>
+<p>Listing properties in the same order makes it easier to compare plants. A reader who knows where to find the degree of dryness in one entry can look in the same place in another.</p>
+<p>We examined which parts of an entry recur across scribal hands and whether these similarities help identify the meanings of individual words.</p>
+<p><strong><a href="cards.html">30 illustrated entries →</a></strong> · <a href="cards.html#cpheor">cpheor</a> · <a href="cards.html#sheol">sheol</a> · <a href="cards.html#cheody">cheody</a> · <a href="cards.html#oky">oky</a></p>
+<section id="water537"><h2 id="how-the-drawings-show-water-in-motion">How the drawings show water in motion</h2>
+<p>On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Their positions help us locate the stream. Counting outlets alone cannot tell us how many people took part.</p>
+<p>The upper middle rosette on f85v–f86r repeats a detail from f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. In the rosette the lines extend towards starry sectors. The illustrator may have used one convention for different processes. It does not identify a star associated with a particular treatment.</p>
+<p>Montagnana describes adding powder and oil to medicinal mud on different days. He gives a separate recipe for the oil applied to the leg afterwards. Such a sequence could link sections on raw materials, preparation and application. <a href="baths.html">Bathing in the Voynich manuscript</a></p>
+<p><a href="537.html">Compare the scans</a> · <a href="lexicon.html#g0">Glossary</a></p>
+</section><section id="fields503"><h2 id="what-goes-between-shey-and-chedy">What goes between shey and chedy?</h2>
+<p>A scribe compiling separate notes into a reference book might keep the order of information while changing individual words. One line gives us a test case.</p>
+<p>On f75r.22 a scribe wrote <code>shey … chedy</code> twice, first with <code>qokain</code> in the middle and then with <code>kar</code>. Across two hands we found eight instances. Four closely related forms account for six of them.</p>
+<p>None of the ten <code>chey … chedy</code> sequences contains one of the four <code>okain</code> forms. We can locate a variable position. Whether it holds a name, property or quantity remains open. Preserving common word pairs on each page also produces similar repetition.</p>
+<p>Ten months are named in Latin script on the zodiac diagrams. <code>mars</code> means March and <code>may</code> means May. April and May each appear twice. René Zandbergen attributes the labels to a later hand. The spellings point to a French tradition. Their precise dialect, place and date remain uncertain. They do not identify the language of the main text.</p>
+<p><a href="report.html#calendar">Calendar table and scans</a> · <a href="https://www.voynich.nu/writing.html#zodiac">Zandbergen’s readings</a></p>
+<p><a href="503.html">Twelve sequences and the model test</a></p>
+</section>
+<section id="ideas467"><h2 id="how-the-astra-hypothesis-changed">How the ASTRA hypothesis
+changed</h2>
+<h3 id="did-the-book-have-a-single-exemplar">Did the book have a single
+exemplar?</h3>
+<p>We initially searched for parallel passages in the hope of recovering
+a continuous source text. We found the pair <code>otaiin otain</code> on
+f72r1, f78v and f106v. No three-word sequence spanned all three in this
+test. What if the compilers received drawings, lists and separate
+instructions and decided how to arrange the chapters as they wrote?</p>
+<p>The same item might have a short label in a drawing, a place in a
+list and a separate account of its use. That link is testable. If a
+label names an item, it should help identify the correct description
+among several similar entries. A common word alone gives little
+leverage.</p>
+<h3 id="why-might-scribes-differ">Why might scribes differ?</h3>
+<p>Imagine a master handing over a table of signs. Each scribe makes a
+personal copy. Misreading a single row could produce a recurring
+substitution without any further copying mistakes. Alternatively, the
+scribes might have agreed on a few shared rules and devised their own
+abbreviations. New material might have arrived in batches.</p>
+<p>These accounts make different predictions. A stable substitution by
+one hand across sections would favor personal habit. The same change
+across hands on a group of bifolios would warrant checking for a shared
+exemplar. An isolated slip, an uncertain modern reading and a systematic
+substitution require different explanations. The historical error rate
+is unknown.</p>
+<h3 id="what-could-a-drawing-convey">What could a drawing convey?</h3>
+<p>In our working model the herbal helps identify a plant, a drawing of
+a plant part helps select raw material, a recipe describes preparation
+and a bathing scene shows application. Zodiac diagrams might indicate
+timing. Cosmological diagrams might explain why the compilers associated
+celestial phenomena with plant properties and treatment outcomes. We
+have yet to link a particular remedy to a particular day and
+diagram.</p>
+<p>A later month annotation could have helped readers navigate a
+finished book. Both Aries diagrams read <code>aberil</code> and both
+Taurus diagrams read <code>may</code>. Identifying the language of these
+annotations would still leave the main text to be investigated
+separately.</p>
+<h3 id="how-many-kinds-of-quantity-are-we-trying-to-read">How many kinds
+of quantity are we trying to read?</h3>
+<p>A number beside a plant could identify an illustration, count parts,
+specify a dose or grade a property. We can check an index against object
+order, a count against a drawing, a dose against proportions in related
+preparations and a grade against repeated descriptions of the same
+property. Repeating a word offers another possibility to test. Three
+occurrences of <code>qotedy</code> per paragraph on f77r do not imply
+that it means “three times.”</p>
+<p>A teaching example might show a procedure in full before abbreviating
+it. To distinguish an exercise from an ordinary list, earlier examples
+should predict a missing part of the next example on another bifolio. We
+cannot yet identify any scribe as a teacher.</p>
+<h3 id="what-did-the-comparison-with-avicenna-change">What did the
+comparison with Avicenna change?</h3>
+<p>The Canon describes pouring water on a person and also on the
+bathhouse floor to generate steam. On f77r it therefore matters where a
+stream goes and whether it touches a figure. On f75v several similar
+labels sit beside a single pool. They might distinguish participants,
+ways of delivering water or properties of the liquid. A first test on
+other folios would ask whether a label changes with the direction of a
+stream when the position of the figure stays the same.</p>
+<p><a href="467.html">ASTRA 467 · f77r</a></p></section><h2 id="f96r">f96r · Plant with a drooping head</h2>
+<p><strong>Herbal · Hand 1 · Currier A · 13 lines</strong></p>
+<p class="specimen"><a href="f96r.jpg"><img src="f96r.jpg" alt="Plant on f96r. Beinecke MS 408, Yale University Library, image 1006244" /></a><small>Beinecke MS 408 · Yale University Library<br>f96r · 1006244</small></p>
+<p><strong>Distinctive features.</strong> The head bends downwards. Eight green rosettes have narrow, curved lobes. A ring marks the stem. Spindle-shaped swellings branch off two underground axes.</p>
+<p><strong>Identification.</strong> The roots suggest a herbaceous peony, the foliage a lupin. The head fits the peony poorly and the roots are hard to explain for a lupin. The entry takes its title from the drawing pending identification.</p>
+<p><strong>Index term — <code>cpheor</code>.</strong> Line 1 contains the pair <code>cpheol cpheor</code>. The rare second form makes a useful search key. The entry itself opens with <code>tor</code>.</p>
+<h3 id="proposed-characteristics-and-degrees">Proposed characteristics and degrees</h3>
+<p>Line 5 opens with <strong><code>daiin chodaiin</code></strong>. If the stem names a characteristic and the ending gives its degree, a modern entry would read as follows.</p>
+<blockquote>
+<p><strong>Characteristic D — degree III.</strong><br> <strong>Characteristic CHOD — degree III.</strong></p>
+</blockquote>
+<p>D and CHOD are provisional names taken from the remaining stems. Another division of <code>chodaiin</code> is <code>cho + daiin</code>. In that reading the second word repeats the first with a qualifier. The boundary determines how many properties we count.</p>
+<p><strong>All six candidate numerical positions under this model.</strong> We assign I to <code>an</code>, II to <code>ain</code>, III to <code>aiin</code> and IV to <code>aiiin</code>. Roman numerals represent our proposed scale. IT and ZL are two transcriptions of the same folio.</p>
+<div class="switch" id="degrees"></div>
+
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Stem</th>
+<th>IT</th>
+<th>ZL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3</td>
+<td>to</td>
+<td><code>toaiin</code> III</td>
+<td><code>toaiin</code> III</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>d</td>
+<td><code>daiin</code> III</td>
+<td><code>daiin</code> III</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>chod</td>
+<td><code>chodaiin</code> III</td>
+<td><code>chodaiin</code> III</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>d</td>
+<td><code>daiin</code> III</td>
+<td><code>daiin</code> III</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>no stem</td>
+<td><code>aiin</code> III</td>
+<td><code>aiin</code> III</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>cheod</td>
+<td><code>cheodain</code> II</td>
+<td><code>cheodaiin</code> III</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading the entry.</strong> D retains III on lines 5 and 8. Switching from IT to ZL changes only the final value. The standalone <code>aiin</code> on line 11 has no clear referent. Three forms intervene between it and <code>cheody</code>.</p>
+<p><strong>Comparison with Avicenna.</strong> The Canon assigns lupin heat I and dryness II. Peony is described as “hot, but not intensely.” Neither entry warrants assigning heat and dryness to our III and III.</p>
+<h3 id="related-entries-and-labels">Related entries and labels</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Address</th>
+<th>What connects the entries</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>f88v.3 · f17v.21</td>
+<td><code>cpheor</code> appears as a label on f88v. On f17v it is immediately followed by <code>daiin</code>.</td>
+</tr>
+<tr class="even">
+<td>f100v.17 · f100r.26</td>
+<td>Line 5 ends in <code>qokeol okol</code>, also on the verso of folio 100. The pair <code>chol cholody</code> from line 6 occurs on its recto.</td>
+</tr>
+<tr class="odd">
+<td>f104v.27–28</td>
+<td>On f96r <code>sheol</code> occurs on lines 2 and 8 before <code>cheody</code> on line 11. On f104v three consecutive instances of <code>sheol</code> precede a line ending in <code>cheody</code>.</td>
+</tr>
+<tr class="even">
+<td>f105v.16 · hand 3</td>
+<td>One line contains <code>daiin</code>, then <code>aiin cpheor aiin</code>, then <code>chodaiin</code>. The two forms from line 5 retain their order but are now separated.</td>
+</tr>
+</tbody>
+</table>
+<p>On f105v the same elements recur in a different phrase. Of the five words ending in <code>aiin</code> on that line, two flank our index term. This gives us a location to compare with f96r. Whether the two entries concern the same plant remains open.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/article.en.md">All 13 lines, illustrations and extracts from the Canon</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/IT.txt">IT</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/ZL.txt">ZL</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/378.html#atlas">Atlas</a></p>
+<h2 id="what-survives-in-the-writing">What survives in the writing</h2>
+<p><strong>First finding. Boundaries can be recovered.</strong> We removed spaces and trained a model on other bifolios. It recovered 25,864 of 29,166 ZL spaces, missed 3,302 and inserted 2,648 extra ones. Among fragments of at least 20 signs, only 29.1% were recovered intact. Finding a single space is much easier than segmenting an entire line correctly. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/research/en/01-prediction.md">Spacing experiment</a></p>
+<p>Of <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/378/catalog.tsv">30 selected forms</a>, 28 occur in Quire 20. The resulting index helps readers compare pages. Turning it into a plant glossary would require identifying the referent of each label.</p>
+<h2 id="why-two-scribes-might-make-the-same-mistake">Why two scribes might make the same mistake</h2>
+<p>Two scribes using copies of the same faulty table could independently reproduce the same error. Checking their copies against the original could reveal it.</p>
+<p>We tested this mechanism on 299 entries from Avicenna’s Canon. We know the oppositions in advance. Hot contrasts with cold, dry with moist. We hid the names, randomly assigned entries to three simulated scribes and recovered the pairs separately from samples of 161 and 138 entries. Each scenario ran for 5,000 trials.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source of variation</th>
+<th style="text-align: right;">Signs altered</th>
+<th style="text-align: right;">Both samples correct</th>
+<th style="text-align: right;">Same wrong pairing in both</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No errors</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td>Independent slips</td>
+<td style="text-align: right;">24.97%</td>
+<td style="text-align: right;">95.24%</td>
+<td style="text-align: right;">0.10%</td>
+</tr>
+<tr class="odd">
+<td>One wrong cell out of four per scribe</td>
+<td style="text-align: right;">24.91%</td>
+<td style="text-align: right;">53.02%</td>
+<td style="text-align: right;">33.06%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Almost identical rates of alteration produced 5 consistently wrong answers in one case and 1,653 in the other.</strong> Both samples passed through the same three tables. This is why we vary both hand and bifolio when testing the manuscript. We set the error conditions in the experiment. Without an original, we cannot count historical scribal errors. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/275/README.md">Reproduce all 35 scenarios</a></p>
+<h2 id="a-shared-pattern-across-hands">A shared pattern across hands</h2>
+<p>Open two folios. On one, the writing runs between human figures. On the other, stars mark paragraphs. Compare the first five words of two lines. Here a word is whatever the transcription separates with spaces. The Latin letters of EVA record written forms. We do not know how the signs sounded.</p>
+<div class="switch" id="frame"></div>
+
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>f80r.45</td>
+<td>okain</td>
+<td>shedy</td>
+<td><strong>qokan</strong></td>
+<td>chedy</td>
+<td><strong>qotain</strong></td>
+</tr>
+<tr class="even">
+<td>f103v.25</td>
+<td>sain</td>
+<td>olkeeey</td>
+<td><strong>qokan</strong></td>
+<td>oteedy</td>
+<td><strong>qotain</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The upper line is attributed to Hand 2 and the lower to Hand 3. In both lines the third word reads <code>qokan</code> and the fifth <code>qotain</code>. The fourth words differ. We can use this pattern to search for similar lines.</p>
+<p><strong>qokan　[one word]　qotain</strong></p>
+<p>Two examples cannot tell us whether the middle word names an object, an action or a property. The difference could also be grammatical.</p>
+<h2 id="01-the-anatomy-of-an-entry">01　The anatomy of an entry</h2>
+<p>Keep the address on the page, each transcriber’s reading and the position in a proposed construction. Reserve a separate field for the possible meaning. Even if the interpretation changes, the original observation remains accessible.</p>
+<p>Take <code>otaiin otain</code>. On the zodiac wheel at f72r1.9 this pair sits beside a figure. It appears in running text by two other hands on f78v.31, f86v5.3 and f106v.29. A fifth address depends on whose reading we accept.</p>
+<div class="switch" id="readings"></div>
+
+<table>
+<thead>
+<tr class="header">
+<th>Locus</th>
+<th>IT</th>
+<th>ZL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>f72r1.9</td>
+<td>otaiin otain</td>
+<td>otaiin otain</td>
+</tr>
+<tr class="even">
+<td>f78v.31</td>
+<td>otaiin otain</td>
+<td>otaiin otain</td>
+</tr>
+<tr class="odd">
+<td>f86v5.3</td>
+<td>otaiin otain</td>
+<td>otaiin otain</td>
+</tr>
+<tr class="even">
+<td>f106v.29</td>
+<td>otaiin otain</td>
+<td>otaiin otain</td>
+</tr>
+<tr class="odd">
+<td>f104r.45</td>
+<td>otaiin otain</td>
+<td>otaiin otaiin</td>
+</tr>
+</tbody>
+</table>
+<p>One stroke changes the match count. We retain only the four addresses where IT and ZL agree. Both readings describe a single manuscript. An identical spelling does not establish that all four passages refer to the same object.</p>
+<p>A stricter test required a label series and a paragraph by another hand to share at least three forms. We found ten links. Random word exchanges gave an average of 11.95. This gives us a usable index, but little evidence for intentional references.</p>
+<h2 id="02-can-one-field-take-two-words">02　Can one field take two words?</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Start of fragment</th>
+<th>Variable part</th>
+<th>Right edge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>f80r.30</td>
+<td>qokain shedy</td>
+<td>okaiin</td>
+<td>shey</td>
+</tr>
+<tr class="even">
+<td>f82v.22</td>
+<td>qokain chedy</td>
+<td>qolkshey qotal</td>
+<td>shey</td>
+</tr>
+<tr class="odd">
+<td>f111v.39</td>
+<td>qokain chedy</td>
+<td>lkeey</td>
+<td>shey</td>
+</tr>
+</tbody>
+</table>
+<p>Counting from the left places <code>shey</code> fourth or fifth. Treat it as the right edge and one or two tokens fit between it and <code>chedy</code> or <code>shedy</code>. The table shows uninterrupted parts of lines. We do not know where whole entries begin or end.</p>
+<p><strong>How to test this hypothesis.</strong> Specify the left edge and allowed length in advance. Predict the position of <code>shey</code> on new material and compare the result with its ordinary frequency in the same positions. Count every miss.</p>
+<h2 id="03-where-the-numbers-come-from">03　Where the numbers come from</h2>
+<p>Compare two pairs of lines on f106r in IT. A vertical bar marks a line break. First keep only words ending in <code>an</code>, <code>ain</code>, <code>aiin</code> or <code>aiiin</code>. Then replace them with indices from 1 to 4 in that order.</p>
+<div class="switch" id="rows"></div>
+
+<ul>
+<li><strong>f106r.24–25</strong> <code>podshedy qokchedy lkechor otchodar cho lky chedar otaiin chkchedaram | soraiin cheeo lo lchey qokaiin shedy okain shear qokain chees ykarain</code></li>
+<li><strong>f106r.46–47</strong> <code>sotchdaiin shodaiin otedy qokeedy qokaiin ykar qokain cheedy lol | ycheoar okain qokain char oky cheokam</code></li>
+</ul>
+<p>Both give <strong>3 3 3 2 2 2</strong>. Apply any consistent relabelling and the sequences will still match. This tells us that a pattern repeats. It tells us nothing about the value of a unit.</p>
+<p>In both sequences <code>qokaiin</code> occurs immediately before the change of ending. The next two retained forms, <code>okain</code> and <code>qokain</code>, appear in opposite orders. In the full text other words intervene. We have no basis yet for reading them as weights or degrees of a property.</p>
+<h2 id="04-where-a-rule-breaks-down">04　Where a rule breaks down</h2>
+<p>Three paragraphs on f112v begin with words starting in <code>pcho</code>. Each opening line contains a separate <code>olkeedy</code>. If this were a general rule, what would we expect on another leaf?</p>
+<div class="switch" id="scans"></div>
+
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Opening</th>
+<th>Position of olkeedy</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>f112v.15</td>
+<td>pchodain</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>f112v.20</td>
+<td>pchoraiin</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>f112v.27</td>
+<td>pchodain</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>f115v.18</td>
+<td>pchodain</td>
+<td>absent</td>
+</tr>
+</tbody>
+</table>
+<p>The first word on f115v.18 is identical to that on f112v.15, yet <code>olkeedy</code> is absent. Outside sheet T5 we found 30 eligible openings in ZL and 34 in IT. None matched. This count requires a first word consisting entirely of lowercase EVA letters.</p>
+<p><a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/340/report.en.md">Images and line annotations</a> · Beinecke MS 408, Yale University Library</p>
+<h2 id="05-what-might-the-scribe-have-done">05　What might the scribe have done?</h2>
+<p>A scribe might read a few words at a time and write them using familiar spellings. If the exemplar mistakenly joined two signs, the scribe might copy them together.</p>
+<p>In the <code>ey/edy</code> test we added one predictor to the word stem, the previous ending from this family on the same line. When we applied the rule from hand 2 to hand 3, correct predictions in ZL rose from 1,478 to 1,608 out of 2,734. In reverse they fell from 1,945 to 1,832 out of 3,054. IT showed the same reversal.</p>
+<p>Repeated phrases in the exemplar could also produce this dependence. We have yet to separate a scribe’s habits from the structure of the document.</p>
+<h2 id="what-we-can-read-today">What we can read today</h2>
+<p>On f80r.30, f82v.22 and f111v.39, <code>qokain</code> is followed by <code>chedy</code> or <code>shedy</code>. One or two words intervene before <code>shey</code>.</p>
+<p>We tested meaning separately. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/421/README.md">Stage 421</a> compared 121 passages with 88 formulas from Avicenna. On held-out bifolios, adding the proposed property markers worsened prediction from 1.132 to 1.237 bits per example. The test did not support the proposed readings “cold” and “dry.”</p>
+<p>We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same object.</p>
+<p><a id="languages"></a></p>
+<h2 id="what-languages-might-the-sources-have-used">What languages might the sources have used?</h2>
+<p><strong>Medical Latin is our leading hypothesis for written sources.</strong> A physician might have taken a formula from a Latin treatise and recorded a bath attendant’s instructions in the local language. One <a href="baths.html">prescription by Montagnana</a> distinguishes oil mixed into mud from oil applied to the skin. This explains why a recipe might mention oil twice. The sequence of actions alone cannot identify its language.</p>
+<p><strong>The language of the calendar.</strong> The <a href="report.html#calendar">month names</a> use Latin letters and fit a northern French writing tradition.</p>
+<p><a id="belgium"></a></p>
+<p><strong>Why did we choose southern Belgium for comparison?</strong> A reader adding month names might have used spellings familiar from a local calendar. We chose Mons in the county of Hainaut and nearby Tournai, both in present-day Belgium. French calendars associated with these towns survive from the fifteenth century. In one case we have an independent clue to the community that used the calendar.</p>
+<p>The calendar in the Book of Hours W.267 (c. 1450–1460) marks the feast of St Waudru, patron saint of Mons. This and other local feasts led the museum to associate the calendar with Mons. It spells October <code>octembre</code>. On Voynich f72v1 we read <code>octe[m]bre</code>. A second Book of Hours, W.263, tentatively associated with Tournai, has <code>octobre</code>. April illustrates a disagreement. Both calendars have <code>avril</code>, while our Voynich reading is <code>aberil</code>.</p>
+<p><a href="report.html#mons-tournai">The month-by-month comparison and scans</a> also leave Picardy in the running. A calendar for Amiens uses <code>octembre</code> too. A reader may have been familiar with the writing traditions of Hainaut. These later annotations cannot tell us where the manuscript was made.</p>
+<p><strong>The sources may have been multilingual.</strong> If material came from Picardy and Hainaut, Middle Dutch would merit testing alongside French. If some sources concerned northern Italian baths, local Italian recipes would provide another comparison. Both regional hypotheses rest on analogies. Differences between Currier A and B could also reflect subject matter or scribal habits.</p>
+<p><strong>How can we test this?</strong> In a control experiment with Latin, French and Middle Dutch recipes, a classifier trained on two simulated scribal profiles tried to identify the language of a third profile’s texts. When the source sample and writing table changed, it identified the language in 32.2% of cases using sign sequences and 70.6% using word lengths, repetitions and other features. Chance was 33.3%. These <a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/504">results</a> concern texts of known language. The language of the main Voynich text remains unknown.</p>
+<p><a id="rudolf"></a></p>
+<h2 id="what-did-rudolf-ii-buy">What did Rudolf II buy?</h2>
+<p>In 1599 the emperor bought several books from Karl Widemann, a physician in Augsburg. In 1639 Georg Baresch of Prague asked a scholar in Rome to help him read one book. Records survive for both events. Was Baresch’s book among the emperor’s purchases?</p>
+<p><strong>The accounts</strong> give the price as 500 thalers. Zacharias Geizkofler arranged payment in Rhenish guilders, which came to 600. A further 24 guilders secured the release of a small barrel of rare books held in Augsburg. The barrel went to Hans Popp, a courtier. We have no list of its contents.</p>
+<p><strong>In a letter</strong> written in the mid-1660s, Jan Marek Marci repeated a story he had heard from Raphael Mnishovsky. Rudolf had given 600 ducats to the person who brought him the manuscript. Marci gave no name. Over the decades, the price of a collection might have become the price of a single volume in the telling. The figure 600 alone cannot establish that connection.</p>
+<p><strong>When did the book become a mystery?</strong> Around 1637 Baresch sent a sample of the writing to Rome. Two years later he explained that the drawings of plants and stars suggested a medical work to him. We know what one owner made of the book. We have no record of how a seller might have described it to the emperor.</p>
+<p>The distinction matters for our account of the scribes. In a century and a half, the book could easily have outlived everyone who knew how to use it. Even if a collector prized it for its mystery, that tells us little about whether the scribes intended to puzzle a future reader.</p>
+<p><a href="appendix.html#accounts">Accounts and letters in the research appendix</a> · <a href="literature.html#barrel">Fictional interlude — Twenty-Four Guilders</a></p>
+<p><a href="report.html#findings">Research report and methods</a> · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/experiments/review/loci.tsv">Locus table</a> · <a href="https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en">Essay</a> · <a href="literature.html">Literary cycle</a></p>
+</article><script defer src="logic.js"></script></main>
+<footer><a class="brand" href="index.html"><img width="40" height="40" src="mark.svg" alt="">ASTRA</a><span>Valery35 · <a href="https://github.com/Valery35/voynich-structure-research/blob/main/AUTHORS.md">Credits & AI assistance</a></span><a href="https://github.com/Valery35/voynich-structure-research/blob/main/data/README.md">Sources →</a><a href="https://github.com/Valery35/voynich-structure-research/releases/tag/v1.0.9">v1.0.9 →</a><a href="https://doi.org/10.5281/zenodo.25252699">DOI 10.5281/zenodo.25252699</a></footer>
+<script src="site.js"></script></body></html>

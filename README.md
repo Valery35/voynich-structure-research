@@ -2,67 +2,52 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/index.html) · Beinecke MS 408
 
-### 01 · [A guide to the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/overview.html)
+ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century medical manual. It brings together plants, the preparation of remedies, treatments and the choice of when to administer them.
 
-How the book was sewn, what its six sections depict and which words on folio 103 also appear beside bathing figures and on zodiac wheels. [Read on GitHub](research/en/overview.md)
+[Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [Manuscript guide](https://astra-voynich.burblingblock8.chatgpt.site/overview.html) · [Logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html) · [Results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#results) · [148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html)
 
-[Research report](research/en/astra-1.md) · [Русский](research/ru/astra-1.md) · [Results tables](experiments/422-432/)
+## What the book may cover
 
-ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.
+We propose that scribes assembled separate materials as they worked. The finished volume may never have had a single exemplar. Entry order, variation between hands and recurring labels are open to inspection. We infer possible functions from illustrations and European parallels.
 
-How can we tell whether two entries concern the same plant? We trace recurring labels, compare the order of information and check which patterns survive a change of hand.
+| Section | Visible evidence | Proposed role |
+|---|---|---|
+| Herbal | Whole plants, roots and leaves | Identifying plants and describing their properties |
+| Astronomy and astrology | Zodiac wheels, stars and added month names | Choosing the time of treatment |
+| Biological and bathing scenes | Figures, vessels, streams and channels | Administering a treatment and directing water |
+| Cosmology | Nine rosettes, connections and celestial motifs | A possible account of natural cycles and the action of remedies |
+| Pharmaceutical | Plant parts, vessels and short labels | Selecting and preparing ingredients |
+| Starred entries | Short paragraphs with marginal signs | Possible recipes or instructions |
+
+On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have yet to connect that word to a particular preparation, bath and calendar date.
+
+## Where the evidence stands
+
+**Entry structure.** The model recovered 25,864 of 29,166 removed spaces and added 2,648 false boundaries. Of 148 selected starts, 129 yield matching boundaries in two transcriptions with no extra star marked inside. The index covers part of the final quire.
+
+**Scribal practice.** A rule learned from bathing texts identifies a subset of starts in Hand 3. In reverse it produces more false positives than true ones. Neither hand nor subject identifies the writer’s skill.
+
+**Word meanings.** We can locate a form across hands and check whether it retains its position. Individual words in the main script and proposed numerical values remain untranslated.
+
+## Three next tests
+
+1. **Words.** Can a label distinguish a drawing of a root from a leaf or a vessel on another bifolium? Compare with predictions from section and image position alone. If performance is the same, leave the meaning open.
+2. **Templates.** Predict a third field from two others on held-out bifolia. Compare with a baseline that knows adjacent pairs alone to test whether the whole construction persists.
+3. **Languages.** Compare the positions and roles of the 20 forms shared by f58 and Quire 20. Assess medical Latin, French, Dutch and other candidates on genre-matched texts from different workshops. Hold out both author and collection.
+
+## How the hypothesis developed
+
+Project author Valery35 proposed looking at the constraints of a fifteenth-century workshop. In dialogue with an AI assistant he connected plants, baths and calendar drawings with questions about preparing and using remedies. The assistant ran calculations and comparisons. Those tests led us to distinguish written form, function and translation.
+
+[Baths](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) · [30 objects](https://astra-voynich.burblingblock8.chatgpt.site/cards.html) · [Evidence by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+
+[Scientific report](research/en/astra-1.md) · [Logic](research/en/logic.md) · [Dictionary](research/en/lexicon.md) · [Fiction](stories/README.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
 
 <a id="water537"></a>
 
-### [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+## Previous publications
 
-On f75v ten people stand in water under ten streams. Why pour water on someone already in a bath? Fifteenth-century physicians describe two distinct practices. They directed a stream at a particular part of the body and washed the skin after mud treatments.
-
-[Studies by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [Glossary on GitHub](research/en/lexicon.md)
-
-**[ASTRA 1.1 · What goes between shey and chedy?](https://astra-voynich.burblingblock8.chatgpt.site/503.html)**
-
-On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them. We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Montréal).
-
-**[ASTRA-500 · How one word’s ending predicts the next word’s opening](https://astra-voynich.burblingblock8.chatgpt.site/500.html)**
-
-We tested two versions of Alex Bouchard’s generator on 260 simulated texts. In Currier B the gap between n and l endings was 40.9 percentage points. The largest gap in 30 texts from version 6 was 3.9 points. [Report and data on GitHub](experiments/500/README.md)
-
-## Project publications
-
-### 02 · [The Logic of the Manuscript](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
-
-**How was the book organized?** Two transcribers read one ending differently on folio 96. On our proposed scale, one reading gives degree II and the other gives III. [GitHub](research/en/logic.md)
-
-[Explore 30 illustrated entries](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)
-
-[Plant entry · f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [Compare II and III](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#degrees)
-
-[How the ASTRA hypothesis changed](research/en/logic.md#ideas467) · How can we distinguish a scribal habit from a mistake in a shared table? Do the strokes count objects, specify doses or grade properties?
-
-### 03 · [Research report](https://astra-voynich.burblingblock8.chatgpt.site/report.html)
-
-**What can we verify?** Across Hands 2 and 3, word order scores 69–72% in a two-choice test. Only one legible label on f89v2 recurs in its running text. The report examines six possible numerical positions on f96r and tests proposed meanings against Avicenna. [GitHub](research/en/astra-1.md)
-
-**[ASTRA 467 · Six labels and three paragraphs on f77r](https://astra-voynich.burblingblock8.chatgpt.site/467.html)**
-
-Each paragraph on f77r contains `qotedy` three times. Once in each paragraph it follows `qokeedy`. Both readings preserve this pattern. The meaning of the words remains open. [Baths and treatment methods](research/en/astra-1.md#baths) · [GitHub](research/en/467.md) · [CSV / Python](experiments/467/)
-
-### 04 · [Essays and fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
-
-**Who might have made it?** Five scribes agree to copy a physician’s book. That evening Pietro works out how much he will earn. The book is due to arrive in the morning. [GitHub](stories/README.md)
-
-**Short comedy · 78 seconds** · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film) · [English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film)
-
-[ASTRA 1.1.1](https://github.com/Valery35/voynich-structure-research/releases/tag/v1.1.1) · [Zenodo · DOI 10.5281/zenodo.25252699](https://doi.org/10.5281/zenodo.25252699) · [Facebook / X](https://astra-voynich.burblingblock8.chatgpt.site/share.html)
-
-### Independent verification
-
-[Instructions](experiments/review/README.md) · [IT and ZL lines](experiments/review/loci.tsv) · [Audit of 82 pairs](experiments/261/README.md) · [Data and methods](data/README.md)
-
-**[Search stages 1–421](https://astra-voynich.burblingblock8.chatgpt.site/archive.html)** · [1–264](research/en/stages.md) · [265–283](research/en/265-283.md) · [284–421](experiments/review/stages.tsv)
-
-[Credits](AUTHORS.md) · [MIT](LICENSE) · [Third-party materials](NOTICE.md) · [Zenodo versions](https://doi.org/10.5281/zenodo.25252699)
+<details><summary>Browse earlier work</summary>
 
 ## ASTRA 421 · Avicenna’s four qualities
 
@@ -168,3 +153,5 @@ python scripts/run.py 42
 [Full run and sources](data/README.md) · [Change log](CHANGELOG.md) · [Citation](CITATION.cff) · [Rights](NOTICE.md)
 
 **Author** — [Valery35](https://github.com/Valery35). **AI assistance** — Astra 6.3, the project name for an OpenAI assistant. [Roles and limitations](AUTHORS.md).
+
+</details>

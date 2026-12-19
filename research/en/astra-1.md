@@ -2,8 +2,6 @@
 
 [Русский](../ru/astra-1.md) · [Website](https://astra-voynich.burblingblock8.chatgpt.site/report)
 
-<a id="findings"></a>
-
 <a id="intro"></a>
 
 ## Introduction
@@ -18,6 +16,7 @@ On individual folios we can link a label to a particular line. A book-wide syste
 
 - [Notation and terminology](#terms)
 - [Materials and methods](#methods)
+- [Results](#results)
 - [Word and paragraph boundaries](#boundaries)
 - [Word order across scribes](#order)
 - [Drawings, labels and cross-references](#labels)
@@ -82,7 +81,68 @@ For prediction tests we separated the data used to estimate frequencies from the
 
 A **randomized control** repeats a calculation after shuffling the data. The fraction of permutations giving a result at least as strong as the observed one estimates the p-value. It does not give the probability that a hypothesis is true. **Loss in bits** increases when a model assigns less probability to the outcome that actually occurs. On the same examples, lower loss is better.
 
+<a id="findings"></a>
+
 <a id="results"></a>
+
+## Results
+
+### Findings by subject
+
+**Material and production.** The radiocarbon interval 1404–1438 dates the parchment. Five attributed hands enable comparisons of writing practices. A single workshop, levels of training, compilation from loose notes and simultaneous encoding remain hypotheses. Differences between modern transcriptions cannot measure scribal errors.
+
+**Pictures and labels.** On f89v2, label 5 and the second word of line 7 read `sheol`. The next label `chokam` differs by one sign from `chkam` in line 10. Exact and approximate matches are distinct. The exact match cannot tell us which plant part is depicted.
+
+**Numbers and medicine.** Four strokes and a flourish are visible on f77r.33. Counting them is reproducible. Reading IV, a unit or a degree of action requires separate evidence. European prescriptions distinguish proportions, durations and repetitions. Comparison with Avicenna has established no numerical scale.
+
+**Calendar and language.** Later annotations in ordinary script name ten months on twelve diagrams. French parallels concern the annotations. They cannot place production of the main text in Hainaut.
+
+### Dictionary and language controls
+
+Agreement covers 4 of 4 loci for `cpheor`, 81 of 88 for `cheody` and 93 of 114 for `sheol`. The denominator includes loci where either transcription records the form. Shared spelling does not establish a shared meaning. The phrase `dain chey` occurs at eight agreed loci across the comparable corpus, three in the index of 148 entries.
+
+Among 5,214 comparable loci, only starred entries in Hand 3 contain both Currier A and B when holding hand and subject constant. All 80 A lines belong to f58. There are 1,071 B lines. Twenty forms occur on both sides of f58 and all six bifolia of Quire 20. These are candidates for replication. A single leaf can differ in source material, subject matter or layout.
+
+### Boundaries and word order
+
+A word order model trained on one hand scored 69–72% of the available points on another hand, compared with about 51% after shuffling. [Test design](#order).
+
+**Entry boundaries.** A model trained on Hand 2 in the bathing section used the previous line’s word count relative to the page median and the presence of p or f in the current line. In Hand 3 in Quire 20 it detected 166 of 258 marked starts in ZL and 157 of 262 in IT, with zero and one false positives respectively. The index includes all 148 starts selected in both transcriptions.
+
+ZL marks a star at 141 of these starts. Both boundaries agree in 136 cases. Of these, 129 have no further star marked inside. We used those 129 entries to test word order. In 34 of them both transcriptions show the same pair from the two groups below on the same line.
+
+### Order of two groups of words
+
+A word ending in `an, ain, aiin` or `aiiin` precedes `chey, cheey, chedy, cheedy, shey, sheey, shedy` or `sheedy`. Examples include `daiin sheey` on f103v.34 and `saiin shey` on f103v.36.
+
+Each cell gives the observed count of adjacent pairs and the mean after shuffling words within lines, keeping the first word fixed. We ran 999 permutations for the 129 entries and 1,999 for the other samples.
+
+| Sample                                   | ZL          | IT           |
+|------------------------------------------|-------------|--------------|
+| 129 entries                              | 55 / 39.54  | 66 / 49.86   |
+| Hand 3, Quire 20 outside all 148 entries | 100 / 56.47 | 113 / 67.03  |
+| Hand 2, bathing section                  | 158 / 98.31 | 175 / 114.52 |
+| Hand 2 outside quires M and T            | 26 / 25.99  | 28 / 27.99   |
+
+Pairs occur more often than expected in the bathing section and Quire 20. This excess disappears elsewhere in Hand 2. Bifolia differ within Quire 20, with a large contribution from folios 103 and 116. Both transcriptions represent the same manuscript. These tests are exploratory and some folios informed earlier hypotheses.
+
+### Picture labels and limits of interpretation
+
+In 39 entries, distinct words match pharmaceutical and bathing labels. Six shared forms were excluded. Randomly combining the two indicators within bifolia and ten-word length bands gives a mean of 35.67 entries. The central 95% range is 31 to 40. These matches cannot reliably identify the procedure associated with a recipe.
+
+The following sections examine word boundaries, word order across hands and links to captions. Month names in conventional script do not establish the language of the main text. Proposed doses, properties and plant names lack confirmed translations.
+
+[Index of 148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html) · [Manuscript logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#results)
+
+TSV · [Entries](https://astra-voynich.burblingblock8.chatgpt.site/572-catalog.tsv) · [Labels](https://astra-voynich.burblingblock8.chatgpt.site/572-links.tsv) · [Line-end control](https://astra-voynich.burblingblock8.chatgpt.site/572-ends.tsv) · [Entry groups](https://astra-voynich.burblingblock8.chatgpt.site/572-groups.tsv) · [Pairs by line](https://astra-voynich.burblingblock8.chatgpt.site/572-pairs.tsv) · [Permutations](https://astra-voynich.burblingblock8.chatgpt.site/572-checks.tsv) · [Other texts](https://astra-voynich.burblingblock8.chatgpt.site/572-transfer.tsv) · [Bifolia](https://astra-voynich.burblingblock8.chatgpt.site/572-position.tsv) · [Label matches](https://astra-voynich.burblingblock8.chatgpt.site/572-joint.tsv)
+
+### Where the model falls short
+
+In the reverse direction, from Quire 20 to bathing, ZL gives 52 true starts and 61 false positives, IT 51 and 67. Transfer is directional. Outside the 148 entries, with both line endpoints fixed, the pair excess persists on four of the five bathing bifolia in both readings. On M-4 both give six pairs against expectations of 7.28 and 9.86. Bifolium comparisons are descriptive.
+
+Bathing and starred entries share 30 triple matches in ZL and 23 in IT. Preserving adjacent pair counts within each page raises the expected counts to 28.38 and 22.85. The example `shedy qotain oteedy` on f79r.41 and f108v.30 merits comparison but cannot tie a procedure to a recipe.
+
+[Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [f58](https://astra-voynich.burblingblock8.chatgpt.site/bridge.tsv) · [ZL / IT](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/lexicon) · [Methods and data](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/571-572) · [Parchment](https://www.voynich.nu/origin.html#creation)
 
 <a id="boundaries"></a>
 

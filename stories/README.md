@@ -18,97 +18,58 @@ Pietro and I divided a hundred and twenty by five on the spot.
 
 “Matteo, let me be rich till morning.”
 
-## Life in the workshop
+On Tuesday the book arrived.
 
-**[The story of a startup](startup.md#ch1)**<br>
-Nine chapters. Five scribes divide the work and a single loaf. The physician insists on secrecy. Six hundred years later, we can confirm that this clause was honoured to the letter.
+To be precise, a basket arrived. A sprig of mint stuck out of it. Under the mint lay loose sheets, and under the sheets, to our relief, a second basket. We hoped it was lunch.
 
-**[It Wasn’t in the Contract](contract.md)**<br>
-Many years later, Matteo recalls how a sprig of mint made its way into three sections of a book and one bill.
+By noon Pietro had found three beginnings to the book. I had found two endings.
 
-**[We read the Voynich manuscript](first-reading.md)**<br>
-An afterword by a man who was reading other people’s code back in the days of punched cards.
+“Which shall we use?” I asked.
+
+“Will they pay for the second one?”
+
+## From Matteo’s papers
+
+[The story of a startup](startup.md#ch1). The contract left a blank for the name of the man who would accept delivery. Nine chapters on the consequences of this foresight.
+
+[It wasn’t in the contract](contract.md). Years later Matteo remembers how a sprig of mint found its way into three sections of the book and one invoice.
 
 <a id="barrel"></a>
 
-## Twenty-Four Guilders
+## A second invoice
 
-*Prague, February 1600. A fictional scene. The characters and dialogue are invented. We do not know whether the Voynich manuscript was in the shipment.*
+*Prague, February 1600. A fictional interlude. Whether the manuscript was in this shipment is unknown.*
 
-The chief accountant put on his spectacles.
+“Have the books been paid for?”
 
-“Have we paid for the books?”
+“Last year. Twenty-four guilders remain due for the barrel. It was detained in Augsburg.”
 
-“Last year, sir. Six hundred guilders.”
-
-“What more do they want?”
-
-“Twenty-four. For the little barrel they detained in Augsburg.”
-
-“Who was executed?”
+“Whom did they execute?”
 
 “Only the barrel, sir.”
 
-The chief accountant took off his spectacles.
+The chief accountant turned a page in the ledger.
 
-“Were the hoops returned to the Treasury?”
+“What was in it?”
 
-The clerk said nothing.
-
-“What sort of books?”
-
-“Rarities of all kinds. I saw one at Herr Popp’s. Herbs, baths, stars. I took it to our physician.”
-
-“What did he say?”
-
-“He recognised the handwriting.”
-
-“Thank God. Whose?”
-
-“He says they all write like that in their first year.”
+“Herbs, baths, stars. All in one book. The physician asked to keep it until Easter.”
 
 “Can he read it?”
 
-“He asked to keep it till Easter.”
+“I don’t know. He did find an old invoice inside.”
 
-“Which Easter?”
+“Let me see.”
 
-“I didn’t ask.”
+The accountant read it twice and beckoned to the clerk.
 
-The old man drew the ledger towards him.
+“That, young man, is how to write. Nearly two hundred years have passed and there isn’t the slightest doubt what we owe.”
 
-“Put it down under ‘Sundry expenses for the carriage of books’. Twenty-four guilders. And in future, if you come across a book nobody can read, bring it straight to me.”
+[What did Rudolf II buy?](../research/en/logic.md#rudolf)
 
-“Can you read secret writing, sir?”
+## Afterword
 
-“No, my boy. I can close the books.”
+[The first reading](first-reading.md) · [A play for five scribes](play.md) · [Take the examination](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en)
 
-*In April 1639 another letter went to Rome asking for help in reading the book.*
-
-[What did Rudolf II buy? The historical record](../research/en/logic.md#rudolf)
-
-## On stage and screen
-
-[Much Ado About Nothing](play.md) · Five acts with a six-century interval.
-
-<!-- film -->
-
-### Will write for food. Since 1423.
-
-Here’s to the centuries-old traditions of a two-week startup! Stay through the credits for the oldest open ticket in the history of technical support.
-
-[English](https://astra-voynich.burblingblock8.chatgpt.site/literature.html#film) · [Русский](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html#film)
-
-<!-- /film -->
-
-## The scribes’ examination
-
-[We deciphered the Voynich manuscript. You don’t have to read it.](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en) What happens when five people get the same instructions? At the end of the essay you can sit the exam as each of the five scribes.
-
-[Read the essay](../docs/essay/en.md) · [Download the essay and exam](https://github.com/Valery35/voynich-structure-research/raw/refs/heads/main/docs/essay/ASTRA-exam.zip)
-
----
-
-The characters, setting and year are fictional. [Testing the compilation hypothesis](../research/en/astra-1.md#compilation) · [The logic of the manuscript](../research/en/logic.md)
+*Fictional characters and scenes. [Testing the workshop hypothesis](../research/en/astra-1.md#compilation).*
 
 *ASTRA · 600 years of debugging*

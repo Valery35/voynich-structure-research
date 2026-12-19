@@ -73,12 +73,6 @@ for ru in [False,True]:
   assert total==max(late)
   idea,guide,example=overview(lang,home,file)
   render('home',tr('Voynich manuscript','Рукопись Войнича'),f"""
-<div class="film-links" role="group" aria-label="{tr('Watch the short film','Смотреть короткометражный фильм')}">
-<img src="film/{lang.upper()}.jpg" width="86" height="56" alt="">
-<div><strong>{tr('A medieval startup','Средневековый стартап')}</strong><small>{tr('Short comedy','Короткометражная комедия')} · 1:18</small></div>
-<a href="{file('literature')}#film" hreflang="{lang}"><span aria-hidden="true">▶</span> {tr('English','Русский')}</a>
-<a href="{file('literature',True)}#film" hreflang="{tr('ru','en')}" lang="{tr('ru','en')}"><span aria-hidden="true">▶</span> {tr('Русский','English')}</a>
-</div>
 <section class="hero"><div class="intro"><div class="eyebrow"><i></i>ASTRA &nbsp; / &nbsp; Beinecke MS 408</div>
 <h1>{tr('Voynich<br><em>manuscript</em>','Рукопись<br><em>Войнича</em>')}</h1>
 <p>{idea}</p>
@@ -121,15 +115,6 @@ for ru in [False,True]:
    render(i,title,f'<article class="logic"><div class="eyebrow">ASTRA / Beinecke MS 408</div><h1>{title}</h1>{content}</article><script defer src="logic.js"></script>')
    continue
   if i=='literature':
-   content=re.sub(r'<p><a href="https://astra-voynich[^"]+/literature[^"]*#film">[^<]+</a> · <a [^>]+>[^<]+</a></p>', '', content)
-   key=lang.upper()
-   other=tr('RU','EN')
-   player=f'''<section id="film" style="scroll-margin-top:6rem;margin:2rem 0">
-<video controls playsinline preload="none" width="720" height="900" aria-label="{tr('ASTRA comedy in English','Комедия ASTRA на русском')}" style="display:block;width:min(100%, 54vh, 480px);height:auto;margin:auto;border-radius:8px;background:#112d2b" poster="film/{key}.jpg" src="film/{key}.mp4"></video>
-<p style="text-align:center"><a download href="film/{key}.mp4">{tr('Download','Скачать')} MP4 · {key}</a> · <a href="{file('literature',True)}#film" hreflang="{other.lower()}">{tr('Смотреть на русском','Watch in English')}</a></p>'''
-   content=re.sub(r'<!-- film -->\s*(<h3.*?</h3>)',r'\1<!-- film -->',content)
-   content=content.replace('<!-- film -->',player).replace('<!-- /film -->','</section>')
-   content=re.sub(r'<p><a href="https://astra-voynich[^"]+/literature.ru.html#film">Русский</a> · <a [^>]+>English</a></p>', '', content)
    render(i,title,f'<article><div class="eyebrow">ASTRA / {links[i]}</div><h1>{title}</h1>{content}</article>')
    continue
   if i=='startup':
@@ -137,7 +122,6 @@ for ru in [False,True]:
    content=re.sub(r'<blockquote>', '<blockquote class="note">',content)
    content=content.replace('<p><a href="#startup-toc">','<p class="turn"><a href="#startup-toc">')
   if i=='play':
-   content+=f'<a class="button" href="{file("literature")}#film">{tr("Watch the film","Смотреть фильм")}</a>'
    render(i,title,f'<article class="play"><div class="eyebrow">ASTRA / {tr("Fiction · Theatre","Художественный текст · Театр")}</div><h1>{title}</h1>{content}</article>')
    continue
   nextid='matteo' if i in ('startup','story') else 'story' if i=='matteo' else 'archive'
@@ -146,3 +130,5 @@ for ru in [False,True]:
   render(i,title,f'<article><div class="eyebrow">ASTRA / {links["report"] if i=="report" else tr("Fiction","Художественный текст")}</div><h1>{title}</h1>{content}<a class="button" href="{file(nextid)}">{label} →</a></article>')
 
 if not fiction_only:subprocess.run(['python3', 'docs/essay/build.py'],check=True)
+subprocess.run(['python3','scripts/glossary.py'],check=True)
+subprocess.run(['python3','scripts/edition.py'],check=True)

@@ -14,8 +14,8 @@ article .months td:before{content:attr(data-caption);display:block;font:12px/1.5
 }
 </style>
 </head>
-<body><header><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html">Logic</a><a aria-current="page" href="report.html">Report</a><a href="archive.html">Research</a><a href="literature.html">Essays &amp; fiction</a></nav><div class="langs"><a aria-current="page" href="report.html">EN</a> / <a href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
-<main><article><div class="eyebrow">ASTRA · Research report</div><h1>How the Voynich manuscript is organized</h1><a id="findings"></a>
+<body><header><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><nav><a href="lexicon.html">Dictionary</a><a href="overview.html">Book</a><a href="logic.html">Logic</a><a href="report.html">Report</a><a href="literature.html">Fiction</a></nav><div class="langs"><a aria-current="page" href="report.html">EN</a> / <a href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
+<main><article><div class="eyebrow">ASTRA · Research report</div><h1>How the Voynich manuscript is organized</h1>
 <a id="intro"></a><h2 style="font:500 19px Plex,sans-serif;border:0;color:var(--red)">Introduction</h2>
 <p>We studied how scribes divided the text into entries and connected them to drawings. We compared hands, labels and recurring passages across the manuscript.</p>
 <p class="note"><strong>Main finding.</strong> Text by one scribe helps predict the order in which another scribe wrote two adjacent words. Across Hands 2 and 3, the model scored 69–72% of the available points. After shuffling, the score was close to 51%.</p>
@@ -25,6 +25,7 @@ article .months td:before{content:attr(data-caption);display:block;font:12px/1.5
 <ul class="contents">
 <li><a href="#terms">Notation and terminology</a></li>
 <li><a href="#methods">Materials and methods</a></li>
+<li><a href="#results">Results</a></li>
 <li><a href="#boundaries">Word and paragraph boundaries</a></li>
 <li><a href="#order">Word order across scribes</a></li>
 <li><a href="#labels">Drawings, labels and cross-references</a></li>
@@ -113,7 +114,63 @@ article .months td:before{content:attr(data-caption);display:block;font:12px/1.5
 <h3 id="reading-the-statistics">Reading the statistics</h3>
 <p><strong>Precision</strong> is the fraction of proposed matches that are correct. <strong>Recall</strong> is the fraction of known cases found. A rule that finds 180 genuine beginnings and flags 15 additional lines has precision 180 / 195. With 652 known beginnings, its recall is 180 / 652. <strong>F1</strong> is their harmonic mean. A low value for either measure brings it down.</p>
 <p>A <strong>randomized control</strong> repeats a calculation after shuffling the data. The fraction of permutations giving a result at least as strong as the observed one estimates the p-value. It does not give the probability that a hypothesis is true. <strong>Loss in bits</strong> increases when a model assigns less probability to the outcome that actually occurs. On the same examples, lower loss is better.</p>
-<a id="results"></a>
+<a id="findings"></a><h2 id="results">Results</h2><h3 id="findings-by-subject">Findings by subject</h3>
+<p><strong>Material and production.</strong> The radiocarbon interval 1404–1438 dates the parchment. Five attributed hands enable comparisons of writing practices. A single workshop, levels of training, compilation from loose notes and simultaneous encoding remain hypotheses. Differences between modern transcriptions cannot measure scribal errors.</p>
+<p><strong>Pictures and labels.</strong> On f89v2, label 5 and the second word of line 7 read <code>sheol</code>. The next label <code>chokam</code> differs by one sign from <code>chkam</code> in line 10. Exact and approximate matches are distinct. The exact match cannot tell us which plant part is depicted.</p>
+<p><strong>Numbers and medicine.</strong> Four strokes and a flourish are visible on f77r.33. Counting them is reproducible. Reading IV, a unit or a degree of action requires separate evidence. European prescriptions distinguish proportions, durations and repetitions. Comparison with Avicenna has established no numerical scale.</p>
+<p><strong>Calendar and language.</strong> Later annotations in ordinary script name ten months on twelve diagrams. French parallels concern the annotations. They cannot place production of the main text in Hainaut.</p>
+<h3 id="dictionary-and-language-controls">Dictionary and language controls</h3>
+<p>Agreement covers 4 of 4 loci for <code>cpheor</code>, 81 of 88 for <code>cheody</code> and 93 of 114 for <code>sheol</code>. The denominator includes loci where either transcription records the form. Shared spelling does not establish a shared meaning. The phrase <code>dain chey</code> occurs at eight agreed loci across the comparable corpus, three in the index of 148 entries.</p>
+<p>Among 5,214 comparable loci, only starred entries in Hand 3 contain both Currier A and B when holding hand and subject constant. All 80 A lines belong to f58. There are 1,071 B lines. Twenty forms occur on both sides of f58 and all six bifolia of Quire 20. These are candidates for replication. A single leaf can differ in source material, subject matter or layout.</p>
+<h3 id="boundaries-and-word-order">Boundaries and word order</h3>
+<p>A word order model trained on one hand scored 69–72% of the available points on another hand, compared with about 51% after shuffling. <a href="#order">Test design</a>.</p>
+<p><strong>Entry boundaries.</strong> A model trained on Hand 2 in the bathing section used the previous line’s word count relative to the page median and the presence of p or f in the current line. In Hand 3 in Quire 20 it detected 166 of 258 marked starts in ZL and 157 of 262 in IT, with zero and one false positives respectively. The index includes all 148 starts selected in both transcriptions.</p>
+<p>ZL marks a star at 141 of these starts. Both boundaries agree in 136 cases. Of these, 129 have no further star marked inside. We used those 129 entries to test word order. In 34 of them both transcriptions show the same pair from the two groups below on the same line.</p>
+<h3 id="order-of-two-groups-of-words">Order of two groups of words</h3>
+<p>A word ending in <code>an, ain, aiin</code> or <code>aiiin</code> precedes <code>chey, cheey, chedy, cheedy, shey, sheey, shedy</code> or <code>sheedy</code>. Examples include <code>daiin sheey</code> on f103v.34 and <code>saiin shey</code> on f103v.36.</p>
+<p>Each cell gives the observed count of adjacent pairs and the mean after shuffling words within lines, keeping the first word fixed. We ran 999 permutations for the 129 entries and 1,999 for the other samples.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Sample</th>
+<th>ZL</th>
+<th>IT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>129 entries</td>
+<td>55 / 39.54</td>
+<td>66 / 49.86</td>
+</tr>
+<tr class="even">
+<td>Hand 3, Quire 20 outside all 148 entries</td>
+<td>100 / 56.47</td>
+<td>113 / 67.03</td>
+</tr>
+<tr class="odd">
+<td>Hand 2, bathing section</td>
+<td>158 / 98.31</td>
+<td>175 / 114.52</td>
+</tr>
+<tr class="even">
+<td>Hand 2 outside quires M and T</td>
+<td>26 / 25.99</td>
+<td>28 / 27.99</td>
+</tr>
+</tbody>
+</table>
+<p>Pairs occur more often than expected in the bathing section and Quire 20. This excess disappears elsewhere in Hand 2. Bifolia differ within Quire 20, with a large contribution from folios 103 and 116. Both transcriptions represent the same manuscript. These tests are exploratory and some folios informed earlier hypotheses.</p>
+<h3 id="picture-labels-and-limits-of-interpretation">Picture labels and limits of interpretation</h3>
+<p>In 39 entries, distinct words match pharmaceutical and bathing labels. Six shared forms were excluded. Randomly combining the two indicators within bifolia and ten-word length bands gives a mean of 35.67 entries. The central 95% range is 31 to 40. These matches cannot reliably identify the procedure associated with a recipe.</p>
+<p>The following sections examine word boundaries, word order across hands and links to captions. Month names in conventional script do not establish the language of the main text. Proposed doses, properties and plant names lack confirmed translations.</p>
+<p><a href="entries.html">Index of 148 entries</a> · <a href="logic.html#results">Manuscript logic</a></p>
+<p>TSV · <a href="572-catalog.tsv">Entries</a> · <a href="572-links.tsv">Labels</a> · <a href="572-ends.tsv">Line-end control</a> · <a href="572-groups.tsv">Entry groups</a> · <a href="572-pairs.tsv">Pairs by line</a> · <a href="572-checks.tsv">Permutations</a> · <a href="572-transfer.tsv">Other texts</a> · <a href="572-position.tsv">Bifolia</a> · <a href="572-joint.tsv">Label matches</a></p>
+<h3 id="where-the-model-falls-short">Where the model falls short</h3>
+<p>In the reverse direction, from Quire 20 to bathing, ZL gives 52 true starts and 61 false positives, IT 51 and 67. Transfer is directional. Outside the 148 entries, with both line endpoints fixed, the pair excess persists on four of the five bathing bifolia in both readings. On M-4 both give six pairs against expectations of 7.28 and 9.86. Bifolium comparisons are descriptive.</p>
+<p>Bathing and starred entries share 30 triple matches in ZL and 23 in IT. Preserving adjacent pair counts within each page raises the expected counts to 28.38 and 22.85. The example <code>shedy qotain oteedy</code> on f79r.41 and f108v.30 merits comparison but cannot tie a procedure to a recipe.</p>
+<p><a href="lexicon.html">Dictionary</a> · <a href="bridge.tsv">f58</a> · <a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/lexicon">ZL / IT</a> · <a href="https://github.com/Valery35/voynich-structure-research/tree/main/experiments/571-572">Methods and data</a> · <a href="https://www.voynich.nu/origin.html#creation">Parchment</a></p>
+
 <a id="boundaries"></a>
 <h2 id="word-and-paragraph-boundaries">Word and paragraph boundaries</h2>
 <ol type="1">

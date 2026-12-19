@@ -2,6 +2,8 @@
 
 [Русский](../ru/logic.md) · [Interactive edition](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
+[Results](#results) · [Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [f96r](https://astra-voynich.burblingblock8.chatgpt.site/logic.html#f96r) · [148](https://astra-voynich.burblingblock8.chatgpt.site/entries.html)
+
 A fifteenth-century working book
 
 ASTRA proposes that the Voynich manuscript had no single original. Fifteenth-century scribes assembled an illustrated medical guide from separate notes, encoding the material as they laid it out on parchment.
@@ -16,70 +18,27 @@ We examined which parts of an entry recur across scribal hands and whether these
 
 **[30 illustrated entries →](https://astra-voynich.burblingblock8.chatgpt.site/cards.html)** · [cpheor](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cpheor) · [sheol](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#sheol) · [cheody](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#cheody) · [oky](https://astra-voynich.burblingblock8.chatgpt.site/cards.html#oky)
 
-<a id="ideas467"></a>
+<a id="results"></a>
 
-<a id="fields503"></a>
+## Results
 
+Start by checking where a form occurs. The four loci for `cpheor` include a label on f88v.3. Both transcriptions agree at all four, but only one belongs to Hand 3. If this form means root, it should help identify roots in other illustrations within the same section. That prediction remains unverified.
 
-<a id="water537"></a>
+Short entries in Quire 20 can be compared line by line. Of 148 selected starts, 129 yield matching boundaries in both transcriptions with no extra star marked inside. The other 19 call for closer inspection.
 
-### How the drawings show water in motion
+### Reading four lines on f103v
 
-On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Their positions help us locate the stream. Counting outlets alone cannot tell us how many people took part.
+1.  **33.** `cheody` also appears as a separate label on f89r2.19. It might name an object.
+2.  **34.** The line opens with `daiin sheey`. Later comes `otedy`, also found in bathing labels.
+3.  **35.** The line ends in `okedy otaly`. The first word appears as a label on f84r.4 and the second occurs in both lists of labels.
+4.  **36.** The line opens with `saiin shey`. Compared with line 34, the ending `aiin` persists while the initial sign and length of the second word change.
 
-The upper middle rosette on f85v–f86r repeats a detail from f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. In the rosette the lines extend towards starry sectors. The illustrator may have used one convention for different processes. It does not identify a star associated with a particular treatment.
+Such pairs occur more often in the bathing and starred sections than after shuffling words within lines. The order matters. Ingredient, quantity and method of use remain proposed readings.
 
-Montagnana describes adding powder and oil to medicinal mud on different days. He gives a separate recipe for the oil applied to the leg afterwards. Such a sequence could link sections on raw materials, preparation and application. [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+In Montagnana’s advice to Count Collalto, one quantity gives the proportion of water in a mixture and another the duration of immersion. Repeated forms alone cannot establish that two doses are involved.
 
-[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [GitHub](lexicon.md)
+[Index of 148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html) · [Research results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#results) · [Historical examples](https://astra-voynich.burblingblock8.chatgpt.site/entries.html#history)
 
-
-## What goes between shey and chedy?
-
-A scribe compiling separate notes into a reference book might keep the order of information while changing individual words. One line gives us a test case.
-
-On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
-
-None of the ten `chey … chedy` sequences contains one of the four `okain` forms. We can locate a variable position. Whether it holds a name, property or quantity remains open. Preserving common word pairs on each page also produces similar repetition.
-
-Ten months are named in Latin script on the zodiac diagrams. `mars` means March and `may` means May. April and May each appear twice. René Zandbergen attributes the labels to a later hand. The spellings point to a French tradition. Their precise dialect, place and date remain uncertain. They do not identify the language of the main text.
-
-[Calendar table and scans](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) · [Zandbergen’s readings](https://www.voynich.nu/writing.html#zodiac)
-
-[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
-
-
-## How the ASTRA hypothesis changed
-
-### Did the book have a single exemplar?
-
-We initially searched for parallel passages in the hope of recovering a continuous source text. We found the pair `otaiin otain` on f72r1, f78v and f106v. No three-word sequence spanned all three in this test. What if the compilers received drawings, lists and separate instructions and decided how to arrange the chapters as they wrote?
-
-The same item might have a short label in a drawing, a place in a list and a separate account of its use. That link is testable. If a label names an item, it should help identify the correct description among several similar entries. A common word alone gives little leverage.
-
-### Why might scribes differ?
-
-Imagine a master handing over a table of signs. Each scribe makes a personal copy. Misreading a single row could produce a recurring substitution without any further copying mistakes. Alternatively, the scribes might have agreed on a few shared rules and devised their own abbreviations. New material might have arrived in batches.
-
-These accounts make different predictions. A stable substitution by one hand across sections would favor personal habit. The same change across hands on a group of bifolios would warrant checking for a shared exemplar. An isolated slip, an uncertain modern reading and a systematic substitution require different explanations. The historical error rate is unknown.
-
-### What could a drawing convey?
-
-In our working model the herbal helps identify a plant, a drawing of a plant part helps select raw material, a recipe describes preparation and a bathing scene shows application. Zodiac diagrams might indicate timing. Cosmological diagrams might explain why the compilers associated celestial phenomena with plant properties and treatment outcomes. We have yet to link a particular remedy to a particular day and diagram.
-
-A later month annotation could have helped readers navigate a finished book. Both Aries diagrams read `aberil` and both Taurus diagrams read `may`. Identifying the language of these annotations would still leave the main text to be investigated separately.
-
-### How many kinds of quantity are we trying to read?
-
-A number beside a plant could identify an illustration, count parts, specify a dose or grade a property. We can check an index against object order, a count against a drawing, a dose against proportions in related preparations and a grade against repeated descriptions of the same property. Repeating a word offers another possibility to test. Three occurrences of `qotedy` per paragraph on f77r do not imply that it means “three times.”
-
-A teaching example might show a procedure in full before abbreviating it. To distinguish an exercise from an ordinary list, earlier examples should predict a missing part of the next example on another bifolio. We cannot yet identify any scribe as a teacher.
-
-### What did the comparison with Avicenna change?
-
-The Canon describes pouring water on a person and also on the bathhouse floor to generate steam. On f77r it therefore matters where a stream goes and whether it touches a figure. On f75v several similar labels sit beside a single pool. They might distinguish participants, ways of delivering water or properties of the liquid. A first test on other folios would ask whether a label changes with the direction of a stream when the position of the figure stays the same.
-
-[ASTRA 467 · f77r](467.md)
 
 ## f96r · Plant with a drooping head
 
@@ -168,6 +127,35 @@ The upper line is attributed to Hand 2 and the lower to Hand 3. In both lines th
 **qokan　[one word]　qotain**
 
 Two examples cannot tell us whether the middle word names an object, an action or a property. The difference could also be grammatical.
+
+<a id="fields503"></a>
+
+## What goes between shey and chedy?
+
+A scribe compiling separate notes into a reference book might keep the order of information while changing individual words. One line gives us a test case.
+
+On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
+
+None of the ten `chey … chedy` sequences contains one of the four `okain` forms. We can locate a variable position. Whether it holds a name, property or quantity remains open. Preserving common word pairs on each page also produces similar repetition.
+
+Ten months are named in Latin script on the zodiac diagrams. `mars` means March and `may` means May. April and May each appear twice. René Zandbergen attributes the labels to a later hand. The spellings point to a French tradition. Their precise dialect, place and date remain uncertain. They do not identify the language of the main text.
+
+[Calendar table and scans](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) · [Zandbergen’s readings](https://www.voynich.nu/writing.html#zodiac)
+
+[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
+
+
+<a id="water537"></a>
+
+## How the drawings show water in motion
+
+On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Their positions help us locate the stream. Counting outlets alone cannot tell us how many people took part.
+
+The upper middle rosette on f85v–f86r repeats a detail from f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. In the rosette the lines extend towards starry sectors. The illustrator may have used one convention for different processes. It does not identify a star associated with a particular treatment.
+
+Montagnana describes adding powder and oil to medicinal mud on different days. He gives a separate recipe for the oil applied to the leg afterwards. Such a sequence could link sections on raw materials, preparation and application. [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+
+[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [GitHub](lexicon.md)
 
 ## 01　The anatomy of an entry
 
@@ -267,6 +255,39 @@ The calendar in the Book of Hours W.267 (c. 1450–1460) marks the feast of St W
 
 **How can we test this?** In a control experiment with Latin, French and Middle Dutch recipes, a classifier trained on two simulated scribal profiles tried to identify the language of a third profile’s texts. When the source sample and writing table changed, it identified the language in 32.2% of cases using sign sequences and 70.6% using word lengths, repetitions and other features. Chance was 33.3%. These [results](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/504) concern texts of known language. The language of the main Voynich text remains unknown.
 
+<a id="ideas467"></a>
+
+## How the ASTRA hypothesis changed
+
+### Did the book have a single exemplar?
+
+We initially searched for parallel passages in the hope of recovering a continuous source text. We found the pair `otaiin otain` on f72r1, f78v and f106v. No three-word sequence spanned all three in this test. What if the compilers received drawings, lists and separate instructions and decided how to arrange the chapters as they wrote?
+
+The same item might have a short label in a drawing, a place in a list and a separate account of its use. That link is testable. If a label names an item, it should help identify the correct description among several similar entries. A common word alone gives little leverage.
+
+### Why might scribes differ?
+
+Imagine a master handing over a table of signs. Each scribe makes a personal copy. Misreading a single row could produce a recurring substitution without any further copying mistakes. Alternatively, the scribes might have agreed on a few shared rules and devised their own abbreviations. New material might have arrived in batches.
+
+These accounts make different predictions. A stable substitution by one hand across sections would favor personal habit. The same change across hands on a group of bifolios would warrant checking for a shared exemplar. An isolated slip, an uncertain modern reading and a systematic substitution require different explanations. The historical error rate is unknown.
+
+### What could a drawing convey?
+
+In our working model the herbal helps identify a plant, a drawing of a plant part helps select raw material, a recipe describes preparation and a bathing scene shows application. Zodiac diagrams might indicate timing. Cosmological diagrams might explain why the compilers associated celestial phenomena with plant properties and treatment outcomes. We have yet to link a particular remedy to a particular day and diagram.
+
+A later month annotation could have helped readers navigate a finished book. Both Aries diagrams read `aberil` and both Taurus diagrams read `may`. Identifying the language of these annotations would still leave the main text to be investigated separately.
+
+### How many kinds of quantity are we trying to read?
+
+A number beside a plant could identify an illustration, count parts, specify a dose or grade a property. We can check an index against object order, a count against a drawing, a dose against proportions in related preparations and a grade against repeated descriptions of the same property. Repeating a word offers another possibility to test. Three occurrences of `qotedy` per paragraph on f77r do not imply that it means “three times.”
+
+A teaching example might show a procedure in full before abbreviating it. To distinguish an exercise from an ordinary list, earlier examples should predict a missing part of the next example on another bifolio. We cannot yet identify any scribe as a teacher.
+
+### What did the comparison with Avicenna change?
+
+The Canon describes pouring water on a person and also on the bathhouse floor to generate steam. On f77r it therefore matters where a stream goes and whether it touches a figure. On f75v several similar labels sit beside a single pool. They might distinguish participants, ways of delivering water or properties of the liquid. A first test on other folios would ask whether a label changes with the direction of a stream when the position of the figure stays the same.
+
+[ASTRA 467 · f77r](467.md)
 <a id="rudolf"></a>
 
 ## What did Rudolf II buy?

@@ -1,0 +1,149 @@
+index	address	sheet	ZL_end	IT_end_or_gap	core_end	star	inner	strict	type_ZL	type_IT	opening	pharmacy	baths	ch_sh	an_series	pf
+1	f103r.16	T-1	17	17	17	1	[]	True	0	0	dshol sholkar shdaiin		oteedy@16 qokal@17			opcheol@16
+2	f103r.21	T-1	23	23	23	1	[]	True	0	0	pcheam sokedy dalkar	otal@21 okain@22 opchy@22	dalkar@21 qokal@21 okedy@21 okaly@21 okain@22	shedy@22	okain@22 daiin@23	pcheam@21 chepy@21 pchedy@21 opchy@22
+3	f103r.24	T-1	26	26	26	1	[]	True	2	2	tchoky okeal shedy	okain@25	qokal@24 oteey@24 okain@25 oteedy@26	shedy@24 shey@26,26	qotain@24 dain@24 qokain@25 qoodain@25 okain@25	opchedy@24
+4	f103r.30	T-1	32	32	32	1	[]	True	0	0	pcholkchdy sheckhy qokey	okaiin@30,31,31	okaiin@30,31,31 qokal@31,32 otedy@32	shedy@30,32	okaiin@30,31,31 kaiin@31 oraiin@32	pcholkchdy@30 chpchy@30 opchedy@30
+5	f103r.48	T-1	51	51	51	1	[]	True	1	1	polarar lshedy qotolaiin	sheol@49		shedy@49 cheey@50,50 chey@50 shey@51	qotolaiin@48 ain@49 qokain@50 qotain@50 saiin@51 cheosaiin@51	polarar@48 opchealol@48
+6	f103r.52	T-1	54	54	54	1	[]	True	3	3	pchedal oteey qol,keedy	otalsy@52	oteey@52	chedy@53	lkaiin@52 qokaiin@53	pchedal@52 chepchy@52 qopchey@52
+7	f103v.9	T-1	11	11	11	1	[]	True	0	0	pchal,shal shorchdy okeor		otedy@10	shedy@9 cheey@10	aiin@10 qotain@10	pchedy@9
+8	f103v.12	T-1	13	13	13	1	[]	True	0	2	sal sheal shedy			shedy@12 sheedy@12	dain@13 okan@13	pol@12 opalam@12
+9	f103v.17	T-1	19	19	19	1	[]	True	0	0	qokeedy chedy qoteey	otal@17	oteedy@17,18 qokal@17 olaiin@18	chedy@17,18 shedy@17 chey@19	oqaiin@18 olaiin@18 daiin@19	opchedy@17
+10	f103v.20	T-1	26	26	20	1	[21]	False	0	2	pol char otar	okain@20	okain@20	shedy@20	okain@20 lolain@20	pol@20
+11	f103v.27	T-1	29	29	29	1	[]	True	1	0	fcheody arar okeey	okain@28	otedy@27 okain@28	chey@28,29	daiin@28 okain@28	lpar@27
+12	f103v.33	T-1	36	36	36	1	[]	True	0	0	yshey lkeey qokain	okaiin@33 cheody@33 otaly@35	okaiin@33 otedy@34 okedy@35 otaly@35	sheey@34 chey@34 shey@36	qokain@33 okaiin@33 daiin@34 qokaiin@34 chtain@35 saiin@36	shdpchy@33 opchey@33
+13	f103v.37	T-1	38	38	38	1	[]	True	1	3	olshey qokain ol		oteey@38	chey@38,38	qokain@37	
+14	f103v.39	T-1	42	42	42	1	[]	True	0	1	polshor keeolshey okey	arol@42		shey@40,41 shedy@41 chey@42	qoain@40 rain@40 daiin@41	polshor@39
+15	f103v.43	T-1	46	46	46	1	[]	True	1	1	orain chckhey qokaiin			shey@44 shedy@44	orain@43 qokaiin@43 qkain@44 rain@44 lkain@45 tain@46 qokain@46	
+16	f104r.5	T-2	9	9	9	1	[]	True	2	2	kchdal qotaiin qoshedy		otchdy@6 okar@7 qokal@8	shedy@7 chedy@7	qotaiin@5 aiin@6 dain@6 qotain@6 odaiin@7 qodain@7,7 qokaiin@8	pchdair@5 opchdy@5
+17	f104r.10	T-2	11	11	11	1	[]	True	0	0	tol chedal cheo{cka}y		otoly@11	cheey@11		cholfor@10
+18	f104r.19	T-2	21	21	21	1	[]	True	2	2	toaiin chdar otar,shd	cheody@20			toaiin@19 qokaiin@20,21 ain@20 charaiin@21	opair@19
+19	f104r.22	T-2	26	26	26	1	[]	True	0	2	tshedar chllo rl	cheor@22		cheedy@22 sheey@26	taiin@22 lkain@23 daiin@24 lkaiin@24 qodaiin@25 otain@25	opchar@22
+20	f104r.27	T-2	29	29	29	1	[]	True	2	2	pchedar qokaiin qotaiin				qokaiin@27 qotaiin@27 cphaiin@27 daiin@27 qoparaiin@27	pchedar@27 cphaiin@27 qoparaiin@27
+21	f104r.39	T-2	42	42	42	1	[]	True	0	0	pcholor ar aiin				aiin@39,39 olkaiin@40 qotaiiin@40 lkaiin@41 qokain@41	pcholor@39 qopcheedy@39 ofaiino@39
+22	f104r.43	T-2	45	45	45	1	[]	True	1	0	tsheodl qokaiin qokchedy	ykchdy@43 okam@44	oteey@43	cheey@44 chedy@45	qokaiin@43,45 qokain@43 qoeedaiin@44 otaiin@44,45 daiin@45 aiin@45 otain@45	pchedy@43
+23	f104v.6	T-2	7	7	7	1	[]	True	0	0	solchd shol sheol	sheol@6		chedy@6,7 shedy@6 cheedy@6,7 cheey@7	qokain@6	cpheo@6
+24	f104v.19	T-2	21	21	21	1	[]	True	0	0	pcheor chol chpcheor			sheedy@19,21	aiin@19 qokaiin@21 chodain@21	pcheor@19 chpcheor@19 fchor@19
+25	f104v.27	T-2	28	28	28	1	[]	True	3	3	pchoror shor sheol	sheol@27,27,27 cheody@28			aiin@27,27 daiin@28 qodaiin@28	pchoror@27 chpchs@27
+26	f104v.32	T-2	34	34	34	1	[]	True	1	1	pchedy,kchedy cheocphey or,ain	okaiin@34 okain@34	okaiin@34 okain@34	cheey@33	qosaiin@32 kaiin@33 qokaiin@33 chedain@33 qotain@34 okaiin@34 chokain@34 okain@34	cfheo@32
+27	f104v.35	T-2	36	36	36	1	[]	True	0	0	psheodar sheedy qotchedar		oteedy@35	sheedy@35	qotaiin@35 topaiin@35 qokcheodaiin@36	psheodar@35 topaiin@35
+28	f104v.37	T-2	40	40	40	1	[]	True	0	2	posairy ytedar,chedy shoefcheey,kechy	okam@38		shey@37,39 chey@38 cheey@39	ain@37 qotain@38 qokain@38 chedain@38	posairy@37
+29	f105r.11	T-3	13	13	13	0	[]	True	1	1	pdar,o,shedy otcheos oiiin,al		ykedy@12	chey@12 chedy@13,13 shedy@13 cheedy@13	polaiin@11 dyaiin@11	polaiin@11 polkeeey@11
+30	f105r.24	T-3	25	25	25	1	[]	True	0	0	pcheor ain ckheey			chedy@25	ain@24 paiin@24 daiin@24	pcheor@24 paiin@24 chpaiikey@24 pcheey@24
+31	f105r.26	T-3	27	27	27	1	[]	True	2	2	pdal sheey yqopchy			sheey@26,26		pdal@26 yqopchy@26 fchdy@26 qopchdy@26 cphedy@27
+32	f105r.28	T-3	30	30	30	1	[]	True	0	0	pchsed sheefy opchey	cheody@30	olkeedy@29 oteedy@29		laiiin@28 odaiin@29	pchsed@28 sheefy@28 opchey@28 opair@28 qopchedy@29 ypchedy@29
+33	f105v.8	T-3	13	13	12	1	[13]	False	1	1	fodal kedar olpchesd	okaiin@11 otal@12	okaiin@11	chedy@10	araiin@8 daiin@9,9 aiiin@11 okaiin@11 aiin@11,12 otaiin@12	fodal@8 olpchesd@8 opchedy@8 pchedy@8 opcheddl@8 pchdar@8
+34	f105v.23	T-3	24	24	24	1	[]	True	0	0	tcholkaiin odal,kl chees	okaiin@24	okaiin@24 lkol@24		tcholkaiin@23 aiiin@23 qopdaiin@23 okaiin@24 fchedypaiin@24	qopdaiin@23 paradam@23 fchedypaiin@24
+35	f105v.25	T-3	28	28	28	1	[]	True	2	2	kchdaldy alfo,lfcheedy ofoiir	otal@26 odor@28	oteedy@27		otaiin@26,28 aiin@26 alkaiin@26,26 daiin@27	opchey@25 fchedy@25 qopar@25
+36	f105v.29	T-3	31	31	31	1	[]	True	1	3	tdol tor,oaldar aiir			cheey@30	daiin@29,31 otaiin@30,31 aiin@30,31	qopchedy@29 opairam@29
+37	f106r.4	T-4	7	7	7	1	[]	True	0	2	pcheodair okchedy olkeeedy	okaiin@5 sheol@7	okaiin@5		aiin@5 okaiin@5 raiin@6	qopchdy@4
+38	f106r.8	T-4	9	9	9	1	[]	True	0	0	porarchy orar ol,kaiin		oteedy@8	shedy@8	qokain@9	porarchy@8 chocphol@9
+39	f106r.10	T-4	12	12	12	1	[]	True	2	2	pshoair lkeeshedy qokain		otedy@10		qokain@10 aiin@11,11,11 raiin@11	pshoair@10
+40	f106r.13	T-4	14	14	14	1	[]	True	0	2	pcheol sheokaiin otey	okaiin@14 otal@14	okaiin@14	chedy@14	sheokaiin@13 okaiin@14	pcheol@13
+41	f106r.18	T-4	21	21	21	1	[]	True	0	0	kshed dsheol qokeedy	okain@19,21	otol@18 okain@19,21 olkeedy@21	cheey@20	shosaiin@19 qokaiin@19,20,20 okain@19,21 ytaiin@20 shaiin@20 chearaiin@21	sheopchy@18 qopchy@18
+42	f106r.22	T-4	23	23	23	1	[]	True	0	0	tshodair olkeees odain	opchor@22	otedy@23		odain@22	opchor@22 opchody@22 shecphy@23
+43	f106r.27	T-4	31	28	28	1	[]	False	0	0	tcheoky lkshedy qokaiin	okaiin@28	okaiin@28	chey@28	qokaiin@27,28 raiin@27,28 okaiin@28 chokaiin@28	cheeorfor@27
+44	f106r.32	T-4	33	33	33	1	[]	True	0	0	poral sho,keeody qokain		okaly@33		qokain@32 chokaiin@33 qokaiin@33	poral@32
+45	f106r.36	T-4	37	37	37	1	[]	True	0	0	psheodalo dar sheodal		qotedy@36	shedy@36	otaiin@36 tchodaiin@37	psheodalo@36
+46	f106r.38	T-4	41	41	41	1	[]	True	0	0	pshodaiin opchy sh,o,teeody	opchy@38 cheody@39 okaiin@40	qokal@40 okaiin@40	sheey@40 sheedy@40 shedy@40,41 chey@40	pshodaiin@38 sholfaiin@38 laiiin@39 shaiin@40 aiin@40 lkaiin@40 okaiin@40	pshodaiin@38 opchy@38 sholfaiin@38 opchdy@38
+47	f106v.5	T-4	8	8	8	1	[]	True	0	0	tshoar oeey qokain				qokain@5,6 otaiin@5,8 daiin@6 olkaiin@6 chain@7 kain@7 shokaiin@7 qotaiin@7 oraiin@8 aiin@8	shypchedy@5 opched@5 qopchedy@5
+48	f106v.9	T-4	10	10	10	1	[]	True	0	0	tshodaiin sholkair orainkar,aiin		oteey@10		tshodaiin@9 qodaiin@10 ytain@10	qopchdy@9 qopchy@9
+49	f106v.11	T-4	14	14	14	1	[]	True	0	0	tchdys,arshedy oteeody,kshedy qotchdy	opchy@11 otal@12	qotedy@11 qokal@12	shedy@11 chedy@14	chodain@12 qokaiin@12 chokaiin@12 ykaiin@13 raiin@14 aiiin@14	opchy@11
+50	f106v.15	T-4	17	17	17	1	[]	True	2	2	kcheo[a:y]kar shedy qofchdy	okain@17	okain@17	shedy@15,16 chedy@16	aiin@16 okain@17	qofchdy@15
+51	f106v.18	T-4	19	19	19	1	[]	True	0	0	pshodalos qokshdy qokshy	otal@19	olaiin@19	chedy@19	otaiin@19,19 olaiin@19 sain@19	pshodalos@18 opchdy@18
+52	f106v.22	T-4	25	25	25	0	[]	True	2	2	tshod qokchy qokaiin	sheol@25	okshy@22 okal@23	shedy@22 shey@22 chedy@23	qokaiin@22 qotaiin@23 qokain@23 chdaiin@24 charain@24	qopshedy@22
+53	f106v.26	T-4	27	27	27	1	[]	True	0	0	tar air kshdain		okal@26		kshdain@26 odaiin@27	chopchy@26 opchdy@26
+54	f106v.28	T-4	31	31	31	1	[]	True	0	0	psheody olkeedy qokor		olkeedy@28 oteedy@30	chedy@29	qotaiin@28,29 otaiin@28,29,30 otain@29 aiin@29 chosaiin@31	psheody@28
+55	f106v.32	T-4	33	33	33	1	[]	True	0	2	polos shdair sheky			chey@33	ypodaiin@32 choaiin@33	qofchedy@32 pchedy@32 ypodaiin@32
+56	f106v.34	T-4	36	36	36	1	[]	True	0	2	pchodaiin kcheeor,al ky			chedy@35 sheedy@36	pchodaiin@34 qotaiin@34 qokaiin@36 cholkaiin@36	pchodaiin@34 pcheody@34
+57	f106v.37	T-4	39	39	39	1	[]	True	2	2	pyoaly cheo,aiir al	oteol@39		shedy@37	qodaiin@37 raiin@38 qokaiin@39	pyoaly@37 shcphoor@37 opol@37 fchedy@37
+58	f106v.40	T-4	41	41	41	1	[]	True	0	0	ko sheody qody	okaiin@41	otedy@41 okaiin@41 oteey@41	cheey@41	aiin@40 kaiin@41 okaiin@41	opchedy@40 pchdy@40 podkor@40
+59	f107r.13	T-5	17	15	15	1	[16]	False	2	2	polchls,aiin sheky qokaiin			shedy@13,13 chey@14,15	qokaiin@13,14 pshedaiin@13 chtaiin@14 otain@14 otaraiin@15 raiin@15	opchal@13 pshedaiin@13
+60	f107r.18	T-5	20	20	20	1	[]	True	0	0	poalosy shey tar,a{iph}y			shey@18 sheey@18,19	oaiin@19 cheodaiin@19	poalosy@18 fol@18
+61	f107r.24	T-5	26	26	26	1	[]	True	0	2	pal,alchky okil,cheol,kair lkain	cheody@26	qokal@25 okal@26	chedy@25 shey@26 cheey@26	lkain@24 ycheain@25 qokaiin@25 kaiin@26	olfy@24
+62	f107r.30	T-5	33	33	33	1	[]	True	0	0	pair aii{ikh}eedy shalkaiin	sheol@31 okaiin@31	okaral@30 okaiin@31 okal@32,33	chey@33	shalkaiin@30 qokaiin@30,32 daiin@31 okaiin@31 chain@31 yaiin@33 chekain@33 kaiin@33 kaiiin@33	pair@30 opaichy@30 opal@30
+63	f107r.38	T-5	41	41	41	1	[]	True	1	1	poaral,orar ofchey qoteedy	okaiin@40 otal@41	okaiin@40 okal@40,40 qokal@41	chey@39,40	qotaiin@38 otlchdain@38 kchekain@39 lkain@39 lolkaiin@40 qokaiin@40 aiin@40 okaiin@40	ofchey@38 opchedy@38
+64	f107r.42	T-5	44	44	44	1	[]	True	0	0	pcholky sokeey aiin	otal@43	oteey@42		aiin@42 tain@42 daiin@43 chykaiin@43 taiin@43 ycheodain@44 qokaiin@44	pcholky@42 paichy@42
+65	f107r.45	T-5	47	47	47	1	[]	True	2	2	podky chedy qockhy	otaram@45 otal@46 okain@47	okain@47	chedy@45 cheey@46,47	otaiin@45 qodaiin@46 qokaiin@46,46 okain@47	
+66	f107r.48	T-5	51	51	51	1	[]	True	2	3	fairal chkal lky	otal@51			otain@48 qotain@48 otaiin@48 ytaiin@48 alain@49 chkain@49 lkaiin@49 chain@50 qotaiin@50 ain@51	lfchal@50
+67	f107v.5	T-5	7	7	7	1	[]	True	0	0	tol,sheockhedy qotol chdor	okaiin@6	otechdy@5 okaiin@6 olkeedy@6		tedaiin@5 paiin@6 okaiin@6 qotaiin@6 aiin@6 taiin@7 chain@7 qokain@7	opchedy@5 qopchdy@5 paiin@6
+68	f107v.8	T-5	10	10	10	1	[]	True	0	0	polcheolkain qokair okeol		qotedy@8	shey@10 shedy@10	polcheolkain@8 qokaiin@8,9,10 saiin@9 qokain@9 shodaiin@10 tain@10	polcheolkain@8 opcheol@8
+69	f107v.11	T-5	15	15	15	1	[]	True	3	3	tshedy okal shedy	otal@13,13 okaiin@14 cheody@14 okain@15	okal@11 otol@11 okaiin@14 qokal@14,14,15 okchdy@14 okain@15	shedy@11,12	qotaiin@11 qokaiin@12,13,13 qokain@13,14 daiin@14 shaiin@14 okaiin@14 solain@15 lkaiin@15 okain@15 otain@15	qopchcfhy@11
+70	f107v.20	T-5	22	22	22	1	[]	True	0	0	palar or air	okaiin@20 cheody@20	okaiin@20 okal@21 olaiin@22		okaiin@20 taiin@21 ain@21 kaiin@21 olaiin@22	palar@20 chpal@20 qopchedy@20 pcholkal@20 opalkam@20
+71	f107v.23	T-5	24	24	24	1	[]	True	0	0	palchar ar,akaiiky char	otal@23	olaiin@24		dain@24 olaiin@24 olkain@24 lkaiin@24	palchar@23 opalkar@23
+72	f107v.25	T-5	28	28	28	1	[]	True	2	2	kaolkar kolkar okeol	cheody@26 otal@26 okaiin@26 oldy@26 okain@27 okol@27	okaiin@26 okain@27 okol@27	cheey@27	oraiin@26 qokain@26,26 okaiin@26 okain@27 taraiin@27 raraiin@28	opchey@25 pchey@25
+73	f107v.35	T-5	36	36	36	1	[]	True	0	0	polchedy olkeey lkey	sheol@36	olkeedy@36 okar@36	shedy@35 chedy@35	qokaiin@35,36 olkain@36 odain@36	polchedy@35
+74	f107v.41	T-5	42	42	42	1	[]	True	0	0	pokar ar keey		oteey@41		lkain@41 qokain@42	pokar@41
+75	f107v.43	T-5	44	44	44	1	[]	True	1	1	pol,keeeo kaii[s:r]r qokeey				aiin@43	opchey@43
+76	f107v.45	T-5	49	49	49	0	[]	True	3	3	porain okain okechdy	okain@45 oekey@49	okain@45 oteey@46,48 oteedy@48	shedy@45 chey@46,48,49 chedy@46	porain@45 okain@45 aiin@45,46 soain@46 daiin@47 odain@47 otain@48	porain@45
+77	f108r.5	T-6	7	7	7	1	[]	True	3	3	tchokedy chey oteey		oteey@5 qotedy@5 otol@5 otedy@6 okedy@7 okar@7,7	chey@5 chedy@7	chkaiin@7	pchofar@5 pchedy@5
+78	f108r.14	T-6	16	16	16	1	[]	True	0	2	polchal shol qokar	okain@15	qokal@14 okain@15	shedy@14 cheey@15 chey@15 chedy@15	qokaiin@14 orain@15 okain@15 olkaiin@16 daiin@16	polchal@14 pcholy@14 opchdy@14 ofal@14
+79	f108r.17	T-6	20	20	20	1	[]	True	0	0	fcheokair okedaiin chedy	okain@17 okol@19	okain@17 okol@19 otedy@19 dalkar@20 okedy@20	chedy@17,17,18 chey@20	okedaiin@17 okain@17 laiin@17 daiin@18 dain@20	fcheokair@17 ofar@17
+80	f108r.21	T-6	23	23	23	1	[]	True	0	0	qolshy qoeedy lkealshedy	otal@21,22 okain@23	qotedy@21 okain@23	shedy@22 chey@23	qokaiin@22 aiin@22 okain@23 charain@23	qopchedy@21
+81	f108r.24	T-6	28	28	28	1	[]	True	3	3	folaiin {c'hkh}y qokal	okaiin@28	qokal@24 qotedy@24,24 okal@26 okedy@27 okaiin@28	chedy@25,26	folaiin@24 aiin@25 otaiin@26 ychedain@27 qoaiin@27 sain@28 okaiin@28	folaiin@24 opchsd@25 opchedy@25
+82	f108r.29	T-6	30	30	30	1	[]	True	0	0	polchedy okedy qopchedy		okedy@29 otedy@29		qotaiin@29 saiin@30 alkan@30	polchedy@29 qopchedy@29
+83	f108r.35	T-6	36	36	36	1	[]	True	0	0	pychory opchey lkeol	okechy@36	okedy@36	shedy@35 cheedy@35 chedy@36		pychory@35 opchey@35 qofchdy@35 opalal@35 opchdy@35
+84	f108r.39	T-6	44	40	40	1	[42]	False	0	0	poro l tedo		otedy@39 oteedy@39 okedy@39		lchdain@39	
+85	f108v.20	T-6	29	27	22	1	[23, 26]	False	2	0	polkeedal sheo,kchey lotedaiin	cheody@21	otedy@20,21 qotedy@21	shey@22,22 sheey@22	lotedaiin@20 opchedaiin@20 daiin@21,22 oteedain@21 otaiin@22	polkeedal@20 opchedaiin@20
+86	f108v.30	T-6	53	33	33	1	[34, 37, 40, 43, 46, 48, 50]	False	2	2	polshedaiin qokeoy keol		qotedy@30 oteedy@30,32 oteey@33	shedy@30,32 chedy@32 chey@33 cheedy@33	raiin@30 qotain@30 qokedain@31 dain@32 shedain@32 sain@33 ain@33	
+87	f111r.36	T-6	43	43	38	1	[39]	False	0	0	polal shedal pchedy				dain@37 kain@37 daiin@38 chedain@38 ltain@38	polal@36 pchedy@36 qofchedy@36 pykeor@36 cheefy@36 qopchey@36 opchedal@36
+88	f111r.44	T-6	47	47	47	1	[]	True	2	3	pchedar oteeol lkeedain			chey@46 sheedy@47 sheey@47 chedy@47,47	lkeedain@44 teolkedain@44 ain@45 aiin@46	pchedar@44
+89	f111v.26	T-6	28	28	28	1	[]	True	2	2	polar,ar okshey qokain	okain@28	okain@28	sheey@27,27 chey@27	qokain@26 otain@27 qorchain@28 okain@28 lkain@28	qopchedy@26 qopchey@26 alpchdar@26
+90	f111v.29	T-6	30	33	30	1	[]	False	0	0	polkiin cheopaiin otain			shedy@29	cheopaiin@29 otain@29,30 qokain@29,30 okeokain@30 sheekain@30 qetain@30 lkain@30	polkiin@29 cheopaiin@29 pchedy@29 opcheedy@29 chcfhey@29
+91	f111v.45	T-6	47	47	47	1	[]	True	0	0	pollaiin okain sheal	okain@45	okain@45	chey@46 cheey@47	okain@45 pchedain@45 lkeain@46 sain@47 olain@47 chekain@47	pchedain@45 opchey@45 polshy@45 opchedy@45
+92	f112r.23	T-5	26	26	26	1	[]	True	1	1	qoain qoiin olcheedy		otedy@24,24 ykedy@25	shedy@25 chedy@26	qoain@23 tedain@25 aiin@25	qopol@23
+93	f112r.27	T-5	30	30	30	1	[]	True	2	2	pcholkeedy okchoiiin aky	okaiin@29 okeody@30	oteedy@28 okaiin@29 oteey@29	chedy@30	qokain@28 aiin@29 okaiin@29	pcholkeedy@27 opchedy@27,27 kolfchdy@27
+94	f112r.37	T-5	38	45	38	1	[]	False	0	0	pam okaiin olkedy	okaiin@37 otear@37 okeody@38	okaiin@37 okedy@37 oteedy@38		okaiin@37 ain@38	
+95	f112v.7	T-5	10	10	10	1	[]	True	2	0	pcheokeey oeeeky qoteedy	okaiin@9	okar@8 okal@8 okaiin@9	sheey@10	aiiin@8 otaiin@8,9 chekaiiin@8 soaiin@9 okaiin@9 cheekain@9 dain@10	pcheokeey@7 opchdar@7 opary@7
+96	f112v.11	T-5	14	14	14	1	[]	True	2	2	tchor aiin odeedy	olky@11	olky@11 oteey@12	chedy@13,13	aiin@11,11 daiin@12,13 olkeedain@12 qochaiin@12 qokaiin@13 sain@14 ykeedain@14 chedaiin@14	chcfhy@11
+97	f112v.32	T-5	35	35	35	1	[]	True	0	0	tchedor shee,keedy otedar			chedy@35	chedaiin@33,34 otaiin@33 saiin@34 chkaiin@34 shedain@35 qokaiin@35	checphey@32 qopchedy@32 qopcheey@32 pched@35
+98	f112v.42	T-5	44	47	44	1	[]	False	0	0	p[o:a]ly keedain she,kchdy	opchy@43	otol@44 okal@44		keedain@42 shain@42 qaiin@44	opchy@43 alpchdy@44
+99	f113r.16	T-4	19	19	19	1	[]	True	0	0	pcheoor olkeedy qokeedy		olkeedy@16	chedy@16	aiin@16 chedaiin@17 chokain@17 cheoaiin@18 olkaiin@18 chkaiin@18 aiiin@18 rlaiin@19	pcheoor@16 qofchedy@16 chcfhor@16 por@16 chepchar@16
+100	f113r.20	T-4	21	21	21	1	[]	True	0	0	kshoraiin qokeeoar shoteol	okeody@21	otchdy@21		kshoraiin@20 chdain@20 aiin@20 shaiiin@21	
+101	f113r.25	T-4	26	26	26	0	[]	True	0	0	pchedair shotedy qopchody			shedy@25	kchdaiin@25 loaiin@26	qopchody@25 chfchol@25 chpchshdy@25
+102	f113r.34	T-4	36	36	36	1	[]	True	0	0	palshsar lshdaiin otshsaiin		okar@35		lshdaiin@34 otshsaiin@34 aiin@35 qotaiin@35 qosain@35 shedain@36	palshsar@34 shocfhy@34 qopchear@34 qopchdy@34
+103	f113r.37	T-4	38	38	38	1	[]	True	2	2	tshedy qokaiin shedar	otal@37	okchdy@37		qokaiin@37 daiin@38,38 aiin@38	sheocphy@37 pcheody@37 opchear@37 opchedy@37 lfchedy@37
+104	f113r.39	T-4	41	41	41	1	[]	True	0	0	pcheockhy l,kchey qofsheeey	okaiin@41 okain@41	okaiin@41 okain@41	cheey@40,41 sheey@41	kcheodaiin@39 aiin@40 okaiin@41 taiin@41 okain@41	pcheockhy@39 qofsheeey@39 pokeey@39
+105	f113r.45	T-4	51	51	47	1	[48]	False	0	0	tchodairos or chey	sheol@45 okain@47	okain@47	chey@45 shedy@45	qotaiin@45 oaiin@46 lkaiin@46 qokaiin@47,47 okain@47	opchey@45
+106	f113v.4	T-4	6	6	6	1	[]	True	0	0	fchoctheody keeodar oteedy		oteedy@4,5 otedy@5		otaiin@4,5 otodaiin@5	fchoctheody@4
+107	f113v.7	T-4	9	9	9	1	[]	True	0	0	fcheshd,teody lkeeody oteedy	chokam@8 okaiin@9	oteedy@7 okaiin@9		qotaiin@7 okaiin@9 chokaiin@9 cholkaiin@9	opchedy@7
+108	f113v.10	T-4	12	12	12	1	[]	True	0	1	polaiin oteol otedyar	oteol@10 oror@12	okar@11		polaiin@10	polaiin@10 opchey@10
+109	f113v.13	T-4	17	17	17	1	[]	True	0	0	poraiin otar ar	okol@13 okaiin@17	okol@13 otchdy@13 okal@14 okaiin@17	shedy@13,17 sheey@14 cheey@15	poraiin@13 qotaiin@14 qokaiin@14 otcheedaiin@15 daiin@16 lkaiin@16 chdain@16 qokain@16 saraiin@17 okaiin@17	poraiin@13
+110	f113v.18	T-4	20	20	20	1	[]	True	0	0	pychdar chckhedy otshedy	okaiin@19 otchar@20	okaiin@19 okar@19		daiin@19 okaiin@19 qokaiin@19 lkaiin@20	pychdar@18 tcheepchey@18 opam@18
+111	f113v.21	T-4	24	24	24	1	[]	True	3	3	polaiin otar qotain	okaiin@22,22,22,22,22 cheody@22,23 okain@23 otal@23	okar@21,23 okaiin@22,22,22,22,22 okain@23		polaiin@21 qotain@21 kaiin@21 okaiin@22,22,22,22,22 raiin@22 ykaiin@23 okain@23 qokaiin@23	polaiin@21
+112	f113v.25	T-4	27	27	27	1	[]	True	2	2	tokary lkchey,lkeedy otey		otol@26		opaiin@25 otaiin@26,26	pcheol@25 qopchey@25 opaiin@25 opshedy@25
+113	f113v.28	T-4	32	32	32	1	[]	True	3	3	paiir oteey l,kaiin	okaiin@29,29,31	oteey@28 okaiin@29,29,31 okar@32	chedy@29	okaiin@29,29,31 aiiin@30,32 otain@30 okaiiin@30 aiin@30 daiiin@31 chckhaiin@31 otaiin@31,31 qokain@32	paiir@28 cphedy@28 opcheody@28
+114	f113v.36	T-4	37	37	37	1	[]	True	0	0	ofaral olkaiin okar		okar@36 olaiin@37		olkaiin@36 aiin@37 olaiin@37	ofaral@36
+115	f113v.38	T-4	41	41	41	1	[]	True	0	2	pcholky otar airol	cheor@40 okain@41 cheody@41	oteey@38,40 okain@41	sheedy@38	otain@39 qokain@39 oraiin@40 alkain@40 otaiin@40 aiin@41 okain@41	pcholky@38
+116	f113v.42	T-4	44	44	44	1	[]	True	0	0	pol keeo,dy qoeees	oteol@42	okar@44		aiin@42 otaiin@43,44 chkain@43 daiin@44 otain@44	pol@42 fchedy@42
+117	f113v.45	T-4	46	46	46	1	[]	True	2	2	polaiin arol shear	arol@45		cheey@46,46	polaiin@45 lain@46	polaiin@45 opchedy@45
+118	f113v.47	T-4	49	49	49	1	[]	True	2	2	polaiin ksheeol lkaiin		oteedy@49 olaiin@49	shey@47,47 cheey@48	polaiin@47 lkaiin@47,48 qotain@47 qokaiin@48 otaiin@49 olaiin@49 cheokain@49	polaiin@47
+119	f114r.4	T-3	7	10	7	1	[]	False	0	0	fdeechdy opchedaiin ypchedy	dary@6	dary@6	chedy@4,5,6 shedy@4	opchedaiin@4 cheokaiin@4 qokaiin@5 daiin@5,6 kaiin@5 chdaiin@6 qodaiin@7 okchedaiin@7 chain@7	fdeechdy@4 opchedaiin@4 ypchedy@4 qop@4 podair@4
+120	f114r.11	T-3	13	13	13	1	[]	True	0	0	da[l:?]chy kolky qoedaiin	okaiin@12	okaiin@12 otedy@12	shedy@11	qoedaiin@11 okaiin@12 daiin@13	ofchedy@11 tolpchy@11 chocfhdy@11 opailo@11
+121	f114r.14	T-3	18	18	18	1	[]	True	3	1	solpchd oiin chcthdy		daldy@14 otol@16 okar@18	chedy@16 cheedy@17	qopdain@14 opdaiin@14 qokeedain@17 qokeeodaiin@17 daiin@17 akaiin@17 qodaiin@18 daildain@18	solpchd@14 qopdain@14 opdaiin@14 opdairody@14 opdaildo@14
+122	f114r.19	T-3	21	23	21	1	[]	False	0	2	pairody shedar qopchdy		oteedy@20 otedy@20		daiin@19 ofchedaiin@19 chodaiin@19 chedaiin@20	pairody@19 qopchdy@19 qopchedy@19 ofchedaiin@19
+123	f114r.22	T-3	23	23	23	1	[]	False	2	2	tchedair shodaiin dair				shodaiin@22 taiin@23 qokedaiin@23 oeain@23	
+124	f114r.28	T-3	31	31	31	1	[]	True	0	0	pchedairs oeail chotar,qokeedair	okaiin@31	ykedy@30 olkeedy@30 okaiin@31 otedy@31	chedy@29	olkaiin@28 opdaiin@28 daiiin@29 aiin@30,31 oeedaiin@30 qoaiin@30 qoain@30 ain@30 cheedain@31 okaiin@31 qokeedain@31 orain@31	pchedairs@28 opdaiin@28
+125	f114r.35	T-3	38	38	38	1	[]	True	0	0	pcheos air,oy sheo	otal@35 okaiin@37	qokal@36 okaiin@37	cheey@38	ykeodaiin@36 qoeedaiin@36 sain@36 okaiin@37 kaiin@37 qotaiin@37 chedaiiin@37 raiin@38 aiin@38	pcheos@35
+126	f114v.6	T-3	7	10	7	1	[]	False	0	0	tedcheo cheo cthedy			shedy@6	qotaiin@6 otaiin@7 aiin@7	opchedy@6 qepoepy@6
+127	f114v.14	T-3	17	17	17	1	[]	True	1	1	tsheodar cheo ckhor	choky@16	okal@15	chedy@15 cheedy@15 chey@16	qotaiin@14 ochedain@15 chaiin@15 chdaiin@16 qokaiin@16	qopchedy@14,14 ofcheds@14 chcphedy@17
+128	f114v.18	T-3	19	19	19	1	[]	True	0	0	dorkcheky cheo,aiin qotaiin				qotaiin@18 chotain@19	choypshedy@18
+129	f114v.20	T-3	22	22	22	1	[]	True	0	0	tshedain qotchody qokol	dary@20	dary@20 otedal@21	shedy@20	tshedain@20 daiin@20 chdaiin@21 otcheodaiin@21 dain@21 qokaiin@22	qofchdar@20
+130	f114v.26	T-3	28	28	28	1	[]	True	0	0	pcheodal chopcheod qoto,s				araiin@26 chokaiin@27 qokaiin@27 aiin@28	pcheodal@26 pchdal@26
+131	f115r.19	T-2	21	21	21	1	[]	True	0	0	pcheodain qokchey qotchedy	cheody@21		chedy@20 cheey@20	pcheodain@19 rodaiin@21	pcheodain@19 polchedy@19 pchody@19 qofchedy@19
+132	f115r.26	T-2	28	28	28	1	[]	True	0	0	ksheoary otchey qoteeo	sheol@26 cheody@28		chey@27 shey@27	aiiin@26 saiin@28 llsan@28	pchedy@26
+133	f115r.29	T-2	34	34	34	1	[]	True	2	2	fshedy shdalky cheedar	okaiin@32	okaiin@32	chey@32 chedy@32,32 cheey@33	ykaiin@31 daiin@31 raiin@31,34 okaiin@32 qoaiin@32 qotaiin@32 laiin@32 aiin@33 chokchaiin@33	fshedy@29 qopchedy@29 qopchedyd@29 pchodar@29 qopol@31
+134	f115r.35	T-2	36	36	36	1	[]	True	0	0	posheos aral chaiin			cheey@36 sheey@36	chaiin@35 qodain@36	posheos@35 chpchar@35
+135	f115r.40	T-2	41	41	41	1	[]	True	0	0	paiinody lkcheo lchy		lchy@40	sheedy@40	opchdain@40	paiinody@40 opchdain@40
+136	f115r.42	T-2	45	45	45	1	[]	True	3	3	tcheodl raiin chkar	sheol@43 orar@43 cheor@44 chols@45	olchdy@43		raiin@42 qokain@42,42,44	chep@42
+137	f115v.6	T-2	7	7	7	1	[]	True	0	0	pchody odaiin chcphy	okor@7			odaiin@6 qokchdain@6 qotain@6 solkaiin@6	pchody@6 chcphy@6
+138	f115v.11	T-2	12	12	12	1	[]	True	0	0	tchdor shorail chodaiin				chodaiin@11 soraiin@12	dpchedy@11
+139	f115v.13	T-2	17	17	17	1	[]	True	0	0	pchdarody pcheed rar			sheedy@14 chey@17	saiin@15 qotain@15 qokain@15 chdain@15 dain@16	pchdarody@13 pcheed@13 polched@13 lpchdy@13 cphor@13
+140	f115v.18	T-2	20	20	20	1	[]	True	0	0	pchodain chotain choky	choky@18 otal@20			pchodain@18 chotain@18 lchain@18 lpchdain@18 dain@19 raiin@20	pchodain@18 lpchdain@18 qopchedy@18
+141	f115v.24	T-2	28	28	27	1	[28]	False	0	0	pcheo cheeody qoteeotchy	cheody@27		cheey@27	aiin@25,27 cheodain@25 olain@27	pcheo@24 chpcheod@24 qopcham@24
+142	f115v.29	T-2	30	30	30	0	[]	True	0	0	polor sheedy qoteedy			sheedy@29 shedy@29	ycheedaiin@30	polor@29
+143	f115v.41	T-2	45	45	45	1	[]	True	1	1	dcheodl sheo,kolchey fchedol	dary@45	dary@45	shedy@41 sheey@44	qokaiin@43,45	fchedol@41
+144	f116r.10	T-1	14	14	12	1	[13]	False	0	0	chd?in checkhy dar	okain@12	okedy@11 okain@12	shedy@10 sheedy@10 chedy@11 cheey@12	rain@10 aiin@11 qotain@11 olkain@11 okain@12 dain@12 otain@12	cphol@10 chcpham@10
+145	f116r.15	T-1	17	17	17	1	[]	True	2	2	pchoetal otedal otal	otal@15,16	otedal@15 oteedy@15	chedy@16,17 sheedy@16 chey@17	daiin@15 dain@16,17 lain@17	pchoetal@15 opam@16
+146	f116r.18	T-1	30	30	20	1	[21, 24, 27]	False	0	0	pchar[a:o]lor qokey r	okain@20	otedy@18,20 okain@20	sheedy@19 cheey@20 chedy@20	opain@18 otain@18 qotain@19 rain@19 dain@19 okain@20	opain@18 porchey@19
+147	f116r.31	T-1	45	45	45	0	[]	True	3	3	pchall[a:o]rar al ckhal	okain@34,41 okam@44	okain@34,41	shey@32,36,38,39,40,40,41,42,43 sheey@33 shedy@35,42 chey@36,39,44 cheey@37 chedy@38	rain@31,36,43 chtain@32 soraiin@33 qokain@33,34,35,39,39,40,42,42,44 raiin@34,35,38,44 okain@34,41 lkain@36 dain@36 pairain@37 daiin@38 ain@39 sheain@41 orain@41 shekain@42 shkain@42 qokan@42 cphan@43	alolfchy@31 rpchey@31 shfy@31 pairain@37 chcphy@43 cphan@43
+148	f116r.46	T-1	50	50	50	0	[]	True	0	2	oqokaiin al shey		okaral@46 oteey@46 okal@47	shey@46 chey@48,49 cheey@49	osain@47 qorain@47 ain@48 dain@48 otan@48 otain@48 okeolan@49 lkan@49	

@@ -1,5 +1,20 @@
 # Change log · История версий
 
+## ASTRA 1.2.0 · Dictionary by subject, hand and Currier
+
+[Explore the dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon) · [Results](https://astra-voynich.burblingblock8.chatgpt.site/report#results) · [148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries)
+
+We compared 136 exact forms and phrases across 5,214 aligned loci. Twenty forms occur on both sides of f58 and all six bifolia of Quire 20. The only A sample within this hand and subject is a single leaf. We cannot identify a language from this contrast. New controls also show why a shared three-word sequence cannot identify a treatment on its own.
+
+## Словарь по разделам, писцам и разновидностям Currier
+
+[Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru) · [Результаты](https://astra-voynich.burblingblock8.chatgpt.site/report.ru#results) · [148 записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru)
+
+Проверены 136 форм и сочетаний по 5 214 адресам. Двадцать форм встречаются на обеих сторонах f58 и всех шести двойных листах тетради 20. Для той же руки и темы вся выборка A приходится на один лист. Этого недостаточно для определения языка. Опубликованы таблицы согласия, ограничения гипотезы медицинского руководства и проверки ложных связей между разделами.
+
+[Code and data / Код и данные](https://github.com/Valery35/voynich-structure-research/tree/v1.2.0/experiments/lexicon)
+
+
 ## 1.1.1 · 2026-12-19
 
 [Bathing scenes, rosettes and labels](experiments/504-537/README.md) · [Купальни, розетки и подписи](experiments/504-537/README.ru.md)

@@ -1,7 +1,7 @@
 {
   "title": "ASTRA — Voynich Manuscript: Structural Analysis, Generative Models and Information Encoding",
   "upload_type": "software",
-  "description": "<p>ASTRA 1.1.1. A bilingual glossary of 71 entries, updated working hypothesis and an annotated comparison of the nine-rosette foldout with folios 75–84. Ten streams align with ten heads on f75v. Seven outlets appear above twelve figures on f84r. We document recurring labels otedy and otoly in two transcriptions. Their meanings remain unresolved.</p><p>Обновлены логика рукописи и словарь. Добавлены сопоставление купален и розеток, адреса подписей и проверка географической гипотезы.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
+  "description": "<p>ASTRA 1.2.0. A bilingual dictionary with 136 queries at 5,214 aligned loci, a subject and hand comparison, 148 indexed entries and a reproducible comparison of f58 with Quire 20. Reading agreement does not establish a translation.</p><p>Словарь по разделам, писцам и разновидностям Currier. Справочник из 148 записей и проверка общих форм f58 и тетради 20.</p><p>ASTRA studies the structure of the Voynich manuscript (Beinecke MS 408). The working-book interpretation is a hypothesis. No translation or numerical key is established.</p><p>Valery35 led the research. An OpenAI assistant nicknamed Astra 6.3 helped with code, analysis, writing and translation. See AUTHORS.md. MIT covers original project materials. Third-party sources have separate terms. See NOTICE.md and data/README.md for credits and required external inputs.</p>",
   "creators": [
     {
       "name": "Valery35"
@@ -19,5 +19,5 @@
     "selection bias",
     "рукопись Войнича"
   ],
-  "version": "1.1.1"
+  "version": "1.2.0"
 }
