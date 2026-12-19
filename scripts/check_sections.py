@@ -57,3 +57,26 @@ for suffix in ('.ru',''):
     for url in ('collections.library.yale.edu','getty.edu','voynich.nu/writing','voynich.nu/q03','github.com/OpenITI','journals.plos.org','2107.02858','1407.6639','letters.html#mm65','paper16.pdf','sources.html#wide'):
         assert url in scientific,url
 print('Source and cross-reference checks passed (RU, EN)')
+
+# Check the reading order in both the source and the actual pages.
+import re
+from bs4 import BeautifulSoup
+for lang,suffix in [('en',''),('ru','.ru')]:
+    source=read(f'research/{lang}/astra-1.md')
+    article=BeautifulSoup(read(f'docs/report{suffix}.html'),'html.parser').article
+    headings=[h.get_text(' ',strip=True) for h in article.select('h2')]
+    src_titles=re.findall(r'^## (.+)$',source,re.M)
+    assert headings[:2]==src_titles[:2]==(['Введение','Содержание'] if lang=='ru' else ['Introduction','Contents']),lang
+    links=article.select('ul.contents a')
+    assert [a.get_text(strip=True) for a in links]==headings[2:]==src_titles[2:],lang
+    expected=[a['href'] for a in links]
+    assert re.findall(r'^- \[.*?\]\((#.*?)\)$',source.split('## '+src_titles[1],1)[1].split('\n## ',1)[0],re.M)==expected,lang
+    for a in links:
+        target=article.find(id=a["href"][1:])
+        heading=target if target.name=="h2" else target.find_next("h2")
+        assert heading.get_text(strip=True)==a.get_text(strip=True),a
+    for detail,topic in [('results503','order'),('water537','baths'),('swarm','order')]:
+        assert article.find(id=detail).find_previous('h2') is article.find(id=topic).find_next('h2'),detail
+        assert source.split(f'id="{detail}"')[0].split('\n## ')[-1].splitlines()[0]==headings[2+expected.index('#'+topic)],detail
+    assert not article.select_one('h2').find_next_siblings('h2')[0].find_previous_sibling('section')
+print('Report structure and contents checked (RU, EN)')

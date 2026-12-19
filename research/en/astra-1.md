@@ -4,7 +4,6 @@
 
 <a id="findings"></a>
 
-
 <a id="intro"></a>
 
 ## Introduction
@@ -15,19 +14,10 @@ We studied how scribes divided the text into entries and connected them to drawi
 
 On individual folios we can link a label to a particular line. A book-wide system of references has yet to emerge. The language, word meanings and proposed numerical scale remain unresolved.
 
-<a id="results503"></a>
+## Contents
 
-## What goes between shey and chedy?
-
-On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
-
-We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Montréal). When we preserve adjacent pair counts on each B page and shuffle right neighbours for a given middle word, 500 trials yield an average of 11.42 frequent triples. The manuscript has 12. The count alone cannot establish that the scribes followed a shared instruction.
-
-[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
-
-
-### Contents
-
+- [Notation and terminology](#terms)
+- [Materials and methods](#methods)
 - [Word and paragraph boundaries](#boundaries)
 - [Word order across scribes](#order)
 - [Drawings, labels and cross-references](#labels)
@@ -35,13 +25,11 @@ We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynic
 - [Calendar and zodiac](#calendar)
 - [Baths and treatment methods](#baths)
 - [Compilation and copying errors](#compilation)
+- [Tests of individual hypotheses](#checks)
 - [Conclusions](#conclusions)
 - [Sources and data](#sources)
 
-[Notation](#terms) · [Materials and methods](#methods) · [Statistics](#stats)
-
 <a id="terms"></a>
-
 
 ## Notation and terminology
 
@@ -75,6 +63,8 @@ We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynic
 - **Lf** identifies a label and **P0** a line of paragraph text in this example. The marker `<%>` indicates a paragraph opening. Transcribers supplied the markup.
 - A dot within the text marks a clear space and a comma an uncertain one. IT reads `s.aiin` and ZL reads `s,aiin`. Both agree on `kosar.sheol`, so the later disagreement leaves the label match intact.
 - **M5** and **T1** identify sheets in ASTRA. For example, f80r belongs to M5 in Quire 13 and f103v to T1 in Quire 20. These codes let us exclude every side of a sheet from training together.
+
+[Manuscript glossary](lexicon.md)
 
 <a id="methods"></a>
 
@@ -134,6 +124,16 @@ In IT, 180 of 195 lines beginning with pch- or pol- open a paragraph. The rule h
 In [F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389), Voynich Swarm looked for a one-edit variant of each word at least four characters long. Such matches occurred more often one line above than four lines above. The difference was 2.63 percentage points overall, 0.34 for Currier A ([F-042](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1088)) and 3.15 for Currier B ([F-044](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/1366)). The result for B passed the shuffle test. The result for A was consistent with chance. These two tests alone cannot establish a difference between A and B.
 
 In [ASTRA’s exploratory test](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/swarm/pilot) we excluded exact repeats and balanced the number of candidate words of each length. On public practice pages the difference was 1.95 percentage points for ZL and 1.35 for IT. The interval for IT includes zero. [Voynich Swarm ledger](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320) · [Comparison of tests](https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/swarm/README.md)
+
+<a id="results503"></a>
+
+### What goes between shey and chedy?
+
+On f75r.22 a scribe wrote `shey … chedy` twice, first with `qokain` in the middle and then with `kar`. Across two hands we found eight instances. Four closely related forms account for six of them.
+
+We used [Alexandre Bouchard’s generator](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-19-fabrication) ([PAZ](https://paz.team/), Montréal). When we preserve adjacent pair counts on each B page and shuffle right neighbours for a given middle word, 500 trials yield an average of 11.42 frequent triples. The manuscript has 12. The count alone cannot establish that the scribes followed a shared instruction.
+
+[Twelve sequences and the model test](https://astra-voynich.burblingblock8.chatgpt.site/503.html)
 
 <a id="labels"></a>
 
@@ -234,10 +234,6 @@ The Voynich readings follow [René Zandbergen’s table](https://www.voynich.nu/
 
 In two books of hours from Bruges, [W.196](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W196_tei.xml) and [W.197](https://www.thedigitalwalters.org/Data/WaltersManuscripts/ManuscriptDescriptions/W197_tei.xml), the Walters catalogue assigns Pisces to February, Aries to March and Taurus to April. The Voynich annotations give March, April and May respectively. The one-month difference holds through Sagittarius. The ten signs form a single sequence. We counted the paired diagrams for Aries and Taurus once per sign.
 
-### Baths, recipes and timing in medieval medicine
-
-In Aldobrandino of Siena’s Régime du corps, the [chapter on cupping](https://archive.org/details/b24866854/page/n126/mode/1up) specifies who should bathe beforehand and recommends cupping at the full moon. The same work includes [a recipe with ingredient proportions](https://archive.org/details/b24866854/page/n147/mode/1up) and [a seasonal calendar based on zodiac signs](https://archive.org/details/b24866854/page/n148/mode/1up). The links refer to the 1911 edition. In [Wellcome MS.626](https://wellcomecollection.org/works/s3rkhn4x), produced in French Flanders or Picardy around 1470, recipes follow an illustrated guide to medicinal substances. Readers added recipes in blank spaces. Both works offer historical parallels for the combination of subjects in the Voynich manuscript. Links between individual illustrations and prescriptions remain unverified.
-
 <a id="mons-tournai"></a>
 
 ### Mons and Tournai in the fifteenth century
@@ -265,9 +261,15 @@ June and July read juing and jullet in both calendars. The proposed Voynich read
 
 Zandbergen attributes the month names to a later hand. The [radiocarbon interval of 1404–1438](https://www.voynich.nu/origin.html#creation) applies to the parchment. A fifteenth-century date for the annotations is possible, but later dates remain open. [Evidence from Prague](https://www.voynich.nu/history.html) dates to the early seventeenth century. No documented route leads from the Low Countries to Prague. The language of the main text remains unknown.
 
+### Can the zodiac determine the timing of a treatment?
+
 On the Cancer diagram f72r3, seven outer labels, three middle labels and no inner labels contain `aiin`. Label length also varies by ring.
 
 Testing a calendar of treatments requires a link between a particular entry, procedure and date. We have yet to find one.
+
+### Baths, recipes and timing in medieval medicine
+
+In Aldobrandino of Siena’s Régime du corps, the [chapter on cupping](https://archive.org/details/b24866854/page/n126/mode/1up) specifies who should bathe beforehand and recommends cupping at the full moon. The same work includes [a recipe with ingredient proportions](https://archive.org/details/b24866854/page/n147/mode/1up) and [a seasonal calendar based on zodiac signs](https://archive.org/details/b24866854/page/n148/mode/1up). The links refer to the 1911 edition. In [Wellcome MS.626](https://wellcomecollection.org/works/s3rkhn4x), produced in French Flanders or Picardy around 1470, recipes follow an illustrated guide to medicinal substances. Readers added recipes in blank spaces. Both works offer historical parallels for the combination of subjects in the Voynich manuscript. Links between individual illustrations and prescriptions remain unverified.
 
 <a id="update467"></a>
 
@@ -275,29 +277,23 @@ Testing a calendar of treatments requires a link between a particular entry, pro
 
 ## Baths and treatment methods
 
-<a id="water537"></a>
-
-### How the drawings show water in motion
-
 We inspected both sides of folios 75–84. Nineteen of the twenty sides have drawings. Folio 76r contains text only. We examined eight outer bands, four possible links to the centre and twelve details on the foldout. Several crops overlap, so the 24 views do not constitute independent observations.
 
-On f78r two upper branches meet. A blue band below the last cylinder touches the outline of a shoulder. A line runs from the pool to a second group. On f81r a band links two pools. Both scenes allow water to pass between pools. Neither shows the same person moving from one bath to the next.
+<a id="water537"></a>
 
-### What the labels tell us
+### Where the streams reach the bathers
 
-EVA uses Latin letters to represent manuscript signs. ZL and IT are two transcriptions of the same document. The number after the dot identifies a transcription entry. Agreement confirms the spelling of a repeat without establishing a translation.
+On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang above twelve figures. Several people raise their hands towards the water. Outlet counts do not consistently predict the number of bathers.
 
-**otedy** · f75v.54 · f77r.3 · f84r.8. The label occurs under the arch on f77r and in the upper row on f84r. On f75v it belongs to a separate group, .50–56. It is absent from .18–37 by the heads. The reading “stream” remains unconfirmed.
+The upper middle rosette on f85v–f86r shares a detail with f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. On the foldout the lines lead to starry sectors. This resemblance does not establish a link between a particular treatment and a star or date.
 
-**otoly** · f75v.37 · f84r.11. The same spelling occurs in two scenes with a shared water supply. Both transcriptions agree. The feature named by this label remains unknown.
+### Connections between pools
 
-At f84r.6 ZL reads `doiir` and IT reads `doiis`. At f84r.7 the transcriptions disagree on the boundary between `ol` and `shy`. We keep the readings separate.
+On f78r two upper branches meet above a pool. A blue band below the last cylinder touches the outline of a shoulder. A line runs from the pool to a second group. On f78v a band reaches the edge of a pool. On f81r it connects two pools. These drawings do not establish which way the water flowed or the order in which a person visited the baths.
 
-[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [GitHub](lexicon.md)
+### Six labels and three paragraphs on f77r
 
-
-
-On the unfolded sheet joining f78v and f81r we can trace connections between pools. The direction of flow and order of treatments remain uncertain. On f77r we tested whether six labels under the arch correspond to three paragraphs.
+We tested whether the six labels under the arch correspond to the three paragraphs on the same page.
 
 ![Six labels beneath the arch on f77r](../../docs/f77r/header.jpg)
 
@@ -313,7 +309,19 @@ Each paragraph has three instances of `qotedy`. Line 31 contains two consecutive
 
 Avicenna describes pouring water on a person and wetting the bathhouse floor to generate steam. To distinguish these actions in a drawing we would need to see where the water lands. The shape of the streams on f77r alone cannot identify the procedure.
 
+### Labels that recur on other folios
+
+Both transcriptions read `otedy` at f77r.3 and f84r.8. On f75v the word belongs to a separate group of labels (f75v.54). It is absent from the labels by the bathers’ heads (f75v.18–37). The proposed meaning “stream” remains unconfirmed.
+
+Both transcribers read `otoly` at f75v.37 and f84r.11. Both scenes show water coming from several outlets. We cannot yet identify the feature named by the label.
+
+At f84r.6 ZL reads `doiir` and IT reads `doiis`. At f84r.7 the transcriptions disagree on the boundary between `ol` and `shy`. We keep the readings separate.
+
+### Bathing scenes, transcriptions and calculations
+
 [Drawings and all lines of f77r](467.md) · [Tables and code](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/467)
+
+[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0)
 
 <a id="compilation"></a>
 
@@ -340,6 +348,8 @@ An error in a shared exemplar can survive a check across two groups of records. 
 [Simulation code, inputs and assumptions](https://github.com/Valery35/voynich-structure-research/tree/main/experiments/275)
 
 [How the ASTRA hypothesis changed](logic.md#ideas467)
+
+<a id="checks"></a>
 
 ## Tests of individual hypotheses
 

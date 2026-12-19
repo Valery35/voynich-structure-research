@@ -22,3 +22,9 @@ python scripts/check_sections.py
 Ссылки на первоисточники, исследования других авторов и протоколы опытов размещаем в научном отчете. Из художественного текста ведем читателя к конкретной проверке, если она поясняет эпизод. В конце эссе даем одну ссылку на перечень источников.
 
 Keep primary sources, other scholarship and experimental records in the research report. Link a scene to a specific test where it helps the reader. End the essay with a single link to the source list.
+
+## Порядок научного отчета / Report structure
+
+Каждый новый результат включайте в тематический раздел после чтения всего раздела. Заменяйте устаревшие выводы, объединяйте повторы. Отдельные опыты не должны прерывать введение, оглавление или чужой разбор. Проверяйте последовательность заголовков, соседние абзацы и ссылки на двух языках. См. [правила проекта](AGENTS.md).
+
+Read the full section before integrating new evidence. Revise earlier claims and consolidate repeated material. Keep individual studies out of the introduction and the contents. Review headings, adjacent paragraphs and references in both languages before publication.
