@@ -39,9 +39,9 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 Project author Valery35 proposed looking at the constraints of a fifteenth-century workshop. In dialogue with an AI assistant he connected plants, baths and calendar drawings with questions about preparing and using remedies. The assistant ran calculations and comparisons. Those tests led us to distinguish written form, function and translation.
 
-[Baths](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) · [30 objects](https://astra-voynich.burblingblock8.chatgpt.site/cards.html) · [Evidence by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Fiction](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
+[Baths](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) · [30 objects](https://astra-voynich.burblingblock8.chatgpt.site/cards.html) · [Evidence by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html)
 
-[Scientific report](research/en/astra-1.md) · [Logic](research/en/logic.md) · [Dictionary](research/en/lexicon.md) · [Fiction](stories/README.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
+[Scientific report](research/en/astra-1.md) · [Logic](research/en/logic.md) · [Dictionary](research/en/lexicon.md) · [Apocrypha](stories/README.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
 
 <a id="water537"></a>
 

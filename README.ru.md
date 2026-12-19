@@ -39,9 +39,9 @@
 
 Автор проекта Valery35 предложил рассмотреть работу писцов в условиях книжной мастерской XV века. В диалоге с ИИ он связал изображения растений, купален и календаря с вопросами о составе и применении лекарств. Ассистент готовил расчеты и сопоставления. Результаты проверок заставили разделить узнавание формы, ее функцию и перевод.
 
-[Купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) · [30 объектов](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html) · [Проверки по темам](https://astra-voynich.burblingblock8.chatgpt.site/evidence.ru.html) · [Литература](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
+[Купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) · [30 объектов](https://astra-voynich.burblingblock8.chatgpt.site/cards.ru.html) · [Проверки по темам](https://astra-voynich.burblingblock8.chatgpt.site/evidence.ru.html) · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html)
 
-[Научный отчет](research/ru/astra-1.md) · [Логика](research/ru/logic.md) · [Словарь](research/ru/lexicon.md) · [Художественная часть](stories/README.ru.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
+[Научный отчет](research/ru/astra-1.md) · [Логика](research/ru/logic.md) · [Словарь](research/ru/lexicon.md) · [Апокрифы](stories/README.ru.md) · [TSV](docs/attestations.tsv) · [571–572](experiments/571-572/) · [GitHub](experiments/lexicon/) · [DOI](https://doi.org/10.5281/zenodo.25252699)
 
 <a id="water537"></a>
 

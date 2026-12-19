@@ -12,7 +12,7 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  def a(k,txt,anchor=''):return f'<a href="{k}{s}.html{anchor}">{txt}</a>'
  def read(k):return P(f'scripts/layout/{k}.{lang}.in').read_text()
  def write(k,h):
-  nav=''.join(a(k,z) for k,z in zip(['lexicon','overview','logic','report','literature'],t(['Словарь','Книга','Логика','Отчет','Литература'],['Dictionary','Book','Logic','Report','Fiction'])))
+  nav=''.join(a(k,z) for k,z in zip(['lexicon','overview','logic','report','literature'],t(['Словарь','Книга','Логика','Отчет','Апокрифы'],['Dictionary','Book','Logic','Report','Apocrypha'])))
   h=re.sub('<nav>.*?</nav>',lambda m:'<nav>'+nav+'</nav>',h,count=1,flags=re.S)
   P('docs/'+((home if k=='home' else k+s))+'.html').write_text(h)
  lead=P(f'scripts/lead.{lang}.txt').read_text()
@@ -31,7 +31,7 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  sep=summary.index('<h2',summary.index('</h2>'))
  summary=summary[:sep]+'<div id="results"></div>'+summary[sep:]
  h=h[:m]+f'''<div class="edition" id="guide"><section id="lex520"><h2>{text}</h2><p>{desc}</p><div class="trio">{cards}</div><small>{t("Совпавшие адреса ZL и IT / все адреса хотя бы с одним таким чтением","Agreed loci in ZL and IT / all loci with this reading in either transcription")}</small></section>
-{summary}<p>{a("report",t("Научный отчет","Research report"),"#results")} · {a("lexicon",t("Язык и f58","Language and f58"),"#language573")} · {a("literature",t("Художественная часть","Fiction"))}</p>
+{summary}<p>{a("report",t("Научный отчет","Research report"),"#results")} · {a("lexicon",t("Язык и f58","Language and f58"),"#language573")} · {a("literature",t("Апокрифы","Apocrypha"))}</p>
 <details><summary>{t("Данные, авторство и архив","Data, credits and archive")}</summary><p>{a("archive",t("Архив 1–421","Archive 1–421"))} · {a("evidence",t("Тематические исследования","Studies by theme"))} · {a("500","Bouchard")} · {a("503","shey … chedy")} · {a("share",t("Тексты для публикаций","Social posts"))} · <a href="{repo}blob/main/AUTHORS.md">Valery35 / AI</a></p></details></div>
 <details class="examples"><summary>{t("Четыре интерактивные проверки","Four interactive tests")}</summary>'''+h[n:h.index('<section class="tools"',n)]+'</details>'+h[h.index('</main>',n):]
  h=h.replace('</head>','<link rel="stylesheet" href="edition.css"></head>').replace('</body>',"""<script>if(location.hash==='#folio'){document.querySelector('.examples').open=true;document.getElementById('folio').scrollIntoView()}</script></body>""")

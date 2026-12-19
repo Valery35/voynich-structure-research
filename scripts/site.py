@@ -15,7 +15,7 @@ for ru in [False,True]:
   rus=ru!=other
   return (('ru' if rus else 'index') if i=='home' else i+('.ru' if rus else ''))+'.html'
  root=file('home')
- links={'logic':tr('Logic','Логика'),'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Essays & fiction','Литература')}
+ links={'logic':tr('Logic','Логика'),'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Apocrypha','Апокрифы')}
  def render(i,title,body):
   desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
   if i=='logic':desc=tr('A reference entry for f96r, candidate degrees and related folios.','Карточка растения f96r, предполагаемые степени и связи с другими листами.')
@@ -80,7 +80,7 @@ for ru in [False,True]:
 <figure><img src="herb.svg" alt="{tr('An imaginary flowering plant in an astronomical dial','Вымышленное растение в астрономическом круге')}"><figcaption>Fig. 01 &nbsp; · &nbsp; {tr('ASTRA botanical emblem','Ботаническая эмблема ASTRA')}</figcaption></figure></section>
 {guide}
 <p><a class="textlink" href="{file('share')}">{tr('Social posts','Тексты для публикаций')} · Facebook / X →</a></p>
-<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Literary cycle','Литературный цикл'))])+ f"""</div>
+<div class="strip">""" + ''.join(f'<a href="{file(k)}"><b>{n}</b>{t}<span>→</span></a>' for k,n,t in [('archive',total,tr('Research stages','этап исследования')),('report',5,tr('Scribal hands','Писцов')),('report',2,tr('Transcriptions','Транскрипции')),('literature',1,tr('Apocrypha','Апокрифы'))])+ f"""</div>
 {Path('scripts/highlights.'+lang+'.html').read_text()}
 <section class="case" id="folio"><div><div class="eyebrow">ASTRA 261 &nbsp; / &nbsp; f17v</div><h2>{tr('The two words we missed','Два слова, которые мы пропустили')}</h2>
 <p>{tr('Every pair had the same count of i signs. Our rule required a word on the left. What happens when we include the two line starters, qoain and dain?','Во всех парах совпало число знаков i. По нашему правилу слева должно было стоять слово. Что изменится, если вернуть два слова в начале строк, qoain и dain?')}</p>

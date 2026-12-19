@@ -14,7 +14,7 @@ article .months td:before{content:attr(data-caption);display:block;font:12px/1.5
 }
 </style>
 </head>
-<body><header><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html">Logic</a><a aria-current="page" href="report.html">Report</a><a href="archive.html">Research</a><a href="literature.html">Essays &amp; fiction</a></nav><div class="langs"><a aria-current="page" href="report.html">EN</a> / <a href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
+<body><header><a class="brand" href="index.html"><img alt="" height="40" src="mark.svg" width="40"/>ASTRA</a><nav><a href="index.html#guide">Overview</a><a href="logic.html">Logic</a><a aria-current="page" href="report.html">Report</a><a href="archive.html">Research</a><a href="literature.html">Apocrypha</a></nav><div class="langs"><a aria-current="page" href="report.html">EN</a> / <a href="report.ru.html">RU</a></div><a class="git" href="https://github.com/Valery35/voynich-structure-research">GitHub →</a></header>
 <main><article><div class="eyebrow">ASTRA · Research report</div><h1>How the Voynich manuscript is organized</h1><a id="findings"></a>
 <a id="intro"></a><h2 style="font:500 19px Plex,sans-serif;border:0;color:var(--red)">Introduction</h2>
 <p>We studied how scribes divided the text into entries and connected them to drawings. We compared hands, labels and recurring passages across the manuscript.</p>
