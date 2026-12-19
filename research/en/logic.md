@@ -265,6 +265,10 @@ We initially searched for parallel passages in the hope of recovering a continuo
 
 The same item might have a short label in a drawing, a place in a list and a separate account of its use. That link is testable. If a label names an item, it should help identify the correct description among several similar entries. A common word alone gives little leverage.
 
+<a id="pavia"></a>
+
+A [medical collection from Pavia](pavia.md) preserves two openings of one consultation. In the Voynich manuscript no eligible initial triple recurred in another paragraph. Skipping the first word reveals a short match on opposite sides of folio 89. [How the word boundaries affect this reading](astra-1.md#pavia).
+
 ### Why might scribes differ?
 
 Imagine a master handing over a table of signs. Each scribe makes a personal copy. Misreading a single row could produce a recurring substitution without any further copying mistakes. Alternatively, the scribes might have agreed on a few shared rules and devised their own abbreviations. New material might have arrived in batches.

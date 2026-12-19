@@ -410,6 +410,20 @@ Lines f81r.15 and f108r.38 share three consecutive words. In both transcriptions
 
 [Check the match in both transcriptions](../../experiments/compilation/)
 
+<a id="pavia"></a>
+
+### Do medical entries repeat their openings?
+
+In the [Pavia collection H.II.16](pavia.md) a consultation on failing eyesight begins twice. The first version breaks off and the second continues. We tested a necessary condition for such a literal repeat in the Voynich manuscript. Do the first three words of a paragraph recur in order anywhere in another paragraph, even on the same page?
+
+Of 772 marked openings in IT 2a, 757 were eligible. In ZL 3b, 529 of 736 qualified. We excluded triples with uncertain boundaries or readings. **None of the eligible openings recurred.** Inside paragraphs, 134 distinct triples in IT and 90 in ZL recurred across paragraphs. Treating every uncertain space as a word boundary raised the eligible ZL count to 648, again with no matches.
+
+For comparison we calculated how many matches to expect if one triple were drawn uniformly after the first word of each qualifying paragraph. Under strict criteria 751 IT and 527 ZL paragraphs allowed this choice. The expected counts were 5.58 and 3.71 respectively. The comparison does not account for distinctive opening vocabulary or position within the line. Both transcriptions represent the same manuscript.
+
+Skipping the first word on f89v2.7 gives `sheol s aiin`, also found on f89r2.25. ZL marks the space in `s,aiin` as uncertain in the first passage. The following words differ, `koiin` and `qocheey`. No six-word opening matched even allowing one substitution. Long repeats are rare throughout, so the test cannot distinguish a common exemplar from independent compilation.
+
+[Code, selection criteria and match tables](../../experiments/pavia/)
+
 ### Errors in a shared table
 
 **Copying errors.** A separate experiment started with known pairs of qualities in 299 entries from Avicenna. We simulated three copies of a table. In one scenario individual signs changed independently. In the other each copy retained its own systematic error. We inferred opposite pairs separately in samples of 161 and 138 entries, selecting the pairing with the lowest frequency-adjusted co-occurrence. We counted how often both samples produced the same incorrect scheme.

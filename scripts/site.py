@@ -18,6 +18,8 @@ for ru in [False,True]:
  links={'logic':tr('Logic','Логика'),'report':tr('Report','Отчет'),'archive':tr('Research','Этапы'),'literature':tr('Apocrypha','Апокрифы')}
  def render(i,title,body):
   desc=tr('Explore the Voynich manuscript through four interactive comparisons of transcriptions and scans.','Четыре интерактивных опыта с транскрипциями и снимками рукописи Войнича.')
+  if i=='pavia':
+   desc=tr('Two medical students, a repeated consultation and a test of paragraph openings.','Два студента из Павии, повтор консультации и проверка начал абзацев Войнича.')
   if i=='logic':desc=tr('A reference entry for f96r, candidate degrees and related folios.','Карточка растения f96r, предполагаемые степени и связи с другими листами.')
   if i=='home':desc=idea
   if i=='share':desc=tr('A medieval startup. Will write for food. Since 1423.','Средневековый стартап. Пишем за еду. С 1423 года.')
@@ -36,6 +38,8 @@ for ru in [False,True]:
 <script src="site.js"></script></body></html>"""
   if i in ('literature','play','story','startup','matteo'):
    out=out[:out.index('<footer>')]+f"""<footer>{brand}<span>Valery35 · <a href="{base}/blob/main/AUTHORS.md">{tr('Credits & AI assistance','Авторство и участие ИИ')}</a></span><a href="{file('report')}#sources">{tr('Sources in the report','Источники в отчете')} →</a>"""+out[out.index('</footer>'):]
+  if i=='pavia':
+   out=out.replace('/releases/tag/v1.0.7">v1.0.7','/releases/latest">'+tr('Release','Выпуск')).replace('zenodo.25344700','zenodo.25252699')
   if i in ('home','report','archive','logic'):
    out=out.replace(home+'cover.png',home+'herb.svg')
   if i=='home':
@@ -45,6 +49,11 @@ for ru in [False,True]:
    out=out.replace('</head>','<link rel="stylesheet" href="cards/view.css"></head>')
   Path('docs/'+file(i)).write_text(out)
  if not fiction_only:
+  source=Path('research',lang,'pavia.md').read_text().splitlines()
+  article='\n'.join(source[4:]).replace('../../docs/','').replace('astra-1.md#',file('report')+'#').replace('logic.md#',file('logic')+'#')
+  page=subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=article,text=True)
+  page=page.replace('<img ','<img style="display:block;width:100%;max-width:575px;margin:auto;height:auto" loading="lazy" ')
+  render('pavia',source[0][2:],f'<article><div class="eyebrow">ASTRA / Torino · H.II.16</div><h1>{source[0][2:]}</h1>{page}<a class="button" href="{file("report")}#pavia">{tr("Test results","Результаты проверки")} →</a></article>')
   render('share',tr('Social posts','Тексты для публикаций'),share(tr,home,file))
   render('cards',tr('Illustrated index','Иллюстрированный указатель'),'<div id="desk"></div><script src="cards/data.js"></script><script src="cards/view.js"></script>')
   src=Path('research/'+lang+'/stages.md').read_text()

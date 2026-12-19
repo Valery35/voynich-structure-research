@@ -45,6 +45,12 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  write('home',h)
  for k,src in [('report',f'research/{lang}/astra-1.md'),('logic',f'research/{lang}/logic.md'),('literature',f'stories/README{s}.md')]:
   h=read(k);md=P(src).read_text()
+  if k in ('report','logic'):
+   section=md.split('<a id="pavia"></a>',1)[1].split('\n### '+(t('Ошибки в общей таблице','Errors in a shared table') if k=='report' else t('Откуда могли взяться различия между писцами?','Why might scribes differ?')),1)[0]
+   fragment=pandoc(section).replace('href="pavia.md"',f'href="pavia{s}.html"').replace('astra-1.md#pavia',f'report{s}.html#pavia').replace('../../experiments/pavia/',repo+'tree/main/experiments/pavia/')
+   anchor=t('ошибки-в-общей-таблице','errors-in-a-shared-table') if k=='report' else t('откуда-могли-взяться-различия-между-писцами','why-might-scribes-differ')
+   pos=h.index('<h3 id="'+anchor+'"')
+   h=h[:pos]+'<div id="pavia">'+fragment+'</div>\n'+h[pos:]
   if k=='report':
    results=md.split('## '+t('Результаты','Results')+'\n',1)[1].split('<a id="boundaries">')[0]
    h=h.replace('<a id="findings"></a>','').replace('<li><a href="#boundaries">',f'<li><a href="#results">{t("Результаты","Results")}</a></li>\n<li><a href="#boundaries">')
@@ -78,5 +84,5 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  write('startup',P('docs/startup'+s+'.html').read_text())
  write('lexicon',P('docs/lexicon'+s+'.html').read_text())
 
- for k in ('467','500','503','appendix','archive','cards','overview','share'):
+ for k in ('pavia','467','500','503','appendix','archive','cards','overview','share'):
   write(k,P('docs/'+k+s+'.html').read_text())
