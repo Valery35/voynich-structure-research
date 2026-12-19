@@ -253,7 +253,15 @@ We do not yet know whether okaiin, qolkshey qotal and lkeey refer to the same ob
 
 **Medical Latin is our leading hypothesis for written sources.** A physician might have taken a formula from a Latin treatise and recorded a bath attendant’s instructions in the local language. One [prescription by Montagnana](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) distinguishes oil mixed into mud from oil applied to the skin. This explains why a recipe might mention oil twice. The sequence of actions alone cannot identify its language.
 
-**French left a trace in the calendar.** We read `octe[m]bre` on f72v1. The full form `octembre` occurs both in Amiens and in a calendar for Mons. [The month names](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) point towards a northern French writing tradition. These later additions tell us about a reader of the book. Its compilers may have used another language.
+**The language of the calendar.** The [month names](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) use Latin letters and fit a northern French writing tradition.
+
+<a id="belgium"></a>
+
+**Why did we choose southern Belgium for comparison?** A reader adding month names might have used spellings familiar from a local calendar. We chose Mons in the county of Hainaut and nearby Tournai, both in present-day Belgium. French calendars associated with these towns survive from the fifteenth century. In one case we have an independent clue to the community that used the calendar.
+
+The calendar in the Book of Hours W.267 (c. 1450–1460) marks the feast of St Waudru, patron saint of Mons. This and other local feasts led the museum to associate the calendar with Mons. It spells October `octembre`. On Voynich f72v1 we read `octe[m]bre`. A second Book of Hours, W.263, tentatively associated with Tournai, has `octobre`. April illustrates a disagreement. Both calendars have `avril`, while our Voynich reading is `aberil`.
+
+[The month-by-month comparison and scans](https://astra-voynich.burblingblock8.chatgpt.site/report.html#mons-tournai) also leave Picardy in the running. A calendar for Amiens uses `octembre` too. A reader may have been familiar with the writing traditions of Hainaut. These later annotations cannot tell us where the manuscript was made.
 
 **The sources may have been multilingual.** If material came from Picardy and Hainaut, Middle Dutch would merit testing alongside French. If some sources concerned northern Italian baths, local Italian recipes would provide another comparison. Both regional hypotheses rest on analogies. Differences between Currier A and B could also reflect subject matter or scribal habits.
 
