@@ -12,11 +12,11 @@
 
 <a id="water537"></a>
 
-### Как изображали движение воды
+### [Купальни рукописи Войнича](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html)
 
-Где повторяются подписи и что можно узнать по положению фигур
+На f75v десять человек стоят в воде под десятью струями. Зачем поливать голову тому, кто уже в ванне? Врачи XV века описывали два разных действия. Струю направляли на определенный участок тела, а после грязевой процедуры обмывали кожу.
 
-[Открыть сравнение и сканы](https://astra-voynich.burblingblock8.chatgpt.site/537.ru.html) · [Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#g0) · [Словарь на GitHub](research/ru/lexicon.md)
+[Исследования по темам](https://astra-voynich.burblingblock8.chatgpt.site/evidence.ru.html) · [Открыть сравнение и сканы](https://astra-voynich.burblingblock8.chatgpt.site/537.ru.html) · [Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#g0) · [Словарь на GitHub](research/ru/lexicon.md)
 
 **[ASTRA 1.1 · Что меняется между shey и chedy](https://astra-voynich.burblingblock8.chatgpt.site/503.ru.html)**
 

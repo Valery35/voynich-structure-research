@@ -29,6 +29,8 @@ On f75v ten streams reach the heads of ten figures. On f84r seven outlets hang a
 
 The upper middle rosette on f85v–f86r repeats a detail from f84r. A scale pattern narrows at intervals. Lines fan out from each narrow point, with labels in the spaces between. In the rosette the lines extend towards starry sectors. The illustrator may have used one convention for different processes. It does not identify a star associated with a particular treatment.
 
+Montagnana describes adding powder and oil to medicinal mud on different days. He gives a separate recipe for the oil applied to the leg afterwards. Such a sequence could link sections on raw materials, preparation and application. [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+
 [Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [GitHub](lexicon.md)
 
 

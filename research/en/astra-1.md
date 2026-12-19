@@ -291,6 +291,17 @@ The upper middle rosette on f85v–f86r shares a detail with f84r. A scale patte
 
 On f78r two upper branches meet above a pool. A blue band below the last cylinder touches the outline of a shoulder. A line runs from the pool to a second group. On f78v a band reaches the edge of a pool. On f81r it connects two pools. These drawings do not establish which way the water flowed or the order in which a person visited the baths.
 
+### Immersion, directed streams and rinsing
+
+On f79r a stream falls from an outlet beneath a bowl towards a green pool. A bather might have gone up to rinse or started above and gone down. There are no stairs and we cannot trace one person across both bowls. Different people may have used them.
+
+In [Montagnana’s prescription 304](https://archive.org/details/bub_gb_J610q6q8nE0C/page/n113/mode/1up), after bathing and resting the patient immersed his leg in a mixture of one third water and two thirds mud. The leg was washed with clean hot bath water and dried. [Rule 12](https://archive.org/details/bub_gb_J610q6q8nE0C/page/n111/mode/1up) describes a therapeutic stream aimed at the head. On f75v streams reach people’s heads while they are standing in water.
+
+On f78r and f81r both connected pools are green. On f84v both are blue. Colour alone cannot establish salinity, temperature or the presence of a medicine. [Savonarola, 1498, f. 134r](https://archive.org/details/4213406/page/n270/mode/1up) describes clear water turning green after about two days.
+
+[Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+
+
 ### Six labels and three paragraphs on f77r
 
 We tested whether the six labels under the arch correspond to the three paragraphs on the same page.
@@ -316,6 +327,8 @@ Both transcriptions read `otedy` at f77r.3 and f84r.8. On f75v the word belongs 
 Both transcribers read `otoly` at f75v.37 and f84r.11. Both scenes show water coming from several outlets. We cannot yet identify the feature named by the label.
 
 At f84r.6 ZL reads `doiir` and IT reads `doiis`. At f84r.7 the transcriptions disagree on the boundary between `ol` and `shy`. We keep the readings separate.
+
+**`shedy qotain oteedy`**. On f79r.41 in the bathing section and f108v.30 in a starred entry, Hands 2 and 3 wrote the same three words. Outside this triple the entries share no adjacent pairs. The match does not identify a remedy used in the bath. [f79r / f108v](https://astra-voynich.burblingblock8.chatgpt.site/studies/568.html)
 
 ### Bathing scenes, transcriptions and calculations
 

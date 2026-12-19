@@ -14,11 +14,11 @@ How can we tell whether two entries concern the same plant? We trace recurring l
 
 <a id="water537"></a>
 
-### How the drawings show water in motion
+### [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
 
-Recurring labels and what the positions of the figures tell us
+On f75v ten people stand in water under ten streams. Why pour water on someone already in a bath? Fifteenth-century physicians describe two distinct practices. They directed a stream at a particular part of the body and washed the skin after mud treatments.
 
-[Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [Glossary on GitHub](research/en/lexicon.md)
+[Studies by topic](https://astra-voynich.burblingblock8.chatgpt.site/evidence.html) · [Compare the scans](https://astra-voynich.burblingblock8.chatgpt.site/537.html) · [Glossary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#g0) · [Glossary on GitHub](research/en/lexicon.md)
 
 **[ASTRA 1.1 · What goes between shey and chedy?](https://astra-voynich.burblingblock8.chatgpt.site/503.html)**
 

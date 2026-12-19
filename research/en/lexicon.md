@@ -4,6 +4,10 @@
 
 ## Fragments
 
+### shedy qotain oteedy
+
+On f79r.41 in the bathing section and f108v.30 in a starred entry, Hands 2 and 3 wrote the same three words. Outside this triple the entries share no adjacent pairs. The match does not identify a remedy used in the bath. [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+
 ### otedy
 
 f75v.54 · f77r.3 · f84r.8

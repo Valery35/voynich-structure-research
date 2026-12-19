@@ -119,6 +119,8 @@ Folios f75–f84 show groups of people in water, pools and connecting pipes. Pro
 
 On f80r.45 the third word reads `qokan` and the fifth `qotain`. On [f103v](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg), line 25, another scribe placed the same forms in the same positions. The intervening word is `chedy` in the first passage and `oteedy` in the second. The parallel lets us compare passages across sections. Their subject remains unknown.
 
+Montagnana describes adding powder and oil to medicinal mud on different days. He gives a separate recipe for the oil applied to the leg afterwards. Such a sequence could link sections on raw materials, preparation and application. [Bathing in the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/baths.html)
+
 <a id="cosmos"></a>
 
 ### 4. Cosmological diagrams
