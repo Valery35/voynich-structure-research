@@ -173,4 +173,4 @@ python scripts/run.py 42
 
 ---
 
-**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.md) — a five-part novella in English and Russian. [The 1986 field notebook](stories/seventh-spring.md#part-5).
+**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.md) — the complete seven-part novella in English and Russian. [The 1986 field notebook](stories/seventh-spring.md#part-5) · [The right bank](stories/seventh-spring.md#part-6) · [The seventh spring](stories/seventh-spring.md#part-7).

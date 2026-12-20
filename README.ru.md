@@ -173,4 +173,4 @@ python scripts/run.py 42
 
 ---
 
-**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — повесть в пяти частях. [Полевая книжка 1986 года](stories/seventh-spring.ru.md#part-5).
+**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — все семь частей повести на русском и английском языках. [Полевая книжка 1986 года](stories/seventh-spring.ru.md#part-5) · [Правый берег](stories/seventh-spring.ru.md#part-6) · [Седьмой источник](stories/seventh-spring.ru.md#part-7).

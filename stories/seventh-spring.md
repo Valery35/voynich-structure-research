@@ -14,6 +14,10 @@
 
 [Part Five. On the Difficulties of Reading Late Twentieth-Century Manuscripts](#part-5)
 
+[Part Six. On the Right Bank](#part-6)
+
+[Part Seven. On the Seventh Spring](#part-7)
+
 <a id="part-1"></a>
 
 ## Part One. On the Benefits of Belgian Beer
@@ -1600,5 +1604,505 @@ Zdenka looked at the date.
 “How do you mean?”
 
 “Forty years to test one hypothesis.”
+
+[Back to contents](#contents)
+
+<a id="part-6"></a>
+
+## Part Six. On the Right Bank
+
+<a id="ch-6-1"></a>
+
+### Chapter One. On Calling In an Independent Expert
+
+[Русский](seventh-spring.ru.md#ch-6-1)
+
+“Couldn’t you ring this woman?” Zdenka asked.
+
+“I could.”
+
+“How long have you had her number?”
+
+“Ever since she’s had a phone.”
+
+Zdenka took off her glasses.
+
+“Valery, we’ve spent a week on that one line.”
+
+“Zdenka, I’ve spent forty years on it.”
+
+***
+
+I went out onto the landing.
+
+“Hello, Lena. Can you talk?”
+
+“Yes.”
+
+“Do you remember, back in ’86, I left something in your tent…”
+
+“No.”
+
+“No what?”
+
+“No, I haven’t got your field notebook. Look behind the lining. I told you at the time.”
+
+I went back into the reading room and asked Zdenka for a pencil.
+
+This time I was going to take notes.
+
+<a id="ch-6-2"></a>
+
+### Chapter Two. On the Direction of Flow
+
+[Русский](seventh-spring.ru.md#ch-6-2)
+
+I sent Lena a photograph of the two facing pages.
+
+A minute later I had her reply.
+
+> Left bank.
+
+I wrote back explaining that by convention one faces downstream when identifying the banks of a river.
+
+> Valera, I was head of a university department for twenty-eight years. Do tell me which way is down.
+
+***
+
+Jiří and I found the spot heights along the water’s edge on the old map.
+
+For a while I pinned my hopes on a misprint. Then Jiří discovered a tributary which, on my interpretation, went bounding up a hillside.
+
+I had to ring her.
+
+“Lena, it says ‘Right bank’. In my own handwriting.”
+
+“And underneath?”
+
+“‘Exceptionally fine exposure.’”
+
+“Further down.”
+
+“The bottom half of the page is missing.”
+
+“Precisely. That’s the bit I’m on.”
+
+<a id="ch-6-3"></a>
+
+### Chapter Three. On Matching Sections
+
+[Русский](seventh-spring.ru.md#ch-6-3)
+
+The tear ran straight through the middle of a hole I’d burnt with a cigarette. Through four sheets at one go, to give me my due.
+
+Lena sent a photograph of a little yellowing scrap of squared paper. There was a brown-edged nick in the top left-hand corner.
+
+I cut the scrap out of the printout. Zdenka slid the notebook over to me.
+
+A perfect fit. Even the squares lined up.
+
+***
+
+At last I could read what I’d written immediately after “Exceptionally fine exposure.”
+
+> Lena on left bank. Waving something white.
+
+“There you are,” I said to Zdenka. “And God knows what you were thinking of me.”
+
+“Then why did you tear it out?”
+
+That was just what I was going to ask Lena.
+
+“Turn it over,” she said.
+
+I did.
+
+Then I had to ask her to photograph the other side as well.
+
+<a id="ch-6-4"></a>
+
+### Chapter Four. On the Field Post
+
+[Русский](seventh-spring.ru.md#ch-6-4)
+
+There was a note on the back.
+
+> Lena, I’m down at the ford. Give me a whistle if you fancy it.
+
+“How did I get this to you?”
+
+“Vitya brought it.”
+
+“Why didn’t I just wade across myself?”
+
+“You did wade across. You asked me if I’d seen Vitya and waded back to look for him.”
+
+Both river crossings had at last been satisfactorily accounted for.
+
+“What were you waving at me?”
+
+“A pair of underpants.”
+
+“Good God, Lena!”
+
+“Yours. You’d got straight into your trousers after your swim.”
+
+***
+
+“Did you whistle, though?”
+
+“Valera, do you remember the noise those rapids made?”
+
+I did.
+
+<a id="ch-6-5"></a>
+
+### Chapter Five. On Effective Range
+
+[Русский](seventh-spring.ru.md#ch-6-5)
+
+By evening Lena had sent me another photograph. There on the shingle stood Vitya, our wireless operator, with a field radio on his back. Beside him I was holding the other one by the aerial.
+
+That day both sets were still in working order. They later deducted the cost of one of them from my pay.
+
+“Why didn’t you arrange it over the radio?” asked Jiří.
+
+I invited him to imagine himself broadcasting the words “Lena, I’m down at the ford. Give me a whistle if you fancy it.”
+
+“So?”
+
+“Now imagine eleven other survey parties on the same frequency. With absolutely nothing to keep them amused till September.”
+
+Jiří handed back the photograph.
+
+“What did they dock your pay for, by the way?”
+
+“I drowned it.”
+
+<a id="ch-6-6"></a>
+
+### Chapter Six. On Gaps in the Record
+
+[Русский](seventh-spring.ru.md#ch-6-6)
+
+Lena still had her field notebook too.
+
+On each of the seven dates of interest to Zdenka she’d recorded the time of my arrival at the geophysicists’ tent. To the nearest minute.
+
+I was rather flattered.
+
+“What were you measuring?”
+
+“The Earth’s magnetic field. You’d come along, sit down on the packing case next to the instrument and start talking a lot of nonsense. With a geological hammer on your belt.”
+
+***
+
+My arrival produced a nice decisive step on the magnetograph trace. My departure produced an identical step in the opposite direction.
+
+On 17 July there was no second step.
+
+I decided I’d had enough science for one day and shut the notebook.
+
+Zdenka opened it.
+
+<a id="ch-6-7"></a>
+
+### Chapter Seven. On the Duration of Magnetic Storms
+
+[Русский](seventh-spring.ru.md#ch-6-7)
+
+“On the seventeenth it finally occurred to you to take your belt off,” said Lena.
+
+“And the hammer?”
+
+“Stayed under the packing case till morning.”
+
+Zdenka tactfully withdrew. Taking the notebook with her.
+
+***
+
+“There’s one thing I don’t understand, Lena. Why didn’t you tell me about the hammer the very first day?”
+
+“I started to.”
+
+“Well?”
+
+“You kissed me.”
+
+“What about the next day?”
+
+“The next day I started again.”
+
+I sat down on the windowsill. Down below, Zdenka went past on the stairs. In her coat.
+
+“Where are you now?” I asked.
+
+“Dresden. Why?”
+
+I looked up the trains. Forty minutes till the evening express.
+
+“Lena, I’m in Prague. If you fancy it…”
+
+The whistle nearly took my ear off.
+
+[Back to contents](#contents)
+
+<a id="part-7"></a>
+
+## Part Seven. On the Seventh Spring
+
+<a id="ch-7-1"></a>
+
+### Chapter One. On Trains Travelling in Opposite Directions
+
+[Русский](seventh-spring.ru.md#ch-7-1)
+
+I arrived in Dresden at a quarter to nine.
+
+Lena arrived in Prague at six minutes past.
+
+Somewhere between Děčín and Ústí nad Labem we’d both had an excellent opportunity to examine the construction of an oncoming train at very close quarters.
+
+***
+
+“STAY WHERE YOU ARE!” we both yelled at once.
+
+Then I rang Zdenka. She heard me out and asked if I could put a grown-up on the line.
+
+The only other person in the station bar was the waiter.
+
+They had a fairly long conversation in German.
+
+The waiter confiscated my timetable and brought me a knuckle of pork and a large beer.
+
+“What about the lady?”
+
+“I’ve been instructed to meet her off the train.”
+
+<a id="ch-7-2"></a>
+
+### Chapter Two. On the Return of Property
+
+[Русский](seventh-spring.ru.md#ch-7-2)
+
+I recognised Lena from behind. She was standing at the bar showing the waiter what size beer she thought I ought to be allowed.
+
+She’d got the distance between her palms about right.
+
+We hugged.
+
+“Good Lord, you’ve got so…”
+
+“I know.”
+
+“Let me finish. You always used to dig your chin into the top of my head. Now it’s my forehead.”
+
+She slipped off her shoes.
+
+“There.”
+
+***
+
+Then she took a parcel out of her overnight bag.
+
+I unfolded the newspaper.
+
+“Have you been carrying my hammer about for forty years?”
+
+“No, Valera. I’ve been tenderising steaks with it for forty years.”
+
+There was a bay leaf stuck to the head.
+
+<a id="ch-7-3"></a>
+
+### Chapter Three. On a Request from the Deceased
+
+[Русский](seventh-spring.ru.md#ch-7-3)
+
+Matthias rang in the morning.
+
+“Brother Joseph has a favour to ask of you.”
+
+I looked at my watch. It was about four hours since Lena and I had finished our beer.
+
+“When exactly did he ask you?”
+
+“He left me a note. I’m ashamed to say I’ve only just got to the end of his paper.”
+
+***
+
+The last page was folded double. Inside was an envelope addressed to me at my old institute.
+
+> Please forward the paper to this gentleman. He wanted to know whether I’d learnt to use a rain gauge.
+
+“He means me?”
+
+“Yes. Why?”
+
+“Oh, nothing.”
+
+In my wallet I found a sheet of paper folded in four. Since I’d written “Dear Colleague” on it, it had worn through at the folds.
+
+“Matthias, could you spare us two rooms?”
+
+Lena raised her eyebrows.
+
+“One,” I corrected myself.
+
+“I put you down for one the first time.”
+
+<a id="ch-7-4"></a>
+
+### Chapter Four. On Zero
+
+[Русский](seventh-spring.ru.md#ch-7-4)
+
+The first thing Lena did was reject my summary table.
+
+We hadn’t even got our luggage inside the monastery. Matthias had spread the papers out on the bonnet of the car.
+
+“You’ve got a zero for 26 August. He’s left it blank.”
+
+“Lena, he was in Liège that day. Having an eye operation.”
+
+“Well?”
+
+I looked at her.
+
+Then I went to fetch the luggage.
+
+***
+
+It turned out that in the course of seven years I’d been to the eye specialist with Joseph three times, spent a fortnight in hospital with him and attended the wedding of one of his great-nieces. On each of these occasions I was prepared to testify on oath that the monastery cellar had been perfectly dry.
+
+I corrected the table and did the sums again.
+
+The result was virtually identical.
+
+“Much difference?” she asked.
+
+“Lena, you know perfectly well that’s beside the point.”
+
+“I know. I wanted to hear you say it.”
+
+<a id="ch-7-5"></a>
+
+### Chapter Five. On Peer Review
+
+[Русский](seventh-spring.ru.md#ch-7-5)
+
+We read Joseph’s paper at the very table where I’d once had breakfast with the injured abbot.
+
+On page three the author stated that he’d consulted seven specialists to test his conjecture.
+
+There followed a list.
+
+In the column headed “Replies received” there was a zero against each of the first six names.
+
+Against mine, a one.
+
+***
+
+“Lena, do you think he’s entitled to put zeros here?”
+
+“Yes. He was there when the post came.”
+
+“Did I do him any good, I wonder?”
+
+“Turn over.”
+
+On the back Joseph had summarised the correspondence.
+
+> Suggestions received — 3.
+
+> Practicable suggestions — 2.
+
+I reread my letter.
+
+“Which one wasn’t practicable?”
+
+“Right at the end you told him to drop in if anything came of it.”
+
+<a id="ch-7-6"></a>
+
+### Chapter Six. On a Second Opinion
+
+[Русский](seventh-spring.ru.md#ch-7-6)
+
+I finished my letter.
+
+> Dear Colleague,
+
+> I enjoyed your paper very much. I put eighteen zeros in the enclosed table by mistake. Elena told me to take them out. I have.
+
+> Please disregard my advice concerning the rain gauge.
+
+> I’m very sorry you never dropped in.
+
+I signed and dated it.
+
+***
+
+In the monastery library Matthias laid a bound copy on the table in front of me.
+
+Stamped in gold on the spine were the words “Joseph Leclerc. The Seventh Spring”.
+
+“Where does my letter go?”
+
+“Here. He left you room.”
+
+On the last page, under “Expert Opinions”, Joseph had ruled off seven equal spaces.
+
+I left the first six alone.
+
+I folded my letter along the old creases and glued it by one edge into the seventh.
+
+There was still a little room underneath.
+
+“Aren’t you going to sign, Lena?”
+
+“He didn’t write to me.”
+
+“Who checked his zeros?”
+
+She sat down. Her handwriting hadn’t changed a bit since the day she’d threatened to drown me.
+
+> Dear Joseph, he was doing that in 1986 too.
+
+<a id="ch-7-7"></a>
+
+### Chapter Seven. On Keeping a Field Diary
+
+[Русский](seventh-spring.ru.md#ch-7-7)
+
+We brought back to Prague one copy of The Seventh Spring and a barrel of Christmas quadrupel.
+
+With the beer in it.
+
+The abbot had the barrel on his lap. Only once on the entire journey did he let go of it. At the German border he asked me to hold it while he got a little brass tap out of his pocket.
+
+I confiscated the tap.
+
+***
+
+Zdenka entered the book in the accessions register. Jiří entered the barrel.
+
+By eleven we’d established that with a little judicious rearrangement you could get two frying pans full of sausages on the round oak barrel head with my name on it.
+
+Then Lena and I walked the abbot back to his hotel.
+
+***
+
+Outside my window the rain was coming down.
+
+I took out my 1986 field notebook, found a blank page and carefully entered today’s date.
+
+> Rain. Red Army men — 0.
+
+“Valera, what about while we were walking the abbot back?”
+
+I looked at my watch.
+
+Then I took an eraser and rubbed out the zero.
 
 [Back to contents](#contents) · [Historical note on the payment and the barrel](../research/en/appendix.md#accounts)
