@@ -1,0 +1,13 @@
+﻿version	folio	line	triple	P if in sample
+ZL	f47v	9	chol chol dain	92
+ZL	f56v	15	chol chol daiin	110
+ZL	f56v	16	chol chol daiin	110
+TT	f47v	9	chol chol dain	92
+TT	f56v	15	chol chol daiin	110
+TT	f56v	16	chol chol daiin	110
+ZL-split	f47v	9	chol chol dain	92
+ZL-split	f56v	15	chol chol daiin	110
+ZL-split	f56v	16	chol chol daiin	110
+IT	f47v	9	chol chol dain	92
+IT	f56v	15	chol chol daiin	110
+IT	f56v	16	chol chol daiin	110

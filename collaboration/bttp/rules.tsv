@@ -1,0 +1,35 @@
+﻿edition	check	hits	locations or details
+ZL	chol chol chol	2	f8v.8 f47r.7
+ZL	shol kaiin shol kaiin	1	f8r.19
+ZL	cthor chol chor	2	f9v.2 f15v.12
+ZL	chol chor cthor	1	f16v.9
+ZL	chyty	4	f9v.9 f16v.5 f34r.3 f35v.3
+ZL	daiin qotchy qotor	2	f10r.12 f10v.5
+ZL	cthaiin	12	f1r.5 f6r.5 f6r.6 f8v.8 f10r.6 f15r.12 f18r.5 f32v.9 f35r.11 f42r.4 f44v.8 f47r.7
+ZL	ypal opal opaldaiin	1	f58v.1
+ZL	chol chol daiin	2	f56v.15 f56v.16
+ZL	cthaiin before gap	4	f6r.5 f6r.6 f15r.12 f32v.9
+ZL	qotaiin before gap	4	f2r.3 f4r.3 f32v.8 f51v.6
+ZL	ktpf after gap, opener=False	0	614 gaps []
+ZL	ktpf second, opener=False	42	466
+ZL	ktpf after gap, opener=True	2	132 gaps [('f28v', 7, 'tco'), ('f40r', 8, 'kcheo')]
+ZL	ktpf second, opener=True	8	100
+ZL	Lf ends in daiin	2	194 {('f89r1', 5): 'ararchodaiin', ('f89v1', 24): 'opaldaiin'}
+ZL	ZL+IT Q20 after qokl=True	4	5 [(('f104r', 43), True, True, [41], 42), (('f107r', 38), False, False, [36], 37), (('f111v', 26), True, True, [24], 25), (('f111v', 29), True, True, [27], 28), (('f115r', 42), True, True, [40], 41)]
+ZL	ZL+IT Q20 after qokl=False	14	249 [14, 15]
+IT	chol chol chol	2	f8v.8 f47r.7
+IT	shol kaiin shol kaiin	1	f8r.19
+IT	cthor chol chor	2	f9v.2 f15v.12
+IT	chol chor cthor	1	f16v.9
+IT	chyty	4	f9v.9 f16v.5 f34r.3 f35v.3
+IT	daiin qotchy qotor	2	f10r.12 f10v.5
+IT	cthaiin	13	f1r.5 f6r.5 f6r.6 f8v.8 f10r.6 f15r.12 f18r.5 f20v.6 f32v.9 f35r.11 f42r.4 f44v.8 f47r.7
+IT	ypal opal opaldaiin	1	f58v.1
+IT	chol chol daiin	2	f56v.15 f56v.16
+IT	cthaiin before gap	4	f6r.5 f6r.6 f15r.12 f32v.9
+IT	qotaiin before gap	4	f2r.3 f4r.3 f32v.8 f51v.6
+IT	ktpf after gap, opener=False	0	637 gaps []
+IT	ktpf second, opener=False	42	488
+IT	ktpf after gap, opener=True	2	138 gaps [('f28v', 7, 'tco'), ('f40r', 8, 'kcheo')]
+IT	ktpf second, opener=True	6	108
+IT	Lf ends in daiin	2	195 {('f89r1', 5): 'ararchodaiin', ('f89v1', 24): 'opaldaiin'}

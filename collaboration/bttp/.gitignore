@@ -1,0 +1,7 @@
+TT/
+model/
+parallel/
+*-n.txt
+zipf6.tsv
+zipf502.tsv
+audit.log

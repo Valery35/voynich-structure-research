@@ -185,6 +185,16 @@ In [F-021](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/pull/389), Voynic
 
 In [ASTRA’s exploratory test](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/swarm/pilot) we excluded exact repeats and balanced the number of candidate words of each length. On public practice pages the difference was 1.95 percentage points for ZL and 1.35 for IT. The interval for IT includes zero. [Voynich Swarm ledger](https://github.com/Ayan-Bandyopadhyay/voynich-swarm/blob/f0c158cc6cffd4cf17d127060427cac55e1a0343/ledger/ledger.jsonl#L320) · [Comparison of tests](https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/swarm/README.md)
 
+<a id="bttp"></a>
+
+### Which pairs occur on all four sides of a bifolium?
+
+[BTTP](https://x.com/BTTP1605/status/2134585783352795342) looked for the same adjacent word pair on all four sides of a folded sheet. Two of 26 complete bifolia with plants on every side met this criterion. We found `chol daiin` on f10 and f15 and `chol chol` on f42 and f47. When we paired folios within each quire while preserving the mix of Currier A and B pair types, one arrangement in fifteen produced at least two such bifolia. This checks a pattern selected after inspection.
+
+On [f56v](https://collections.library.yale.edu/catalog/2002046?child_oid=1006185) the pairs overlap in `chol chol daiin`. Line 15 has `otchol` before the triple and `chotaiin` after it. In Takahashi’s reading, line 16 starts with `sokchol` and ends with the triple. Across 110 pages, this is the only within-page repetition of any triple in both ZL and Takahashi. The count outside this page depends on the reading of [f47v.9](https://www.voynich.nu/q06/f047v_tr.txt).
+
+We then tested where repeats occur in generated books. No bifolium shared a pair across all four sides in 30 V6 runs or 12 runs of our four-word copying model. These series use the same manuscript pages. Neither tests word meanings. [Protocol, readings and counts](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/bttp)
+
 <a id="results503"></a>
 
 ### What goes between shey and chedy?

@@ -52,6 +52,11 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
    pos=h.index('<h3 id="'+anchor+'"')
    h=h[:pos]+'<div id="pavia">'+fragment+'</div>\n'+h[pos:]
   if k=='report':
+   # Keep the bifolium comparison in sync with its bilingual Markdown source.
+   block=md.split('<a id="bttp"></a>',1)[1].split('<a id="results503"></a>',1)[0]
+   slot='<section id="results503">'
+   assert h.count(slot)==1 and 'id="bttp"' not in h
+   h=h.replace(slot,'<section id="bttp">'+pandoc(block)+'</section>\n'+slot)
    results=md.split('## '+t('Результаты','Results')+'\n',1)[1].split('<a id="boundaries">')[0]
    h=h.replace('<a id="findings"></a>','').replace('<li><a href="#boundaries">',f'<li><a href="#results">{t("Результаты","Results")}</a></li>\n<li><a href="#boundaries">')
    h=h.replace('<a id="results"></a>',f'<a id="findings"></a><h2 id="results">{t("Результаты","Results")}</h2>'+pandoc(results).replace(base,''))

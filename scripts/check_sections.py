@@ -75,7 +75,7 @@ for lang,suffix in [('en',''),('ru','.ru')]:
         target=article.find(id=a["href"][1:])
         heading=target if target.name=="h2" else target.find_next("h2")
         assert heading.get_text(strip=True)==a.get_text(strip=True),a
-    for detail,topic in [('results503','order'),('water537','baths'),('swarm','order')]:
+    for detail,topic in [('results503','order'),('water537','baths'),('swarm','order'),('bttp','order')]:
         assert article.find(id=detail).find_previous('h2') is article.find(id=topic).find_next('h2'),detail
         assert source.split(f'id="{detail}"')[0].split('\n## ')[-1].splitlines()[0]==headings[2+expected.index('#'+topic)],detail
     assert not article.select_one('h2').find_next_siblings('h2')[0].find_previous_sibling('section')

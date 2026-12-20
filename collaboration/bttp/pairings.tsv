@@ -1,0 +1,29 @@
+﻿edition	group	all possible recto-verso pairings with a common bigram	actual	same Currier profile fraction >= actual
+ZL	A	{}	0	1.0
+ZL	B	{('f10', 'f15'): 'chol daiin'}	1	0.2
+ZL	C	{}	0	1.0
+ZL	D	{}	0	1.0
+ZL	E	{}	0	1.0
+ZL	F	{('f42', 'f47'): 'chol chol'}	1	0.3333333333333333
+ZL	G	{('f55', 'f54'): 's aiin'}	0	1.0
+TT	A	{}	0	1.0
+TT	B	{('f10', 'f15'): 'chol daiin'}	1	0.2
+TT	C	{}	0	1.0
+TT	D	{}	0	1.0
+TT	E	{}	0	1.0
+TT	F	{('f42', 'f47'): 'chol chol'}	1	0.3333333333333333
+TT	G	{}	0	1.0
+ZL-split	A	{}	0	1.0
+ZL-split	B	{('f10', 'f15'): 'chol daiin'}	1	0.2
+ZL-split	C	{}	0	1.0
+ZL-split	D	{}	0	1.0
+ZL-split	E	{}	0	1.0
+ZL-split	F	{('f42', 'f47'): 'chol chol'}	1	0.3333333333333333
+ZL-split	G	{('f55', 'f54'): 's aiin'}	0	1.0
+IT	A	{}	0	1.0
+IT	B	{('f10', 'f15'): 'chol daiin'}	1	0.2
+IT	C	{}	0	1.0
+IT	D	{}	0	1.0
+IT	E	{}	0	1.0
+IT	F	{('f42', 'f47'): 'chol chol'}	1	0.3333333333333333
+IT	G	{}	0	1.0
