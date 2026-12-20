@@ -64,7 +64,7 @@ He dipped his pen.
 
 The monks count seven springs in their records and six on their maps. They offer a geologist twenty litres of Christmas quadrupel to find the difference.
 
-[Read the novella in Russian](seventh-spring.ru.md) · [Belgian beer](seventh-spring.ru.md#part-1) · [Repeat measurements](seventh-spring.ru.md#part-2) · [The shortest distance](seventh-spring.ru.md#part-3)
+[Read the novella in Russian](seventh-spring.ru.md) · [Belgian beer](seventh-spring.ru.md#part-1) · [Repeat measurements](seventh-spring.ru.md#part-2) · [The shortest distance](seventh-spring.ru.md#part-3) · [Prague and the twenty-four-guilder barrel](seventh-spring.ru.md#part-4)
 
 ## Afterword
 

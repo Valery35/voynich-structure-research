@@ -173,4 +173,4 @@ python scripts/run.py 42
 
 ---
 
-**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.ru.md) — a novella in Russian.
+**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.ru.md) — a four-part novella in Russian. [Prague and the twenty-four-guilder barrel](stories/seventh-spring.ru.md#part-4).

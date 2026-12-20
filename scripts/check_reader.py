@@ -18,7 +18,7 @@ for s,root in [('.ru','ru'),('','index')]:
   if name=='literature'+s:
    assert d.select_one('a[href="seventh-spring.ru.html"]')
   if name=='seventh-spring.ru':
-   assert len(d.select('article h2'))==3 and len(d.select('article h3'))==22
+   assert len(d.select('article h2'))==4 and len(d.select('article h3'))==29
   if name==root:
    assert len(d.select('.art img'))==6 and len(d.select('.tile'))==6
    assert len(d.select('[data-kind]'))==5

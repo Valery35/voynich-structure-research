@@ -92,6 +92,8 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
 novella=P('stories/seventh-spring.ru.md').read_text()
 title=novella.splitlines()[0].removeprefix('# ')
 body=pandoc(novella).replace('href="README.ru.md"', 'href="literature.ru.html"')
+body=body.replace('href="../docs/seventh-spring.ru.', 'href="seventh-spring.ru.')
+body=body.replace('../research/ru/appendix.md#accounts','appendix.ru.html#accounts')
 page=P('docs/literature.ru.html').read_text()
 start=page.index('<h1>')
 end=page.index('</article>',start)

@@ -173,4 +173,4 @@ python scripts/run.py 42
 
 ---
 
-**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — повесть в трёх частях.
+**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — повесть в четырёх частях. [Прага и бочонок за двадцать четыре гульдена](stories/seventh-spring.ru.md#part-4).
