@@ -12,6 +12,8 @@
 
 [Part Four. Prague and the Twenty-Four-Guilder Barrel](#part-4)
 
+[Part Five. On the Difficulties of Reading Late Twentieth-Century Manuscripts](#part-5)
+
 <a id="part-1"></a>
 
 ## Part One. On the Benefits of Belgian Beer
@@ -1330,5 +1332,273 @@ I thanked her, slipped it into my pocket and promptly discovered the missing pai
 My tram came.
 
 I pretended I hadn’t heard.
+
+[Back to contents](#contents)
+
+<a id="part-5"></a>
+
+## Part Five. On the Difficulties of Reading Late Twentieth-Century Manuscripts
+
+<a id="ch-5-1"></a>
+
+### Chapter One. On the Advantages of a Living Author
+
+[Русский](seventh-spring.ru.md#ch-5-1)
+
+Zdenka rang the next day.
+
+“I have a scientific proposition for you.”
+
+“I’m listening.”
+
+“Let’s see if we can decipher your field notebook.”
+
+“What for?”
+
+“We have a rather rare opportunity. The author’s still alive.”
+
+I thanked her for the good news.
+
+***
+
+We met at the library.
+
+Zdenka had laid out a scanner, a magnifying glass, several pencils and a pair of white cotton gloves.
+
+“What are the gloves for?”
+
+“Regulations.”
+
+It was the first time in my life I’d been asked to put on gloves before handling an object I’d once used to swat mosquitoes.
+
+We subsequently found two of them between pages 37 and 38.
+
+Zdenka suggested we keep them.
+
+For dating purposes.
+
+<a id="ch-5-2"></a>
+
+### Chapter Two. On Scientific Integrity
+
+[Русский](seventh-spring.ru.md#ch-5-2)
+
+I read the first page quite fluently.
+
+It gave my surname, first name, patronymic and the number of my geological survey party.
+
+On the second page I ran into certain difficulties.
+
+“What does this say here?” asked Zdenka.
+
+“Limestone.”
+
+“Then why did you read it as ‘lime trees’ yesterday?”
+
+“Were you taking notes?”
+
+“Of course.”
+
+I didn’t like the sound of that one bit.
+
+***
+
+By lunchtime Zdenka had drawn up a table of my variant readings.
+
+At one point I’d identified, in quick succession, granite, garnets and a guarantee.
+
+We had to rule out the guarantee on geological grounds.
+
+We reserved judgement on the garnets.
+
+“Tell me, are you quite sure the manuscript makes sense in the first place?”
+
+I took offence.
+
+Briefly.
+
+<a id="ch-5-3"></a>
+
+### Chapter Three. On an Unidentified System of Weights and Measures
+
+[Русский](seventh-spring.ru.md#ch-5-3)
+
+One entry in particular caught Zdenka’s eye. It was dated 17 July.
+
+> Dip az. 235°. Angle 42°.
+
+> Thickn. 1.7 m.
+
+> To base camp 0.5.
+
+“Half a kilometre?”
+
+“Unlikely. It’s a good eighteen kilometres from there to camp.”
+
+“Half an hour?”
+
+“Over that terrain? With a pack?”
+
+I gave it some thought.
+
+Then I turned the page.
+
+> To base camp 0.25.
+
+One page further on I found the following entry.
+
+> That’s the lot. On foot from here.
+
+I remembered.
+
+“Zdenka, I think we might leave that variable out of the statistical analysis for the time being.”
+
+<a id="ch-5-4"></a>
+
+### Chapter Four. On Two Distinct Hands
+
+[Русский](seventh-spring.ru.md#ch-5-4)
+
+On the third day Zdenka announced that she’d identified a third hand.
+
+“Impossible. I distinctly remember writing the entire thing myself.”
+
+“Even this bit?”
+
+I looked.
+
+There was a note in the margin in a neat feminine hand.
+
+> Valera, if you put wet samples in my pack one more time, I’ll drown you.
+
+My memory began to improve by leaps and bounds.
+
+***
+
+“Is this the woman from the right bank?”
+
+“Possibly.”
+
+“Geologist?”
+
+“Geophysicist.”
+
+“Beautiful?”
+
+“Very.”
+
+“Do you think she meant it?”
+
+“Zdenka, have you ever carried twenty kilos of wet limestone on your back?”
+
+She considered this.
+
+And entered a third author in the table.
+
+<a id="ch-5-5"></a>
+
+### Chapter Five. On Spatial Analysis
+
+[Русский](seventh-spring.ru.md#ch-5-5)
+
+I loaded the old topographic maps onto my globe and set about retracing my steps.
+
+It’s an extraordinary thing. Forty years had gone by. Roads and villages had vanished, the forest had been cut down and in places the river had changed course.
+
+Yet there, perfectly visible on the satellite image, was the very rock I’d once tripped over and bloodied my nose on.
+
+I put a pin in it.
+
+***
+
+Zdenka noticed that seven of my traverses ended at precisely the same spot.
+
+“A promising mineral prospect?”
+
+“No.”
+
+“An outcrop of bedrock?”
+
+“No.”
+
+“What was there, then?”
+
+“The geophysicists’ tent.”
+
+Without a word Zdenka reclassified the site.
+
+“A promising prospect.”
+
+<a id="ch-5-6"></a>
+
+### Chapter Six. On the Origins of Writing
+
+[Русский](seventh-spring.ru.md#ch-5-6)
+
+Inside the cover we found a column of mysterious symbols.
+
+Little circles, crosses, triangles, short vertical strokes. Some had been crossed out twice.
+
+Zdenka took the discovery very seriously indeed.
+
+We spent two evenings on it.
+
+On the third, Jiří came over.
+
+***
+
+“Let’s have a look.”
+
+He turned the notebook this way and that, then held it upside down.
+
+“Tell me,” he asked quite out of the blue, “who played préférence on your expedition?”
+
+The son of a bitch.
+
+And I’d already established a statistically significant correlation between the frequency of triangles and the occurrence of sedimentary rocks.
+
+<a id="ch-5-7"></a>
+
+### Chapter Seven. On a Test Reading
+
+[Русский](seventh-spring.ru.md#ch-5-7)
+
+A week later Zdenka took stock.
+
+Sixty-three per cent of the text had been read with confidence. A tentative reading had been obtained for a further twenty-one per cent. The remainder called for further research.
+
+With the active cooperation of the author.
+
+I found the results somewhat depressing.
+
+Zdenka, on the other hand, was enormously encouraged.
+
+“Do you see now what we’re up against with the Voynich manuscript?”
+
+“I’m beginning to get an inkling.”
+
+***
+
+Just as I was leaving she handed me the notebook, open at the last page.
+
+“Can you read this bit?”
+
+I read it.
+
+Then I read it again.
+
+And burst out laughing.
+
+“Well? What does it say?”
+
+“‘Make a fair copy the minute you get back to camp. Give it a week and you won’t be able to read a bloody word of it yourself.’”
+
+Zdenka looked at the date.
+
+“You’re a very thorough man.”
+
+“How do you mean?”
+
+“Forty years to test one hypothesis.”
 
 [Back to contents](#contents) · [Historical note on the payment and the barrel](../research/en/appendix.md#accounts)

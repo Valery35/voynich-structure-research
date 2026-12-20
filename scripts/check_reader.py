@@ -25,9 +25,10 @@ for s,root in [('.ru','ru'),('','index')]:
   if name=='literature'+s:
    assert d.select_one(f'a[href="{book}.html"]')
   if name==book:
-   assert len(d.select('article h2'))==4 and len(d.select('article h3'))==29
+   assert len(d.select('article h2'))==5 and len(d.select('article h3'))==36
    ids=[a['id'] for a in d.select('article h2 a[id], article h3 a[id]')]
-   assert len(set(ids))==len(ids)==33, f
+   assert len(set(ids))==len(ids)==41, f
+   assert ids[-8:]==['part-5']+[f'ch-5-{i}' for i in range(1,8)], f
    other='seventh-spring'+('' if s else '.ru')+'.html'
    assert d.select_one('.langs a:not([aria-current])')['href']==other
    assert d.select_one('link[rel=alternate]')['href']==other
