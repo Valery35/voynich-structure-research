@@ -21,7 +21,7 @@ def head(k):
  nav=''.join(link(item,label,'active' if k==item else '') for item,label in paths)
  return f'''<div class="mast"><div class="wrap">{link("home",'<img src="mark.svg" alt="" width="37" height="37">ASTRA',"wordmark")}
  <div class="mnav" id="menu">{nav}{link("home#lab",t("Лаборатория","Lab"),"mobile")}{link("literature",t("Апокрифы","Apocrypha"),"mobile")}</div>
- <div class="langs"><a href="{root if k=='home' else k+'.ru.html'}" lang="ru" {'aria-current="page"' if ru else ''}>RU</a><i></i><a href="{'index.html' if k=='home' else k+'.html'}" lang="en" {'' if ru else 'aria-current="page"'}>EN</a></div>
+ <div class="langs"><a href="{'ru.html' if k=='home' else k+'.ru.html'}" lang="ru" {'aria-current="page"' if ru else ''}>RU</a><i></i><a href="{'index.html' if k=='home' else k+'.html'}" lang="en" {'' if ru else 'aria-current="page"'}>EN</a></div>
  <a class="source" href="{repo}">GitHub {icon("M5 19 19 5M6 5h13v13")}</a>
  <button class="mobile burger" aria-controls="menu" aria-expanded="false" aria-label="{t('Меню','Menu')}">{icon('M2 5h20M2 12h20M2 19h20')}</button></div></div>'''
 def foot():

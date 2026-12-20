@@ -15,6 +15,12 @@ for s,root in [('.ru','ru'),('','index')]:
   f=D/(name+'.html')
   d=page(f)
   assert len(d.select('.mast'))==1 and len(d.select('[src="reader.js"]'))==1, f
+  langs=d.select('.mast .langs a')
+  assert [a.get('lang') for a in langs]==['ru','en'], f
+  assert [a['href'] for a in langs if a.get('aria-current')=='page']==[f.name], f
+  for a in langs:
+   target=D/a['href']
+   assert page(target).html['lang']==a['lang'], (f,target,a['lang'])
   if name=='literature'+s:
    assert d.select_one('a[href="seventh-spring.ru.html"]')
   if name=='seventh-spring.ru':
