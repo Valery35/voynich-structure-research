@@ -1,0 +1,4 @@
+.mast { position: sticky; top: 0; background: var(--linen, #faf8f3); }
+article :is(h2,h3,a)[id] { scroll-margin-top: 104px; }
+article :is(h2,h3) a[id] { height: 0; }
+@media print { .mast { display: none; } }

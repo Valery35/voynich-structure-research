@@ -10,7 +10,8 @@ def page(p):return BeautifulSoup(p.read_text(),'html.parser')
 n=0
 for s,root in [('.ru','ru'),('','index')]:
  names=[root]+[x+s for x in 'history report logic archive cards lexicon appendix overview share pavia literature evidence entries baths'.split()]
- if s: names.append('seventh-spring.ru')
+ book='seventh-spring'+s
+ names.append(book)
  for name in names:
   f=D/(name+'.html')
   d=page(f)
@@ -22,9 +23,15 @@ for s,root in [('.ru','ru'),('','index')]:
    target=D/a['href']
    assert page(target).html['lang']==a['lang'], (f,target,a['lang'])
   if name=='literature'+s:
-   assert d.select_one('a[href="seventh-spring.ru.html"]')
-  if name=='seventh-spring.ru':
+   assert d.select_one(f'a[href="{book}.html"]')
+  if name==book:
    assert len(d.select('article h2'))==4 and len(d.select('article h3'))==29
+   ids=[a['id'] for a in d.select('article h2 a[id], article h3 a[id]')]
+   assert len(set(ids))==len(ids)==33, f
+   other='seventh-spring'+('' if s else '.ru')+'.html'
+   assert d.select_one('.langs a:not([aria-current])')['href']==other
+   assert d.select_one('link[rel=alternate]')['href']==other
+   assert ids==[a['id'] for a in page(D/other).select('article h2 a[id], article h3 a[id]')]
   if name==root:
    assert len(d.select('.art img'))==6 and len(d.select('.tile'))==6
    assert len(d.select('[data-kind]'))==5
@@ -36,7 +43,7 @@ for s,root in [('.ru','ru'),('','index')]:
    if u.scheme or u.netloc:continue
    p=f.parent/unquote(u.path) if u.path else f
    assert p.exists(),(name,p)
-   if u.fragment and (name in [root,'history'+s,'seventh-spring.ru'] or p.name=='seventh-spring.ru.html' or a.find_parent(class_='mast')):
+   if u.fragment and (name in [root,'history'+s,book] or p.name==book+'.html' or a.find_parent(class_='mast')):
     assert page(p).find(id=unquote(u.fragment)),(name,u)
    n+=1
 print(n,'local references checked')

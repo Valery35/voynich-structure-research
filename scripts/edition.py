@@ -67,7 +67,7 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
    h=re.sub(r'<p id="lex520".*?</p>','<a id="lex520"></a>',h,flags=re.S)
   if k=='literature':
    body=pandoc('\n'.join(md.splitlines()[3:])).replace(base,'')
-   body=body.replace('seventh-spring.ru.md','seventh-spring.ru.html')
+   body=body.replace(f'seventh-spring{s}.md',f'seventh-spring{s}.html')
    for path,to in [('startup','startup'),('contract','matteo'),('first-reading','story'),('play','play')]:body=body.replace(path+s+'.md',to+s+'.html')
    for path,to in [('logic','logic'),('astra-1','report')]:body=body.replace('../research/'+lang+'/'+path+'.md',to+s+'.html')
    h=h[:h.index('</h1>')+5]+body+h[h.index('</article>'):]
@@ -88,19 +88,25 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
  for k in ('pavia','467','500','503','appendix','archive','cards','overview','share'):
   write(k,P('docs/'+k+s+'.html').read_text())
 
-# The novella has one Russian edition shared by both literature indexes.
-novella=P('stories/seventh-spring.ru.md').read_text()
-title=novella.splitlines()[0].removeprefix('# ')
-body=pandoc(novella).replace('href="README.ru.md"', 'href="literature.ru.html"')
-body=body.replace('href="../docs/seventh-spring.ru.', 'href="seventh-spring.ru.')
-body=body.replace('../research/ru/appendix.md#accounts','appendix.ru.html#accounts')
-page=P('docs/literature.ru.html').read_text()
-start=page.index('<h1>')
-end=page.index('</article>',start)
-page=page[:start]+body+page[end:]
-page=page.replace('Апокрифы · ASTRA',title+' · ASTRA')
-page=page.replace('<link rel="alternate" hreflang="en" href="literature.html">','')
-P('docs/seventh-spring.ru.html').write_text(page)
+ # Reuse the literary layout and keep the two editions linked chapter by chapter.
+ book='seventh-spring'+s
+ other='seventh-spring'+t('','.ru')
+ novella=P(f'stories/{book}.md').read_text()
+ title=novella.splitlines()[0].removeprefix('# ')
+ body=pandoc(novella).replace(f'href="README{s}.md"',f'href="literature{s}.html"')
+ body=body.replace('href="../docs/seventh-spring','href="seventh-spring')
+ body=body.replace(f'../research/{lang}/appendix.md#accounts',f'appendix{s}.html#accounts')
+ body=body.replace(other+'.md',other+'.html')
+ # GitHub needs inline links. On the site a single sticky switch follows the reader.
+ body=re.sub(r'<p><a href="seventh-spring(?:\.ru)?\.html#ch-\d+-\d+">[^<]+</a></p>', '', body)
+ body=re.sub(r'<p><a id="(ch-\d+-\d+|part-\d+)"></a></p>\s*(<h[23] [^>]+>)',r'\2<a id="\1"></a>',body)
+ page=read('literature')
+ page=page[:page.index('<h1>')]+body+page[page.index('</article>'):]
+ page=page.replace(t('Апокрифы','Apocrypha')+' · ASTRA',title+' · ASTRA')
+ page=page.replace('href="literature'+t('','.ru')+'.html">','href="'+other+'.html">',1)
+ page=page.replace('</head>','<link rel="stylesheet" href="seventh-spring.css"></head>')
+ page=page.replace('</body>','<script defer src="seventh-spring.js"></script></body>')
+ write('seventh-spring',page)
 
 # Render the reader navigation and bilingual home and history after legacy content.
 subprocess.run(['python3','scripts/reader.py'],check=True)

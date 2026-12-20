@@ -111,7 +111,7 @@ for lang,s,root in [('ru','.ru','ru.html'),('en','','index.html')]:
  landing(BeautifulSoup((D/root).read_text(),'html.parser'))
  history()
  pages=('report','overview','logic','appendix','pavia','archive','cards','lexicon','literature','share','entries','baths','evidence')
- for k in pages+(('seventh-spring',) if ru else ()):
+ for k in pages+('seventh-spring',):
   p=D/url(k)
   page=p.read_text()
   if '<div class="mast">' in page:continue
@@ -121,10 +121,7 @@ for lang,s,root in [('ru','.ru','ru.html'),('en','','index.html')]:
     page=re.sub('<header><p>.*?</p>',head(k)+'<header>',page,1)
    else:page=re.sub('<nav>.*?</nav>',head(k),page,1)
   else:
-   mast=head(k)
-   if k=='seventh-spring':
-    mast=mast.replace('href="seventh-spring.html"', 'href="literature.html"')
-   page=re.sub('<header>.*?</header>',mast,page,1,flags=re.S)
+   page=re.sub('<header>.*?</header>',head(k),page,1,flags=re.S)
    page=page.replace('</head>','<link rel="stylesheet" href="reader.css"></head>')
   js='<script defer src="reader.js"></script>'
   page=page.replace('</body>',js+'</body>') if '</body>' in page else page+js
