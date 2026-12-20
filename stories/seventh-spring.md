@@ -1,5 +1,13 @@
 # Apocrypha of the Seventh Spring
 
+*A novella in seven parts, based on a series of observations, some of which subsequently had to be excluded from the analysis.*
+
+Second edition, revised by the author
+
+> Any resemblance to real people is purely coincidental.
+>
+> I still correspond with some of them.
+
 [All stories](README.md) · [Русский](seventh-spring.ru.md) · Fiction · [PDF](../docs/seventh-spring.pdf) · [EPUB](../docs/seventh-spring.epub)
 
 <a id="contents"></a>
@@ -52,6 +60,10 @@ Twenty litres. Belgian Lambert 72. We’d have to look into the limestone when I
 
 We settled on a date.
 
+I got my old canvas field bag down from the top cupboard. It was rather heavy for an empty bag.
+
+Mind you, I hadn’t got any lighter with the years either.
+
 ***
 
 And to think how I’d looked forward to taking the finest Belgian beer in the world to Prague! I had friends there with whom a little comparative research was long overdue.
@@ -92,6 +104,8 @@ I arrived at the monastery in time for lunch.
 
 Quite by accident.
 
+The monastery smelt of wet stone, apples and spent brewer’s grain. The last of these was a great help in finding my way about.
+
 Brother Matthias turned out to be a cheerful red-bearded fellow of about fifty, just the sort of chap I’d have been delighted to have a beer with.
 
 Which I promptly did.
@@ -103,6 +117,14 @@ Over lunch I learnt that he held a doctorate in geology from the University of L
 “I specialise in palaeontology. Had we found a dinosaur in the cellar, I shouldn’t have troubled you.”
 
 Fair enough.
+
+“Have you ever had a go at it yourself, though?”
+
+“I’ve written two reports on it.”
+
+“Well?”
+
+“I got a different spring each time.”
 
 ***
 
@@ -264,9 +286,25 @@ I got up.
 
 ***
 
-Whoever had compiled the master table had very neatly filled a gap in the records for the seventh spring with Volume Seven of *The Waters of Bohemia*.
+The box was marked “Waters. VII”. The catalogue said “The Waters of Bohemia. Volume VII”. The master table said “Spring No. 7”.
+
+“Matthias, who compiled the table?”
+
+“A student. We gave him the boxes.”
+
+“And the catalogue?”
+
+Matthias lifted the empty box.
+
+“Ah. Here’s the catalogue.”
 
 At the foot of one of the later analyses I found Jiří’s signature.
+
+“And who checked the student’s work?”
+
+Brother Matthias turned the sheet over and showed me another signature.
+
+His own.
 
 By supper we knew everything there was to know about the mineral waters of Bohemia and still hadn’t the foggiest idea where the water in our cellar came from.
 
@@ -464,6 +502,18 @@ Silence at the other end.
 
 “I rather think we were in a hurry to get to lunch. They were serving duck.”
 
+“What time do you generally measure the flow?”
+
+“Eight in the morning.”
+
+“What if the water starts running at nine?”
+
+“The next reading’s at eight the following morning.”
+
+“What if it’s all over by twenty-three minutes past nine?”
+
+“Look, you’re about to ruin a perfectly good set of figures going back a hundred and seventy years.”
+
 <a id="ch-2-2"></a>
 
 ### Chapter Two. On Certain Properties of Belgian Water
@@ -503,6 +553,8 @@ I rang Jiří.
 By now Matthias had caught up on his sleep and sent another letter.
 
 > Found Joseph’s notebooks. One detail may interest you. He also recorded the days when no water came through.
+
+> P.S. Apparently there’s no need to sit up all night, either. I found his instructions for the night watch. “Put the plug in the bath. Go to bed.”
 
 For that alone I’d have given him a doctorate.
 
@@ -602,11 +654,13 @@ On one occasion, under “Bucketfuls”, I found the entry “Florentin”.
 
 Joseph subsequently used that bucket to calibrate the stone bath. After each discharge all he had to do was take a reading and pull the plug.
 
-I fed the figures into RPlanetX. Out came two hideous curves between which, with a little application, I could have established any relationship I fancied.
+I fed the figures into a program of my own. It immediately detected several patterns.
 
-Then I started adding up.
+I then detected two bugs in the program.
 
-I picked a month when the pipe from the sixth spring had been shut off. A hundred millimetres of rain. Eighteen thousand litres of water in the cellar.
+While I was fixing them, the back of an envelope came to hand.
+
+I took a month when the pipe from the sixth spring had been shut off for repairs. A hundred millimetres of rain. Eighteen thousand litres of water in the cellar.
 
 I divided litres by millimetres and got a hundred and eighty square metres.
 
@@ -621,6 +675,16 @@ I traced the library roof on the plan. Two hundred square metres in horizontal p
 Assuming, of course, I’d picked the right roof.
 
 I zoomed in on the photograph of the loft. A copper tank stood beneath the two downpipes.
+
+“Matthias, how much does that tank hold?”
+
+“Six hundred litres or so.”
+
+“Thank God.”
+
+“Why?”
+
+“I was beginning to worry about the people in the reading room.”
 
 “Did you happen to notice a goose up there?”
 
@@ -755,6 +819,8 @@ It was written on a sheet torn out of a child’s handwriting book, the kind wit
 
 > Monsieur, please put the path back. Louise.
 
+The paper smelt of apples. A grease stain was spreading across the top left-hand corner. There was a crumb stuck to the underside.
+
 Underneath, in a different hand, was a note to the effect that Louise had been referred to me by Brother Matthias.
 
 “What’s this got to do with me?”
@@ -785,6 +851,18 @@ Louise gave me a doubtful look.
 
 And she put her arm through the bars.
 
+“Who used to meet you here?”
+
+“Joseph. He’d be on his way to see how much water had come through.”
+
+“Every day?”
+
+“No. I don’t go to school on Sundays.”
+
+“What if it hadn’t rained?”
+
+“He’d go and see then too.”
+
 <a id="ch-3-2"></a>
 
 ### Chapter Two. On the Merits of Satellite Navigation
@@ -796,6 +874,14 @@ On the far side of the railings, some two hundred metres away, stood the school.
 For the third time the pupil struck precisely the same wrong note.
 
 I got out my phone. To get from Louise’s house to school on foot it suggested a walk of two kilometres seven hundred metres. Across a bridge, along the embankment, across another bridge and back along our bank.
+
+“What about the monastery gates?”
+
+“They open at nine.”
+
+“And school?”
+
+“Exactly.”
 
 “Which way did you use to go?”
 
@@ -812,6 +898,12 @@ They’d planted lilacs the entire length of the new railings. Young ones, a twi
 “Depends what they’re baking.”
 
 ***
+
+It was a quarter past nine by now.
+
+“Won’t you be in trouble?”
+
+“I’m with you on the headmaster’s orders.”
 
 We walked round the wall and into the yard through the monastery gates. The kitchen had a low little window opening straight onto the path. Generations of small bottoms had polished the sill to a high gloss.
 
@@ -1085,6 +1177,8 @@ I arrived early enough to get through half a duck.
 
 The other half of the duck, by prior arrangement on my part, had been brought out with the first.
 
+A tram rattled past outside. The salt cellar travelled a good couple of centimetres across the table in the direction of Charles Bridge.
+
 “Where’s the barrel?” asked Zdenka, sitting down opposite me.
 
 “In the car.”
@@ -1122,6 +1216,10 @@ Zdenka pointed out of the window. A taxi stood where I’d left the car.
 [Русский](seventh-spring.ru.md#ch-4-3)
 
 While I was finding out where Prague sends its illegally parked cars, Jiří joined us for the duck.
+
+Another tram went past. Without looking, Jiří caught the salt cellar just as it reached the edge of the table. The head on his beer subsided a little.
+
+He watched the tram go by with some disapproval.
 
 On learning that we were looking into the financial affairs of the late emperor, he immediately called for a pencil.
 
@@ -1191,6 +1289,14 @@ I reached into my bag for a screwdriver.
 
 “We’ll open it afterwards.”
 
+“Matthias asked me to confiscate your screwdriver until you’d made the inventory.”
+
+“Have you two known each other long?”
+
+“We were at Louvain together.”
+
+I was beginning to appreciate the scale of the operation.
+
 “How am I supposed to draw up an inventory, then?”
 
 “Last night you maintained that you could remember perfectly well every book you’d packed in that barrel with your own hands.”
@@ -1259,6 +1365,10 @@ I’d been referring to the cat.
 
 The barrel contained eleven printed books, five pairs of socks, one pair of my underpants and a small manuscript bound in oilcloth.
 
+Jiří subsequently calculated that I’d have needed a barrel with a capacity of at least thirty-two litres to transport the lot.
+
+I suggested he do his sums again, allowing for the fact that I’d been sitting on the lid.
+
 Zdenka put on her glasses.
 
 “Plants,” she said, turning the pages. “Stars of some sort. A woman in the water. Tables. The text appears to be in two distinct hands.”
@@ -1278,6 +1388,8 @@ I took the manuscript.
 It was my field notebook from the summer of 1986. I’d given it up for lost a good thirty years ago.
 
 It had slipped behind the lining of an old canvas bag I’d used to plug a fairly substantial gap between the books.
+
+I’d noticed how heavy the bag was before I left home. It was a relief to discover it wasn’t me after all.
 
 The stars marked sampling sites. I’d drawn the woman in the water one evening in camp. In those days I was rather good at drawing one particular woman.
 
@@ -1299,7 +1411,9 @@ By evening Jiří and I had reconstructed almost the entire route of the expedit
 
 According to my notes, at one point I’d waded across a fairly wide river twice for no discernible geological reason.
 
-I remembered why.
+I remembered perfectly well who I’d gone to see.
+
+Why I’d come back I couldn’t for the life of me remember.
 
 Then Zdenka asked to see my receipt from the car pound.
 
@@ -1363,6 +1477,8 @@ Zdenka rang the next day.
 
 I thanked her for the good news.
 
+The notebook still smelt of woodsmoke, damp canvas and something else. A pine needle had stuck fast to the oilcloth cover.
+
 ***
 
 We met at the library.
@@ -1404,6 +1520,22 @@ On the second page I ran into certain difficulties.
 “Of course.”
 
 I didn’t like the sound of that one bit.
+
+Zdenka suggested we bring in artificial intelligence.
+
+Artificial intelligence identified the language of the manuscript as Bulgarian.
+
+I took offence on behalf of the Bulgarians.
+
+To improve its accuracy the program requested a sample of the author’s handwriting.
+
+I borrowed Zdenka’s pencil and wrote “Limestone” in large, careful letters on a clean sheet of paper.
+
+Zdenka fed it into the scanner.
+
+> Lime trees.
+
+For the first time I felt a certain kinship with artificial intelligence.
 
 ***
 
@@ -1561,6 +1693,18 @@ The son of a bitch.
 
 And I’d already established a statistically significant correlation between the frequency of triangles and the occurrence of sedimentary rocks.
 
+***
+
+That evening a batch of scans of Joseph’s notebooks arrived from Belgium. Matthias was going to publish the paper together with the observations and wanted me to check my table against the original.
+
+> No particular hurry. We’ve waited seven years already.
+
+I opened the first notebook. In the corner of the page was a neat little grid of figures.
+
+“Battleships,” said Jiří without getting out of his chair.
+
+I closed the lid of my laptop.
+
 <a id="ch-5-7"></a>
 
 ### Chapter Seven. On a Test Reading
@@ -1569,9 +1713,15 @@ And I’d already established a statistically significant correlation between th
 
 A week later Zdenka took stock.
 
-Sixty-three per cent of the text had been read with confidence. A tentative reading had been obtained for a further twenty-one per cent. The remainder called for further research.
+Sixty-three per cent of the text had been read with confidence. A tentative reading had been obtained for a further twenty-one per cent.
 
-With the active cooperation of the author.
+“And the other sixteen?”
+
+“On nine per cent you and I disagree.”
+
+“And on seven?”
+
+“That’s between you and yesterday’s you.”
 
 I found the results somewhat depressing.
 
@@ -1631,6 +1781,14 @@ Zdenka took off her glasses.
 
 “Zdenka, I’ve spent forty years on it.”
 
+“When did you last speak to her?”
+
+I opened our correspondence.
+
+For the past twelve years Lena and I had conscientiously wished each other a Happy New Year.
+
+The Christmas tree I’d sent her last year was the very one she’d sent me the year before.
+
 ***
 
 I went out onto the landing.
@@ -1647,6 +1805,10 @@ I went out onto the landing.
 
 “No, I haven’t got your field notebook. Look behind the lining. I told you at the time.”
 
+“You’ve still got the bag, then? The one with the condensed milk?”
+
+I remembered what else the notebook smelt of.
+
 I went back into the reading room and asked Zdenka for a pencil.
 
 This time I was going to take notes.
@@ -1657,7 +1819,9 @@ This time I was going to take notes.
 
 [Русский](seventh-spring.ru.md#ch-6-2)
 
-I sent Lena a photograph of the two facing pages.
+I sent Lena a photograph of the two facing pages and the map I’d drawn of my route. I put a cross on the bank where, by my reckoning, she’d been standing.
+
+> Right bank. Is this where you were?
 
 A minute later I had her reply.
 
@@ -1669,13 +1833,21 @@ I wrote back explaining that by convention one faces downstream when identifying
 
 ***
 
-Jiří and I found the spot heights along the water’s edge on the old map.
+I showed Jiří which way I had the river running.
 
-For a while I pinned my hopes on a misprint. Then Jiří discovered a tributary which, on my interpretation, went bounding up a hillside.
+“Tell me, were you already a geologist in 1986?”
+
+“Yes.”
+
+“Did the river know?”
+
+We found two spot heights along the water’s edge on the old map. For a while I pinned my hopes on a misprint. Then Jiří discovered a tributary which, on my interpretation, went bounding up a hillside.
+
+I reversed the arrow. Without moving an inch, the cross had gone over to the left bank.
 
 I had to ring her.
 
-“Lena, it says ‘Right bank’. In my own handwriting.”
+“Lena, what did I find on the right bank, then? It says ‘Right bank’. In my own handwriting.”
 
 “And underneath?”
 
@@ -1799,6 +1971,14 @@ I was rather flattered.
 
 My arrival produced a nice decisive step on the magnetograph trace. My departure produced an identical step in the opposite direction.
 
+“Didn’t you throw those seven stretches of the trace out?”
+
+“I did.”
+
+“How come you’ve still got them, then?”
+
+“Out of the report, Valera.”
+
 On 17 July there was no second step.
 
 I decided I’d had enough science for one day and shut the notebook.
@@ -1835,6 +2015,12 @@ Zdenka tactfully withdrew. Taking the notebook with her.
 
 I sat down on the windowsill. Down below, Zdenka went past on the stairs. In her coat.
 
+Lena and I had made plans to meet several times.
+
+When we were young we were always short of money. Then we were short of time.
+
+Then for some reason we got it into our heads that we had all the time in the world.
+
 “Where are you now?” I asked.
 
 “Dresden. Why?”
@@ -1842,6 +2028,12 @@ I sat down on the windowsill. Down below, Zdenka went past on the stairs. In her
 I looked up the trains. Forty minutes till the evening express.
 
 “Lena, I’m in Prague. If you fancy it…”
+
+“Valera, how long shall we wait?”
+
+For some reason I thought of the old man with the secateurs.
+
+“I think we’ve waited long enough.”
 
 The whistle nearly took my ear off.
 
@@ -1879,6 +2071,12 @@ The waiter confiscated my timetable and brought me a knuckle of pork and a large
 
 “I’ve been instructed to meet her off the train.”
 
+While I ate, Lena made the return journey. Between us, to meet in Dresden we’d covered three times the distance from Prague to Dresden.
+
+I turned my beer mat over and tried drawing it in arrows.
+
+I’d have liked to know what Louise would have made of it.
+
 <a id="ch-7-2"></a>
 
 ### Chapter Two. On the Return of Property
@@ -1911,6 +2109,10 @@ I unfolded the newspaper.
 
 “No, Valera. I’ve been tenderising steaks with it for forty years.”
 
+“Why bring it on the train, though?”
+
+“It was the only respectable excuse I had for coming to see you in Prague.”
+
 There was a bay leaf stuck to the head.
 
 <a id="ch-7-3"></a>
@@ -1919,27 +2121,51 @@ There was a bay leaf stuck to the head.
 
 [Русский](seventh-spring.ru.md#ch-7-3)
 
-Matthias rang in the morning.
+“Lena, you’ve spent your whole life working with time series, haven’t you?”
 
-“Brother Joseph has a favour to ask of you.”
+“Yes.”
 
-I looked at my watch. It was about four hours since Lena and I had finished our beer.
+“Have a look at this table for me.”
 
-“When exactly did he ask you?”
+“Valera, we haven’t seen each other for forty years.”
 
-“He left me a note. I’m ashamed to say I’ve only just got to the end of his paper.”
+“Well?”
+
+“Do you think you could hold out till breakfast?”
 
 ***
 
-The last page was folded double. Inside was an envelope addressed to me at my old institute.
+Over breakfast Lena laid a photograph of Joseph’s page for August beside my table.
+
+“You’ve got a zero for the twenty-sixth. What’s he got?”
+
+A black stripe ran down the gutter of the notebook. I enlarged the photograph. The stripe got wider.
+
+“We’ll have to see the notebook itself,” said Lena.
+
+“I’ll get Matthias to take another picture.”
+
+“Valera, I’m inviting you to come to Belgium with me.”
+
+“Oh.”
+
+I rang Matthias.
+
+“Just the man. It’s high time I did something Brother Joseph asked me to do.”
+
+“What was that?”
+
+“He asked me to send you the paper as soon as he had a year’s observations. I took the envelope out of the file yesterday. Have a look.”
+
+A note pinned to an envelope appeared on my screen.
 
 > Please forward the paper to this gentleman. He wanted to know whether I’d learnt to use a rain gauge.
 
-“He means me?”
+“Why didn’t you send it, then?”
 
-“Yes. Why?”
+“I did. Six years ago.”
 
-“Oh, nothing.”
+Matthias turned the envelope over. My old office address. Stamped in purple across my surname, “Gone away”.
 
 In my wallet I found a sheet of paper folded in four. Since I’d written “Dear Colleague” on it, it had worn through at the folds.
 
@@ -1957,11 +2183,9 @@ Lena raised her eyebrows.
 
 [Русский](seventh-spring.ru.md#ch-7-4)
 
-The first thing Lena did was reject my summary table.
+Matthias met us at the gate. By the time I’d got the luggage out, he and Lena had the notebook open on the bonnet of the car. Matthias pressed the binding flat with his thumb.
 
-We hadn’t even got our luggage inside the monastery. Matthias had spread the papers out on the bonnet of the car.
-
-“You’ve got a zero for 26 August. He’s left it blank.”
+“There,” said Lena. “You’ve got a zero for 26 August. He’s left it blank.”
 
 “Lena, he was in Liège that day. Having an eye operation.”
 
@@ -1977,13 +2201,13 @@ It turned out that in the course of seven years I’d been to the eye specialist
 
 I corrected the table and did the sums again.
 
-The result was virtually identical.
+In the morning Lena asked how much difference it had made.
 
-“Much difference?” she asked.
+“In the third decimal place.”
 
-“Lena, you know perfectly well that’s beside the point.”
+“Then why were you up till two in the morning doing the sums?”
 
-“I know. I wanted to hear you say it.”
+“Half past two.”
 
 <a id="ch-7-5"></a>
 
@@ -2009,7 +2233,7 @@ Against mine, a one.
 
 “Did I do him any good, I wonder?”
 
-“Turn over.”
+“Turn over,” said Matthias.
 
 On the back Joseph had summarised the correspondence.
 
@@ -2088,6 +2312,18 @@ I confiscated the tap.
 Zdenka entered the book in the accessions register. Jiří entered the barrel.
 
 By eleven we’d established that with a little judicious rearrangement you could get two frying pans full of sausages on the round oak barrel head with my name on it.
+
+“How are you getting on with Voynich?” I asked Zdenka.
+
+“Still at it.”
+
+“Any progress?”
+
+“Yes. I’ve stopped correcting the scribe’s mistakes.”
+
+“Why?”
+
+“First I have to make sure they’re his.”
 
 Then Lena and I walked the abbot back to his hotel.
 

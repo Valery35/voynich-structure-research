@@ -62,6 +62,8 @@ He dipped his pen.
 
 ## Apocrypha of the Seventh Spring
 
+*Second edition, revised by the author*
+
 The monks count seven springs in their records and six on their maps. They offer a geologist twenty litres of Christmas quadrupel to find the difference.
 
 [Read the novella](seventh-spring.md) · [Belgian beer](seventh-spring.md#part-1) · [Repeat measurements](seventh-spring.md#part-2) · [The shortest distance](seventh-spring.md#part-3) · [Prague and the twenty-four-guilder barrel](seventh-spring.md#part-4) · [The 1986 field notebook](seventh-spring.md#part-5) · [The right bank](seventh-spring.md#part-6) · [The seventh spring](seventh-spring.md#part-7)

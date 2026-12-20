@@ -27,6 +27,9 @@ for s,root in [('.ru','ru'),('','index')]:
   if name==book:
    assert len(d.select('article h2'))==7 and len(d.select('article h3'))==50
    ids=[a['id'] for a in d.select('article h2 a[id], article h3 a[id]')]
+   edition='Вторая авторская редакция' if s else 'Second edition, revised by the author'
+   assert edition in d.select_one('article').get_text(), f
+   assert edition in page(D/('literature'+s+'.html')).get_text(), f
    expected=[]
    for part in range(1,8):
     expected.append(f'part-{part}')
