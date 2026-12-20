@@ -165,3 +165,13 @@ img.entries{object-position:50% 20%}
  .mast .wordmark{font-size:22px;letter-spacing:.07em}
  .mast .wrap{gap:6px}
 }
+
+/* Bilingual link to the bifolium study, above the manuscript gallery. */
+.reader .joint{background:#10493f;color:#fffaf0;margin:0;padding:0}
+.reader .joint a.wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 0;color:inherit;text-decoration:none}
+.joint strong,.joint small{display:block;font:600 clamp(18px,1.7vw,24px)/1.24 Plex,system-ui}
+.joint small{font-size:15px;font-weight:400;margin-top:5px;color:#dcf0e9}
+.joint b{display:flex;align-items:center;gap:12px;color:#ffe1a3;font:600 16px Plex,system-ui}
+.joint a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.joint a:focus-visible{outline:2px solid #ffe1a3;outline-offset:2px}
+@media(max-width:650px){.reader .joint a.wrap{gap:7px;padding:14px 0}.joint strong{text-wrap:balance}.joint small{font-size:14px}.joint b{font-size:0;gap:0}.joint svg{width:24px}}

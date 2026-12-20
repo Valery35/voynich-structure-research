@@ -49,7 +49,11 @@ def landing(old):
   src=f'folios/{n}.jpg'
   deck+=f'<img class="leaf {id}" src="{src}" alt="{cap}" data-f="{f}" data-url="{url("overview#"+id)}" {"hidden" if i else "fetchpriority=high"}>'
   strip+=link('overview#'+id,f'<div><img class="leaf {id}" src="{src}" alt=""><small>{f}</small></div><b>{name}</b>'+icon("M6 18 18 6M6 6h12v12"),'tile')
- hero=f'''<section class="front"><div class="wrap"><div class="lead">
+ hero=f'''<aside id="joint" class="joint"><a class="wrap" href="{url('bttp')}">
+ <span><strong>{t("Совместные исследования","Joint research")} · <wbr>ASTRA × Bouchard × BTTP</strong>
+ <small>{t("Лист 56v, опыты ASTRA 500–503 и закон Ципфа","Folio 56v, ASTRA studies 500–503 and Zipf’s law")}</small></span>
+ <b>{t("Читать","Read")}{arrow}</b></a></aside>
+ <section class="front"><div class="wrap"><div class="lead">
  <div class="kicker"><i></i>Beinecke MS 408　 /　 {t("XV век","15th century")}</div>
  <h1>{t("Рукопись<br>Войнича","The Voynich<br>Manuscript")}</h1><p>{desc}</p>
  <div class="go">{link("overview",book+t("Открыть рукопись","Explore the manuscript"),"primary")}{link("#results",t("Результаты","Findings")+arrow,"quiet")}</div></div>
