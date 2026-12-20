@@ -20,7 +20,8 @@ def head(k):
  alt=('index.html' if ru else 'ru.html') if k=='home' else k+('' if ru else '.ru')+'.html'
  nav=''.join(link(item,label,'active' if k==item else '') for item,label in paths)
  return f'''<div class="mast"><div class="wrap">{link("home",'<img src="mark.svg" alt="" width="37" height="37">ASTRA',"wordmark")}
- <div class="mnav" id="menu">{nav}{link("home#lab",t("Лаборатория","Lab"),"mobile")}{link("literature",t("Апокрифы","Apocrypha"),"mobile")}</div>
+ <div class="mnav" id="menu">{nav}{link("home#lab",t("Лаборатория","Lab"),"mobile")}</div>
+ <a class="apocrypha" href="{url('literature')}"{' aria-current="page"' if k=='literature' else ''}>{book}{t('Апокрифы','Apocrypha')}</a>
  <div class="langs"><a href="{'ru.html' if k=='home' else k+'.ru.html'}" lang="ru" {'aria-current="page"' if ru else ''}>RU</a><i></i><a href="{'index.html' if k=='home' else k+'.html'}" lang="en" {'' if ru else 'aria-current="page"'}>EN</a></div>
  <a class="source" href="{repo}">GitHub {icon("M5 19 19 5M6 5h13v13")}</a>
  <button class="mobile burger" aria-controls="menu" aria-expanded="false" aria-label="{t('Меню','Menu')}">{icon('M2 5h20M2 12h20M2 19h20')}</button></div></div>'''
@@ -114,7 +115,11 @@ for lang,s,root in [('ru','.ru','ru.html'),('en','','index.html')]:
  for k in pages+('seventh-spring',):
   p=D/url(k)
   page=p.read_text()
-  if '<div class="mast">' in page:continue
+  if '<div class="mast">' in page:
+   # Some pages already have the reader shell when just the fiction is rebuilt.
+   page=re.sub(r'<div class="mast">.*?</button></div></div>', head(k), page, count=1, flags=re.S)
+   p.write_text(page)
+   continue
   if k in ('entries','baths','evidence'):
    page=page.replace('<style>', '<link rel="stylesheet" href="reader.css"><style>',1)
    if k=='entries':

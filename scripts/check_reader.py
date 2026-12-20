@@ -16,6 +16,10 @@ for s,root in [('.ru','ru'),('','index')]:
   f=D/(name+'.html')
   d=page(f)
   assert len(d.select('.mast'))==1 and len(d.select('[src="reader.js"]'))==1, f
+  fiction=d.select('.mast a:not([lang])[href="literature'+s+'.html"]')
+  assert len(fiction)==1 and fiction[0].get_text(strip=True)==('Апокрифы' if s else 'Apocrypha'), f
+  assert fiction[0] == d.select_one('.mast .wrap > .apocrypha:not(.mobile)'), f
+  assert (fiction[0].get('aria-current')=='page')==(name=='literature'+s), f
   langs=d.select('.mast .langs a')
   assert [a.get('lang') for a in langs]==['ru','en'], f
   assert [a['href'] for a in langs if a.get('aria-current')=='page']==[f.name], f
