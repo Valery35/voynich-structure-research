@@ -67,6 +67,7 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
    h=re.sub(r'<p id="lex520".*?</p>','<a id="lex520"></a>',h,flags=re.S)
   if k=='literature':
    body=pandoc('\n'.join(md.splitlines()[3:])).replace(base,'')
+   body=body.replace('seventh-spring.ru.md','seventh-spring.ru.html')
    for path,to in [('startup','startup'),('contract','matteo'),('first-reading','story'),('play','play')]:body=body.replace(path+s+'.md',to+s+'.html')
    for path,to in [('logic','logic'),('astra-1','report')]:body=body.replace('../research/'+lang+'/'+path+'.md',to+s+'.html')
    h=h[:h.index('</h1>')+5]+body+h[h.index('</article>'):]
@@ -86,6 +87,18 @@ for lang,s,home in [('ru','.ru','ru'),('en','','index')]:
 
  for k in ('pavia','467','500','503','appendix','archive','cards','overview','share'):
   write(k,P('docs/'+k+s+'.html').read_text())
+
+# The novella has one Russian edition shared by both literature indexes.
+novella=P('stories/seventh-spring.ru.md').read_text()
+title=novella.splitlines()[0].removeprefix('# ')
+body=pandoc(novella).replace('href="README.ru.md"', 'href="literature.ru.html"')
+page=P('docs/literature.ru.html').read_text()
+start=page.index('<h1>')
+end=page.index('</article>',start)
+page=page[:start]+body+page[end:]
+page=page.replace('Апокрифы · ASTRA',title+' · ASTRA')
+page=page.replace('<link rel="alternate" hreflang="en" href="literature.html">','')
+P('docs/seventh-spring.ru.html').write_text(page)
 
 # Render the reader navigation and bilingual home and history after legacy content.
 subprocess.run(['python3','scripts/reader.py'],check=True)

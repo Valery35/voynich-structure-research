@@ -60,6 +60,12 @@
 
 [Что купил Рудольф II?](../research/ru/logic.md#rudolf)
 
+## Апокрифы седьмого источника
+
+В монастырских таблицах семь источников. На картах их шесть. За выяснение этого обстоятельства геологу обещают двадцать литров рождественского квадрюппеля.
+
+[Читать повесть](seventh-spring.ru.md) · [Бельгийское пиво](seventh-spring.ru.md#part-1) · [Повторные измерения](seventh-spring.ru.md#part-2) · [Кратчайшее расстояние](seventh-spring.ru.md#part-3)
+
 ## Послесловие
 
 [Первое чтение](first-reading.ru.md) · [Экзамен для читателя](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#ru)

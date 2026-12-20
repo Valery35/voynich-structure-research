@@ -9,10 +9,16 @@ D=Path('docs')
 def page(p):return BeautifulSoup(p.read_text(),'html.parser')
 n=0
 for s,root in [('.ru','ru'),('','index')]:
- for name in [root]+[x+s for x in 'history report logic archive cards lexicon appendix overview share pavia literature evidence entries baths'.split()]:
+ names=[root]+[x+s for x in 'history report logic archive cards lexicon appendix overview share pavia literature evidence entries baths'.split()]
+ if s: names.append('seventh-spring.ru')
+ for name in names:
   f=D/(name+'.html')
   d=page(f)
   assert len(d.select('.mast'))==1 and len(d.select('[src="reader.js"]'))==1, f
+  if name=='literature'+s:
+   assert d.select_one('a[href="seventh-spring.ru.html"]')
+  if name=='seventh-spring.ru':
+   assert len(d.select('article h2'))==3 and len(d.select('article h3'))==22
   if name==root:
    assert len(d.select('.art img'))==6 and len(d.select('.tile'))==6
    assert len(d.select('[data-kind]'))==5
@@ -24,7 +30,7 @@ for s,root in [('.ru','ru'),('','index')]:
    if u.scheme or u.netloc:continue
    p=f.parent/unquote(u.path) if u.path else f
    assert p.exists(),(name,p)
-   if u.fragment and (name in [root,'history'+s] or a.find_parent(class_='mast')):
+   if u.fragment and (name in [root,'history'+s,'seventh-spring.ru'] or p.name=='seventh-spring.ru.html' or a.find_parent(class_='mast')):
     assert page(p).find(id=unquote(u.fragment)),(name,u)
    n+=1
 print(n,'local references checked')

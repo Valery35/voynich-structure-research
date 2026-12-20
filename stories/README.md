@@ -60,6 +60,12 @@ He dipped his pen.
 
 [What did Rudolf II buy?](../research/en/logic.md#rudolf)
 
+## Apocrypha of the Seventh Spring
+
+The monks count seven springs in their records and six on their maps. They offer a geologist twenty litres of Christmas quadrupel to find the difference.
+
+[Read the novella in Russian](seventh-spring.ru.md) · [Belgian beer](seventh-spring.ru.md#part-1) · [Repeat measurements](seventh-spring.ru.md#part-2) · [The shortest distance](seventh-spring.ru.md#part-3)
+
 ## Afterword
 
 [The first reading](first-reading.md) · [Take the examination](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en)
