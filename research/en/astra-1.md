@@ -195,6 +195,8 @@ On [f56v](https://collections.library.yale.edu/catalog/2002046?child_oid=1006185
 
 We then tested where repeats occur in generated books. No bifolium shared a pair across all four sides in 30 V6 runs or 12 runs of our four-word copying model. These series use the same manuscript pages. Neither tests word meanings. [Protocol, readings and counts](https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/bttp)
 
+[Scans, ASTRA 500–503 and Zipf’s law](https://astra-voynich.burblingblock8.chatgpt.site/bttp.html)
+
 <a id="results503"></a>
 
 ### What goes between shey and chedy?

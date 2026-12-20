@@ -1,6 +1,6 @@
 """Reader edition. Run after edition.py. All links are usable on both static hosts."""
 from pathlib import Path
-import re
+import re,bttp
 from bs4 import BeautifulSoup
 D=Path('docs')
 repo='https://github.com/Valery35/voynich-structure-research'
@@ -31,6 +31,8 @@ def standalone(k,title,body,desc):
  page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · ASTRA</title>
 <meta name="description" content="{desc}"><meta property="og:image" content="https://astra-voynich.burblingblock8.chatgpt.site/folios/1006244.jpg"><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="edition.css"><link rel="stylesheet" href="reader.css"></head>
 <body class="reader">{head(k)}<main>{body}</main>{foot()}<script src="site.js"></script><script src="reader.js"></script></body></html>'''
+ if k=='bttp':
+  page=page.replace('</head>','<link rel="stylesheet" href="bttp.css"></head>').replace('folios/1006244.jpg','f56v-lines.jpg')
  (D/url(k)).write_text(page)
 def landing(old):
  title=t('Рукопись Войнича','The Voynich Manuscript')
@@ -59,6 +61,7 @@ def landing(old):
  <div class="tiles">{strip}</div></section>'''
  states=t(['Установлено','Подтверждается','Гипотеза','Реконструкция','Опровергнуто'],['Established','Supported','Hypothesis','Reconstruction','Refuted'])
  rows=[
+ (1,'bttp',t('Две строки на листе 56v','Two lines on folio 56v'),t('110 страниц, 26 бифолиев и проверка моделей ASTRA и Алекса Бушара.','110 pages, 26 bifolia and a test of the ASTRA and Bouchard models.')),
  (0,'overview#binding',t('Пергамент датируется 1404–1438 годами','The parchment dates to 1404–1438'),t('Радиоуглеродный анализ четырех образцов дает этот диапазон с вероятностью 95 %. Дата нанесения текста остается неизвестной.','Radiocarbon dating of four samples gives this range at 95% confidence. The writing itself remains undated.')),
  (1,'report#pavia',t('Начала абзацев выделяются выбором слов','Paragraph openings have a distinctive vocabulary'),t('В двух транскрипциях проверили 757 и 529 начал. Первые три слова ни разу не повторились подряд в другом абзаце. Внутри абзацев такие повторы есть.','We checked 757 and 529 openings in two transcriptions. No opening triple recurred in another paragraph. Internal triples did recur.')),
  (2,'logic#ideas467',t('Писцы могли объединять отдельные материалы','Scribes may have combined separate sources'),t('Павийский сборник показывает, как в один том попадали разные версии консультации. У Войнича такой дубль пока не найден.','A Pavia collection preserves two versions of one consultation. We have yet to find such a duplicate in the Voynich manuscript.')),
@@ -111,6 +114,7 @@ for lang,s,root in [('ru','.ru','ru.html'),('en','','index.html')]:
  def t(a,b):return a if ru else b
  landing(BeautifulSoup((D/root).read_text(),'html.parser'))
  history()
+ standalone('bttp',*bttp.build(t,s))
  pages=('report','overview','logic','appendix','pavia','archive','cards','lexicon','literature','share','entries','baths','evidence')
  for k in pages+('seventh-spring',):
   p=D/url(k)

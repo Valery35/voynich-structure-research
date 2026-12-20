@@ -195,6 +195,8 @@ TSV · [Карточки](https://astra-voynich.burblingblock8.chatgpt.site/572-
 
 Для сравнения мы проверили, как часто генератор воспроизводит расположение повторов. В 30 запусках V6 и 12 запусках нашей модели с копированием четырех слов ни один бифолий не получил общую пару на всех сторонах. Это разные серии на тех же страницах. Ни одна не проверяет значение слов. [Протокол, варианты чтения и счетчики](https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/bttp/README.ru.md)
 
+[Снимки, проверка ASTRA 500–503 и закон Ципфа](https://astra-voynich.burblingblock8.chatgpt.site/bttp.ru.html)
+
 <a id="results503"></a>
 
 ### Что меняется между shey и chedy
