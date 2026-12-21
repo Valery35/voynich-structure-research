@@ -1,6 +1,6 @@
 # ASTRA · Рукопись Войнича
 
-**Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html)
+**Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
 По гипотезе ASTRA, рукопись Войнича — иллюстрированное медицинское руководство XV века. В нем собраны сведения о растениях, приготовлении средств, лечебных процедурах и выборе времени для них.
 
