@@ -36,6 +36,8 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 ## Where the evidence stands
 
+**[Mapping court intrigues](https://astra-voynich.burblingblock8.chatgpt.site/intrigues.html).** The Balbis heirs in a 1456 deed, six texts in KBR 5097–99 and the NLR shelfmark for Parato. [GitHub](research/en/intrigues.md)
+
 **[What was a physician’s book worth?](https://astra-voynich.burblingblock8.chatgpt.site/florins.html)** Guaineri’s treatise records two amounts on 80v. We tentatively read four florins as the purchase price. The owner valued the book at ten. [Transcription and test](research/en/florins.md).
 
 **Entry structure.** The model recovered 25,864 of 29,166 removed spaces and added 2,648 false boundaries. Of 148 selected starts, 129 yield matching boundaries in two transcriptions with no extra star marked inside. The index covers part of the final quire.

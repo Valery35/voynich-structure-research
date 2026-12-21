@@ -24,7 +24,7 @@
 
 **Брюгге.** [Сборник средств против разных болезней № 1039](https://archive.org/details/bibliothquepro00barr/page/161/mode/1up) удалось проследить по [таблице соответствий](https://archive.org/details/cataloguedesman01brus/page/n273/mode/1up) до [брюссельского № 5097](https://archive.org/details/cataloguedesman01brus/page/n425/mode/1up). На втором листе одна опись даёт *Fraxinus galipe*, другая — *Folia betorice*. Сверка оригинала может подтвердить соответствие или обнаружить ошибку составителей.
 
-**Петербург.** В [каталоге Бертрана](https://archive.org/details/cataloguedesman00bertgoog/page/163/mode/1up) французский перевод труда Гвидо Парато для Филиппа Доброго записан под № 1 D в разделе VI, медицина, среди пергаментных рукописей формата ин-кварто. [Буква D](https://archive.org/details/cataloguedesman00bertgoog/page/7/mode/1up) указывает на собрание Дубровского. Сходятся 132 листа, герб, девиз и [сцена вручения книги](https://numerabilis.u-paris.fr/iiif/2/bibnum:bsfhmx1913x12:0085/full/900,/0/default.jpg). Современный шифр РНБ ещё предстоит проверить.
+**Петербург.** РНБ подтвердила шифр Фр. Q.v.VI.1. Номер 105 на переплёте и каталог Залуских дают основание исправить нашу прежнюю атрибуцию Дубровскому. [Карта и источники](intrigues.md)
 
 ## Как проверить чтение
 

@@ -24,7 +24,7 @@ The date of the dedication and the date of the surviving copy are separate quest
 
 **Bruges.** A [collection of remedies numbered 1039](https://archive.org/details/bibliothquepro00barr/page/161/mode/1up) can be traced through a [published concordance](https://archive.org/details/cataloguedesman01brus/page/n273/mode/1up) to [Brussels no. 5097](https://archive.org/details/cataloguedesman01brus/page/n425/mode/1up). One inventory gives *Fraxinus galipe* at the start of the second leaf, the other *Folia betorice*. The original needs checking before we can accept the match.
 
-**St Petersburg.** [Bertrand’s catalogue](https://archive.org/details/cataloguedesman00bertgoog/page/163/mode/1up) lists the French translation of Guido Parato’s work for Philip the Good as 1 D among parchment quartos in section VI, medicine. [D](https://archive.org/details/cataloguedesman00bertgoog/page/7/mode/1up) identifies the Dubrovsky collection. The 132 leaves, arms, motto and [presentation scene](https://numerabilis.u-paris.fr/iiif/2/bibnum:bsfhmx1913x12:0085/full/900,/0/default.jpg) agree with a later description. The current National Library of Russia shelfmark remains to be verified.
+**St Petersburg.** The NLR confirms Fr. Q.v.VI.1. Number 105 on the binding and the Załuski catalogue correct our earlier attribution to Dubrovsky. [Map and sources](intrigues.md)
 
 ## Checking the reading
 
