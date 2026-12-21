@@ -36,6 +36,8 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 ## Where the evidence stands
 
+**[What was a physician’s book worth?](https://astra-voynich.burblingblock8.chatgpt.site/florins.html)** Guaineri’s treatise records two amounts on 80v. We tentatively read four florins as the purchase price. The owner valued the book at ten. [Transcription and test](research/en/florins.md).
+
 **Entry structure.** The model recovered 25,864 of 29,166 removed spaces and added 2,648 false boundaries. Of 148 selected starts, 129 yield matching boundaries in two transcriptions with no extra star marked inside. The index covers part of the final quire.
 
 **[Pavia and the Voynich manuscript](https://astra-voynich.burblingblock8.chatgpt.site/pavia.html).** A fifteenth-century medical collection preserves two openings of one consultation. No eligible three-word Voynich opening recurred in another paragraph. [Test results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#pavia).
