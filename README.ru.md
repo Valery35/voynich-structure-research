@@ -36,6 +36,8 @@
 
 ## Где мы находимся
 
+**[Итоги исследования · Милан и Савойя](https://astra-voynich.burblingblock8.chatgpt.site/heir.ru.html)** · Гвайнери писал герцогу о потомстве. В Турине один сборник объединяет воды Акви и женские болезни. Что эти параллели позволяют сказать о Войниче? [20 свидетельств](research/ru/heir.md)
+
 **[Картография интриг](https://astra-voynich.burblingblock8.chatgpt.site/intrigues.ru.html).** Наследники Бальбис в акте 1456 года, шесть текстов KBR 5097–99 и шифр книги Парато в РНБ. [GitHub](research/ru/intrigues.md)
 
 **[Сколько стоила книга врача?](https://astra-voynich.burblingblock8.chatgpt.site/florins.ru.html)** На 80v трактата Гвайнери различимы две суммы. Четыре флорина — предварительное чтение цены покупки. Десять — оценка владельца. [Транскрипция и проверка](research/ru/florins.md).

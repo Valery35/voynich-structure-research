@@ -36,6 +36,8 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 ## Where the evidence stands
 
+**[Historical findings · Milan and Savoy](https://astra-voynich.burblingblock8.chatgpt.site/heir.html)** · Guaineri wrote to a duke about having children. A Turin volume pairs the waters of Acqui with women’s illnesses. What can these parallels tell us about the Voynich manuscript? [20 records](research/en/heir.md)
+
 **[Mapping court intrigues](https://astra-voynich.burblingblock8.chatgpt.site/intrigues.html).** The Balbis heirs in a 1456 deed, six texts in KBR 5097–99 and the NLR shelfmark for Parato. [GitHub](research/en/intrigues.md)
 
 **[What was a physician’s book worth?](https://astra-voynich.burblingblock8.chatgpt.site/florins.html)** Guaineri’s treatise records two amounts on 80v. We tentatively read four florins as the purchase price. The owner valued the book at ten. [Transcription and test](research/en/florins.md).
