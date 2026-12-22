@@ -36,6 +36,8 @@
 
 ## Где мы находимся
 
+**[Один врач, два пациента и три курорта](https://astra-voynich.burblingblock8.chatgpt.site/siena.ru.html)** · Что назначил Бенци, кто хотел открыть купальню в Сиене и как различаются повторы в XIII и XX тетрадях. [GitHub](research/ru/siena.md)
+
 **[Итоги исследования · Милан и Савойя](https://astra-voynich.burblingblock8.chatgpt.site/heir.ru.html)** · Гвайнери писал герцогу о потомстве. В Турине один сборник объединяет воды Акви и женские болезни. Что эти параллели позволяют сказать о Войниче? [20 свидетельств](research/ru/heir.md)
 
 **[Картография интриг](https://astra-voynich.burblingblock8.chatgpt.site/intrigues.ru.html).** Наследники Бальбис в акте 1456 года, шесть текстов KBR 5097–99 и шифр книги Парато в РНБ. [GitHub](research/ru/intrigues.md)

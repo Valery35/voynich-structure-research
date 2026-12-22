@@ -68,6 +68,26 @@ The monks count seven springs in their records and six on their maps. They offer
 
 [Read the novella](seventh-spring.md) · [Belgian beer](seventh-spring.md#part-1) · [Repeat measurements](seventh-spring.md#part-2) · [The shortest distance](seventh-spring.md#part-3) · [Prague and the twenty-four-guilder barrel](seventh-spring.md#part-4) · [The 1986 field notebook](seventh-spring.md#part-5) · [The right bank](seventh-spring.md#part-6) · [The seventh spring](seventh-spring.md#part-7)
 
+## For External Use Only
+
+Zdenka found an entry in the abbey accounts.
+
+> Red wine for rubbing pilgrims’ feet — eight jugs.
+
+“Zdenka, how many pilgrims do you reckon that would take?”
+
+“Two. Here are their names.”
+
+I rang the abbot.
+
+“Father, what on earth did you rub their feet with?”
+
+“Our hands, Valery. Our hands.”
+
+“And the wine?”
+
+“Have you ever tried rubbing another man’s feet for eight hours sober?”
+
 ## Afterword
 
 [The first reading](first-reading.md) · [Take the examination](https://astra-voynich.burblingblock8.chatgpt.site/essay.html#en)
