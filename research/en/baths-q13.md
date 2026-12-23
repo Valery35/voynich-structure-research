@@ -41,3 +41,5 @@ Within a row, 26 of 128 pairs matched (20.3%). Across physical leaves 78 and 81,
 **Conclusion.** The drawings are compatible with group bathing and local applications of water. Repeated poses could reflect conventional figures. We cannot yet trace an individual patient from one procedure to the next. The consulting physician’s handbook remains a hypothesis. The manuscript text has not been translated.
 
 Images from [Beinecke MS 408, Yale University](https://collections.library.yale.edu/catalog/2002046). [Annotations and verification script](../../data/baths-q13) · [Benzi’s medical advice](siena.md).
+
+[Bathers and a physician’s family business →](atelier.md)

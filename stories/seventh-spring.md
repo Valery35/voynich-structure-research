@@ -2313,6 +2313,18 @@ Zdenka entered the book in the accessions register. Jiří entered the barrel.
 
 By eleven we’d established that with a little judicious rearrangement you could get two frying pans full of sausages on the round oak barrel head with my name on it.
 
+“Take a fifteenth-century family,” said Zdenka. “The father’s a doctor, one son’s a doctor and the other sells medicinal herbs.”
+
+“Zdenka, do hops count as a medicinal herb?”
+
+“Yes.”
+
+I ordered another round. Zdenka handed me a bill.
+
+“I’ve already paid Jiří.”
+
+“You paid Jiří for the beer. What about my consultation fee?”
+
 “How are you getting on with Voynich?” I asked Zdenka.
 
 “Still at it.”

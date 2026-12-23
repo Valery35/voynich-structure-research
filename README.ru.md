@@ -36,6 +36,8 @@
 
 ## Где мы находимся
 
+**[Купальщицы, мастерские и семейное дело врача](https://astra-voynich.burblingblock8.chatgpt.site/atelier.ru.html)** · [GitHub](research/ru/atelier.md) · [TSV + Python](data/atelier)
+
 **[Лечебные воды и купальщицы XIII тетради](https://astra-voynich.burblingblock8.chatgpt.site/baths-q13.ru.html)** · [GitHub](research/ru/baths-q13.md) · [TSV + Python](data/baths-q13)
 
 **[Один врач, два пациента и три курорта](https://astra-voynich.burblingblock8.chatgpt.site/siena.ru.html)** · Что назначил Бенци, кто хотел открыть купальню в Сиене и как различаются повторы в XIII и XX тетрадях. [GitHub](research/ru/siena.md)

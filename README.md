@@ -36,6 +36,8 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 ## Where the evidence stands
 
+**[Bathers, workshops and a physician’s family business](https://astra-voynich.burblingblock8.chatgpt.site/atelier.html)** · [GitHub](research/en/atelier.md) · [TSV + Python](data/atelier)
+
 **[Healing waters and the bathers of Quire XIII](https://astra-voynich.burblingblock8.chatgpt.site/baths-q13.html)** · [GitHub](research/en/baths-q13.md) · [TSV + Python](data/baths-q13)
 
 **[One physician, two patients and three spas](https://astra-voynich.burblingblock8.chatgpt.site/siena.html)** · Benzi’s advice, a Sienese spa proposal and repeated words in quires XIII and XX. [GitHub](research/en/siena.md)
