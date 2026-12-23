@@ -36,6 +36,8 @@ On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have
 
 ## Where the evidence stands
 
+**[Healing waters and the bathers of Quire XIII](https://astra-voynich.burblingblock8.chatgpt.site/baths-q13.html)** · [GitHub](research/en/baths-q13.md) · [TSV + Python](data/baths-q13)
+
 **[One physician, two patients and three spas](https://astra-voynich.burblingblock8.chatgpt.site/siena.html)** · Benzi’s advice, a Sienese spa proposal and repeated words in quires XIII and XX. [GitHub](research/en/siena.md)
 
 **[Historical findings · Milan and Savoy](https://astra-voynich.burblingblock8.chatgpt.site/heir.html)** · Guaineri wrote to a duke about having children. A Turin volume pairs the waters of Acqui with women’s illnesses. What can these parallels tell us about the Voynich manuscript? [20 records](research/en/heir.md)
