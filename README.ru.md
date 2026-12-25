@@ -2,6 +2,14 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+## XIII тетрадь · Транскрипция 0.3
+
+[Открыть просмотрщик](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.ru.html#f75r.9) · [Транскрипция · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Методика и данные](https://astra-voynich.burblingblock8.chatgpt.site/q13.ru.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
+
+На f75r.9 над словом виден короткий крючок. Относится ли он к этому слову? ZL и IT дают `checkhy`. Мы предлагаем `sheckhy`. Сначала посмотрите на снимок, затем сравните чтения.
+
+В рабочем издании 917 записей на 20 страницах, включая 125 подписей и отдельных знаков. Алфавит EVA сохранён. От ZL 3b отличаются пять чтений из версии 0.2 и одно новое предложение. Ещё 772 строки прошли машинную сверку. Независимая ручная вычитка продолжается.
+
 По гипотезе ASTRA, рукопись Войнича — иллюстрированное медицинское руководство XV века. В нем собраны сведения о растениях, приготовлении средств, лечебных процедурах и выборе времени для них.
 
 [Результаты](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#results) · [Словарь](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html) · [Устройство книги](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html) · [Логика](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html) · [148 записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru.html)

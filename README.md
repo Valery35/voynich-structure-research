@@ -2,6 +2,14 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+## Quire XIII · Transcription 0.3
+
+[Open the viewer](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.html#f75r.9) · [Transcription · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Method and data](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
+
+On f75r.9, is the short hook part of the word? ZL and IT read `checkhy`. We propose `sheckhy`. Look at the scan before comparing the readings.
+
+The working edition covers 917 loci on 20 pages, including 125 labels and isolated signs. It retains the EVA alphabet. Five proposed changes from version 0.2 and one new reading differ from ZL 3b. The 772 additional lines were compared by OCR. Independent manual review remains open.
+
 ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century medical manual. It brings together plants, the preparation of remedies, treatments and the choice of when to administer them.
 
 [Results](https://astra-voynich.burblingblock8.chatgpt.site/report.html#results) · [Dictionary](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html) · [Manuscript guide](https://astra-voynich.burblingblock8.chatgpt.site/overview.html) · [Logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html) · [148 entries](https://astra-voynich.burblingblock8.chatgpt.site/entries.html)

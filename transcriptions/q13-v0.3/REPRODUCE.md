@@ -1,0 +1,9 @@
+# Reproduction
+
+Tested with Python 3.12, PyTorch 2.16 CPU, NumPy 2.3.5, OpenCV 5.1 and Pillow. Use a new folder. Copy src files there and create ve/ and work/. Put the original input files listed in data/inputs.tsv at the local paths shown, verifying their hashes first. The .js URLs contain JSON arrays and are read only as data. 116v in trainurls is intentionally excluded from training. No third-party JavaScript is executed.
+
+Run reg.py, refine.py and correct.py once each, in order. reg.py registers each VE overview to the Yale image at quarter scale using SIFT correspondences and a RANSAC homography. refine.py performs local template matching on Q13. correct.py substitutes neighbour shifts at 28 low-score sites. Do not apply twice. The operational ordering of the VE JSON words is linked to IT via link.py, with explicit corrections for f75v.57–59 and the empty rectangle in f76v.27. The images are read through OpenCV in greyscale. No processed image replaces a source.
+
+Use the supplied weights by copying net.pt to work/net.pt. For a new training run use python ocr.py instead. New training is stochastic, so the resulting weights need not be identical. Run python infer.py and then python positions.py. The marks cache is a locally generated pickle. Do not use an external pickle. python boards.py s 0 or python boards.py c 0 creates the first contact sheet for either reference class. Increment the offset by 192 to page through them.
+
+For the comparison export, in the parent directory create ASTRA-XIII/ with data/ASTRA-Q13-0.2.txt copied there under the name ASTRA-Q13.txt. Create sibling ASTRA-XIII-03/data/ for output. Run python pack.py. This recreates Reader.html, the candidate and main tables from stored editorial choices. It does not independently validate those decisions. Original photos, reference transcriptions and the live survey websites may change. In particular SIFT and CTC numerical details may vary across machines.
