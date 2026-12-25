@@ -1,0 +1,9 @@
+source	word	mixed_mode	shape_hit	shape_miss	other_hit	other_miss	Fisher_two_sided
+ZL	oky	inclusive	28	55	7	22	0.48542934719096414
+ZL	oky	exclusive	25	49	7	22	0.47812331521262336
+ZL	choky	inclusive	4	15	9	84	0.2297949637285563
+ZL	choky	exclusive	3	7	9	84	0.09113649897249948
+IT	oky	inclusive	30	53	9	20	0.658353763255707
+IT	oky	exclusive	27	47	9	20	0.6525141818075169
+IT	choky	inclusive	4	15	9	84	0.2297949637285563
+IT	choky	exclusive	3	7	9	84	0.09113649897249948

@@ -1,0 +1,9 @@
+source	word	mode	observed	expected	upper_tail
+ZL3b	oky	inclusive	28	27.211	0.44486
+ZL3b	oky	exclusive	25	24.032	0.40868
+ZL3b	choky	inclusive	4	2.106	0.12262
+ZL3b	choky	exclusive	3	1.306	0.1148
+IT2a	oky	inclusive	30	30.378	0.67343
+IT2a	oky	exclusive	27	26.946	0.59114
+IT2a	choky	inclusive	4	2.437	0.197
+IT2a	choky	exclusive	3	1.328	0.11957
