@@ -54,4 +54,4 @@ Median right edges on f78r and f81r lie at 57.8% and 57.3% of scan width. Their 
 
 [Yale MS 408](https://collections.library.yale.edu/catalog/2002046) · [Pavia ICCU](https://www.internetculturale.it/jmms/iccuviewer/iccu.jsp?id=oai%3Awww.internetculturale.sbn.it%2FTeca%3A20%3ANT0000%3AN%3ACNMD0000292373&mode=all&teca=MagTeca+-+ICCU) · [Digital Bodleian](https://digital.bodleian.ox.ac.uk/objects/db2fade4-61ee-4a11-a894-19361c551eed/) · [BUB](https://bub.unibo.it/it/bub-digitale)
 
-[CSV · 28](https://astra-voynich.burblingblock8.chatgpt.site/lunar/pairs.csv) · [GitHub](https://github.com/Valery35/voynich-structure-research/tree/main/data/lunar) · [ZIP · ASTRA](https://astra-voynich.burblingblock8.chatgpt.site/lunar/ASTRA-lunar.zip)
+[CSV · 28](https://astra-voynich.burblingblock8.chatgpt.site/lunar/pairs.csv) · [GitHub](https://github.com/Valery35/voynich-structure-research/tree/main/data/lunar) · [ZIP · ASTRA](../../docs/lunar/ASTRA-lunar.zip)
