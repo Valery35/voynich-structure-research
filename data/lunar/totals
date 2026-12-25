@@ -1,0 +1,19 @@
+ZL3b-n bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+Counter({'f70v2': 30, 'f72r3': 30, 'f72v3': 30, 'f72v2': 30, 'f72v1': 30, 'f73r': 30, 'f73v': 30, 'f72r2': 29, 'f70v1': 15, 'f71r': 15, 'f71v': 15, 'f72r1': 15})
+True Counter({'Lz': 259, 'Lf': 171}) 226 Counter({1: 204, 2: 18, 3: 3, 4: 1}) ['okam', 'okary', 'okeeos', 'okeody', 'okeoly', 'okody', 'okol', 'oky', 'otal', 'otalam', 'otaldy', 'otaly', 'sheol'] [('otaly', 4), ('okal', 3), ('oky', 3), ('okeody', 3)]
+False Counter({'Lz': 299, 'Lf': 194}) 263 Counter({1: 239, 2: 20, 3: 3, 4: 1}) ['okam', 'okary', 'okeeos', 'okeody', 'okeoly', 'okeos', 'okody', 'okol', 'oky', 'otal', 'otalam', 'otaldy', 'otaly', 'otaram', 'otoly', 'sheol'] [('otaly', 4), ('okal', 3), ('oky', 3), ('okeody', 3)]
+IT2a-n 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+Counter({'f70v2': 30, 'f72r3': 30, 'f72v3': 30, 'f72v2': 30, 'f72v1': 30, 'f73r': 30, 'f73v': 30, 'f72r2': 29, 'f70v1': 15, 'f71r': 15, 'f71v': 15, 'f72r1': 15})
+True Counter({'Lz': 295, 'Lf': 190}) 266 Counter({1: 247, 2: 15, 3: 4}) ['cheody', 'okaiin', 'okam', 'okary', 'okeody', 'okeoly', 'okeos', 'okody', 'okol', 'oky', 'oral', 'otal', 'otalam', 'otaly', 'sheol', 'ykeody'] [('okaly', 3), ('otaly', 3), ('oky', 3), ('okeody', 3)]
+False Counter({'Lz': 299, 'Lf': 195}) 270 Counter({1: 251, 2: 15, 3: 4}) ['cheody', 'okaiin', 'okam', 'okary', 'okeody', 'okeoly', 'okeos', 'okody', 'okol', 'okolo', 'oky', 'oral', 'otal', 'otalam', 'otaldy', 'otaly', 'sheol', 'ykeody'] [('okaly', 3), ('otaly', 3), ('oky', 3), ('okeody', 3)]
+agreed Z 179 matched 21 distinct 11 agreed Lf 135
+Рыбы 17 4 0.108
+Овен 19 0 0.081
+Телец 18 0 0.094
+Близнецы 23 2 0.046
+Рак 14 0 0.162
+Лев 10 4 0.277
+Дева 16 1 0.123
+Весы 23 1 0.046
+Скорпион 19 5 0.081
+Стрелец 20 4 0.071

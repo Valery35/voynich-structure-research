@@ -42,6 +42,10 @@ We propose that scribes assembled separate materials as they worked. The finishe
 
 On f89v2 the label `sheol` recurs in line 7. Anyone can check this link. We have yet to connect that word to a particular preparation, bath and calendar date.
 
+**[The tenth day of the Moon](https://astra-voynich.burblingblock8.chatgpt.site/lunar.html)** · [Markdown](research/en/lunar.md) · [CSV + Python](data/lunar)
+
+Two herbals place the harvest of *Palma Christi* in May, on the tenth lunar day. Do the Voynich zodiac labels repeat a calendar? Across 299 labels, the fixed list of day names failed to recur.
+
 ## Where the evidence stands
 
 **[Bathers, workshops and a physician’s family business](https://astra-voynich.burblingblock8.chatgpt.site/atelier.html)** · [GitHub](research/en/atelier.md) · [TSV + Python](data/atelier)

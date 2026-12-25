@@ -42,6 +42,10 @@
 
 На f89v2 слово `sheol` подписано под рисунком и повторено в строке 7. Такую связь можно проверить непосредственно. Связать это же слово с определенным препаратом, ванной и днем календаря пока не удалось.
 
+**[Десятый день Луны](https://astra-voynich.burblingblock8.chatgpt.site/lunar.ru.html)** · [Markdown](research/ru/lunar.md) · [CSV + Python](data/lunar)
+
+Два травника предписывают собирать *Palma Christi* в мае, на десятый день Луны. Повторяется ли календарь в зодиакальных подписях Войнича? Среди 299 подписей фиксированный список названий дней не повторяется.
+
 ## Где мы находимся
 
 **[Купальщицы, мастерские и семейное дело врача](https://astra-voynich.burblingblock8.chatgpt.site/atelier.ru.html)** · [GitHub](research/ru/atelier.md) · [TSV + Python](data/atelier)
