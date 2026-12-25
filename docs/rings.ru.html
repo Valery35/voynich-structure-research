@@ -1,0 +1,120 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Дальше ли тянутся к звезде фигуры рядом с oky? · ASTRA</title><style>body{margin:3em auto;max-width:790px;padding:0 5%;font:18px/1.58 system-ui;background:#faf8f1;color:#203937}a{color:#096662;text-underline-offset:3px}nav{display:flex;justify-content:space-between;border-bottom:1px solid;padding-bottom:1em}h1,h2{font: bold clamp(30px,5vw,47px)/1.12 Georgia,serif}h2{font-size:30px;margin-top:1.6em}table{display:block;overflow:auto;font-size:16px;white-space:nowrap;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 14px;text-align:left;border-bottom:1px solid #ccc}th{background:#163f3d;color:white}td:nth-child(3){background:#ece5d1}main{overflow-wrap:anywhere}</style><nav><a href="ru.html">ASTRA</a><a href="bttp.ru.html">BTTP × Bouchard</a><a href="rings.html">English</a></nav><main><h1>Дальше ли тянутся к звезде фигуры рядом с oky?</h1>
+
+<p><strong>Общего преимущества не видно.</strong> У Стрельца оба соседа тянутся дальше. У Скорпиона порядок меняется при проверке оригинала. У Льва результат зависит от выбора фигуры. Ни в одном из трёх внутренних колец у спорных подписей не удалось надёжно измерить отдельную нить от кисти до звезды.</p>
+
+<p>По <a href="https://github.com/alxbouchard/voynich-research/issues/66#issuecomment-8062185014">предложению BTTP1605</a> мы самостоятельно измерили рисунки. Визуальный вывод Алекса Бушара и примерное положение подписи у Рыб были заранее известны. <a href="https://github.com/Valery35/voynich-structure-research/blob/main/collaboration/oky/hits.tsv">Четыре адреса подписей</a> совпадают в ZL и IT. Часовые отметки указывают на текст. Выбор соответствующей фигуры остаётся отдельной задачей.</p>
+
+<h2>Первый проход с частичной маскировкой</h2>
+
+<p>Один ИИ-разметчик оценил перемешанные и повёрнутые фрагменты до сопоставления с адресами подписей. При подготовке и по краям некоторых кадров оставались части надписей. Из 51 окна предварительные координаты получили 45. Окна могут перекрываться и захватывать одну фигуру дважды. Ранг 1 означает наибольшее расстояние от плеча до кисти среди размеченных окон кольца.</p>
+
+<table>
+<thead>
+<tr>
+  <th>Подпись</th>
+  <th>Окно</th>
+  <th>Ранг</th>
+  <th>Чувствительность</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f73v.25</td>
+  <td>21</td>
+  <td>8 / 9</td>
+  <td>4–8</td>
+</tr>
+<tr>
+  <td>f73r.26</td>
+  <td>25</td>
+  <td>6 / 10</td>
+  <td>4–9</td>
+</tr>
+<tr>
+  <td>f72v3.22 ?</td>
+  <td>28</td>
+  <td>7 / 7</td>
+  <td>5–7</td>
+</tr>
+<tr>
+  <td>f70v2.6 · oky.ody</td>
+  <td>38</td>
+  <td>13 / 19</td>
+  <td>10–16</td>
+</tr>
+<tr>
+  <td>f72v3.22 ?</td>
+  <td>39</td>
+  <td>1 / 7</td>
+  <td>1–3</td>
+</tr>
+</tbody>
+</table>
+
+<p>Показаны центральные 90% рангов при 1000 независимых равномерных сдвигах каждой координаты на ±5 пикселей кадра. Такая проверка не выявит ошибку выбора локтя вместо кисти или самой фигуры. У Льва окно 39 смешивает ориентиры, а окно 28 захватывает стоящую фигуру. Два крайних ранга нельзя приписывать двум людям по сторонам подписи.</p>
+
+<h2>Открытая проверка 13 фигур</h2>
+
+<p>В каждой ячейке даны <strong>плечо — кисть / кисть — центр звезды</strong> в пикселях исходного снимка. Это приблизительные оценки. Сравнивать их можно внутри строки. Второе расстояние включает радиус звезды. Оба показателя описывают позу и близость к звезде. Длину нити по ним определить нельзя. По ссылкам на листы открывается разметка. Красным отмечено плечо, синим кисть, оранжевым звезда, бирюзовым предполагаемый штрих.</p>
+
+<table>
+<thead>
+<tr>
+  <th>Лист</th>
+  <th>Сосед</th>
+  <th>Проверяемая фигура</th>
+  <th>Сосед</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit-D.jpg">f73v</a></td>
+  <td>51 · 106.1 / 43.1</td>
+  <td>21 · 93.0 / 78.6</td>
+  <td>7 · 113.0 / 61.5</td>
+</tr>
+<tr>
+  <td><a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit-A.jpg">f73r</a></td>
+  <td>49 · 77.5 / 52.0</td>
+  <td>25 · 86.0 / 45.7</td>
+  <td>31 · 49.7 / 100.1</td>
+</tr>
+<tr>
+  <td><a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit-B.jpg">f72v3 A</a></td>
+  <td>39 · 126.2 / 141.8</td>
+  <td>28 · 110.9 / 75.1</td>
+  <td>43 · 102.4 / 48.3</td>
+</tr>
+<tr>
+  <td><a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit-B.jpg">f72v3 B</a></td>
+  <td>28 · 110.9 / 75.1</td>
+  <td>43 · 102.4 / 48.3</td>
+  <td>6 · 84.2 / 58.0</td>
+</tr>
+<tr>
+  <td><a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit-C.jpg">f70v2</a></td>
+  <td>33 · 65.4 / 51.2</td>
+  <td>38 · 55.8 / 39.1</td>
+  <td>18 · 66.2 / 51.0</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Стрелец.</strong> Рука направлена почти точно к звезде, но кисть дальше от её центра, чем у обоих соседей. Перед возможным лучом виден промежуток. Направление руки и то, насколько далеко она вытянута, дают разные ответы.</p>
+
+<p><strong>Скорпион.</strong> В первом проходе у фигуры 25 расстояние меньше, чем у обоих соседей. После проверки оно больше. Преимущество над 49 всего 8,5 пикселя при проверяемом сдвиге координат ±10 пикселей по каждой оси. Пальцы трудно отделить от лучей.</p>
+
+<p><strong>Лев.</strong> Мы заново сопоставили четыре фигуры по порядку. Бледная подпись находится между стоящей 28 и наклонившейся 43. У второй кисть ближе к звезде, хотя расстояние от плеча до кисти меньше. Ни одна не опережает обоих соседей. Дальше по кольцу сравнению мешает сгиб.</p>
+
+<p><strong>Рыбы, внешнее кольцо.</strong> У фигуры 38 предполагаемый нисходящий штрих даёт около 25 пикселей по линии и 25 по прямой. У соседей 33 и 18 получилось 35/35 и 35/34. Мотив есть у всех троих. Где проходит граница между лучом, стебельком и кистью, неясно.</p>
+
+<h2>Что осталось открытым</h2>
+
+<p>У отдельных нитей не удалось надёжно установить концы, подсчитать пересечения и разрывы. Среди предварительно отмеченных отрезков могут быть лучи и контуры. Ранжировать их как нити было бы ошибкой. Геометрия не даёт устойчивой поддержки чтению oky как «вытягивать». Значение слова остаётся открытым. Вариант «обвивать» этот опыт не проверяет.</p>
+
+<h2>Повторная проверка</h2>
+
+<p>Для независимой проверки передайте новому разметчику только <a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/blind-kit.zip">карточки и бланк</a> до открытия <a href="https://github.com/Valery35/voynich-structure-research/tree/main/collaboration/rings">данных и скриптов</a>. <a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/points.csv">CSV 1</a> · <a href="https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/audit.csv">CSV 2</a></p>
+
+<p>Beinecke MS 408 · Yale University Library · <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006200">f70v2</a> · <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006204">f72v3</a> · <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006206">f73r</a> · <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006207">f73v</a></p>
+</main></html>

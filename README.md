@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+[Do figures beside oky reach farther?](https://astra-voynich.burblingblock8.chatgpt.site/rings.html) · [Hands and stars · CSV + Python](collaboration/rings/README.md)
+
 ## Quire XIII · Transcription 0.3
 
 [Open the viewer](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.html#f75r.9) · [Transcription · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Method and data](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)

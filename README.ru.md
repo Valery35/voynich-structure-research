@@ -2,6 +2,8 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+[Дальше ли тянутся к звезде фигуры рядом с oky?](https://astra-voynich.burblingblock8.chatgpt.site/rings.ru.html) · [Руки и звёзды · CSV + Python](collaboration/rings/README.ru.md)
+
 ## XIII тетрадь · Транскрипция 0.3
 
 [Открыть просмотрщик](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.ru.html#f75r.9) · [Транскрипция · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Методика и данные](https://astra-voynich.burblingblock8.chatgpt.site/q13.ru.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
