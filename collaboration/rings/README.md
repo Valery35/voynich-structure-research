@@ -49,3 +49,9 @@ Give a new assessor only the [masked kit](https://raw.githubusercontent.com/Vale
 Beinecke MS 408 · Yale University Library · [f70v2](https://collections.library.yale.edu/catalog/2002046?child_oid=1006200) · [f72v3](https://collections.library.yale.edu/catalog/2002046?child_oid=1006204) · [f73r](https://collections.library.yale.edu/catalog/2002046?child_oid=1006206) · [f73v](https://collections.library.yale.edu/catalog/2002046?child_oid=1006207)
 
 [ASTRA](https://astra-voynich.burblingblock8.chatgpt.site/rings.html) · [Русский](README.ru.md) · [Methods](METHODS.md)
+
+## Compare three annotations
+
+The comparison script measures how far apart the hand positions and stroke endpoints fall on each card. The three-way results are pending. Save your scores before opening the bundle, which includes ASTRA’s marks.
+
+[Python](compare.py) · [Compare three annotations](COMPARISON.en.md) · [ZIP](ASTRA-rings-compare.zip)

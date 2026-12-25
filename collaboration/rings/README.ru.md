@@ -49,3 +49,9 @@
 Beinecke MS 408 · Yale University Library · [f70v2](https://collections.library.yale.edu/catalog/2002046?child_oid=1006200) · [f72v3](https://collections.library.yale.edu/catalog/2002046?child_oid=1006204) · [f73r](https://collections.library.yale.edu/catalog/2002046?child_oid=1006206) · [f73v](https://collections.library.yale.edu/catalog/2002046?child_oid=1006207)
 
 [ASTRA](https://astra-voynich.burblingblock8.chatgpt.site/rings.ru.html) · [English](README.md) · [Methods](METHODS.md)
+
+## Сравнение трёх разметок
+
+Скрипт измеряет расхождения в положении кистей и концов штрихов на каждой карточке. Результатов сравнения троих пока нет. Сохраните свою разметку до открытия комплекта, в него входят отметки ASTRA.
+
+[Python](compare.py) · [Сравнение трёх разметок](COMPARISON.md) · [ZIP](ASTRA-rings-compare.zip)
