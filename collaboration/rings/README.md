@@ -50,8 +50,14 @@ Beinecke MS 408 · Yale University Library · [f70v2](https://collections.librar
 
 [ASTRA](https://astra-voynich.burblingblock8.chatgpt.site/rings.html) · [Русский](README.ru.md) · [Methods](METHODS.md)
 
-## Compare three annotations
+## Three-way comparison
 
-The comparison script measures how far apart the hand positions and stroke endpoints fall on each card. The three-way results are pending. Save your scores before opening the bundle, which includes ASTRA’s marks.
+How consistently can we locate a hand and the endpoints of a fine stroke? We compared the ASTRA first pass with two AI repeats across 51 cards. All three passes were partially masked. NA remained missing.
 
-[Python](compare.py) · [Compare three annotations](COMPARISON.en.md) · [ZIP](ASTRA-rings-compare.zip)
+We measured the largest pairwise distance per card. For strokes, we aligned the directions and used the larger of the two endpoint spreads. Within 10 pixels on a 200-pixel card, the three readings agreed on 39 of 46 star centres, 7 of 42 shoulders, 4 of 31 hands and 6 of 12 endpoint pairs.
+
+**On the same cards** both measures were available only for cards 10, 15, 19, 29, 35 and 38. Endpoint spread was smaller on five of six. Card 19 was the exception. Median spreads were 14.30 px for endpoints and 19.96 px for hands. At 10 px, 3 of 6 endpoint pairs and 0 of 6 hands qualified.
+
+This matched comparison was exploratory. Windows can overlap. With incomplete tracing data on 39 cards, the finding may not generalize. We still need to check whether everyone followed the same stroke. The evidence remains insufficient to establish greater reach beside oky.
+
+[Overlays](https://astra-voynich.burblingblock8.chatgpt.site/ring-overlays.html) · [Alex Bouchard](https://github.com/alxbouchard/voynich-research/blob/f64a4e0ebd565946b754218a022b836db1aa60f2/research/2026-12-26-round-16/R16-releve-51.csv) · [BTTP1605](https://github.com/BTTP1605/voynich-research/blob/c24f72e9cdfdd9395a82ca9ddd111ff61e2e2e6c/data/rings/BTTP1605_51.csv) · [ASTRA](points) · [CSV](comparison/cards.csv) · [Summary](comparison/summary.csv) · [SHA-256](comparison/hashes.json) · [Python](compare.py) · [Matched subset](paired.py) · [ZIP](https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/rings/ASTRA-Three.zip) · [Methods](COMPARISON.en.md)

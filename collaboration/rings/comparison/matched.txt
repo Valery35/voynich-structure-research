@@ -1,0 +1,5 @@
+ASTRA+Alex+BTTP 6 [('hand', 19.963, 0), ('ends', 14.296, 3)] 5
+['10', '15', '19', '29', '35', '38'] Counter({'unknown': 39, 'single_each': 12})
+ASTRA+Alex 19 [('hand', 14.318, 8), ('ends', 11.402, 8)] 9
+ASTRA+BTTP 7 [('hand', 11.705, 1), ('ends', 5.657, 6)] 6
+Alex+BTTP 6 [('hand', 10.658, 3), ('ends', 13.1785, 3)] 3
