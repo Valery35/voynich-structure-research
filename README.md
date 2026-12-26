@@ -4,6 +4,12 @@
 
 [Do figures beside oky reach farther?](https://astra-voynich.burblingblock8.chatgpt.site/rings.html) · [Hands and stars · CSV + Python](collaboration/rings/README.md) · [Compare three annotations](collaboration/rings/COMPARISON.en.md)
 
+## [Progress on decipherment](https://astra-voynich.burblingblock8.chatgpt.site/progress.html)
+
+The main text remains unread. We can identify recurring patterns in paragraph openings and measure differences between signs that share one transcription.
+
+[Compare the signs · f40r / f113v](https://astra-voynich.burblingblock8.chatgpt.site/progress.html#ink) · [Study, data and code](collaboration/ink/README.md)
+
 ## Quire XIII · Transcription 0.3
 
 [Open the viewer](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.html#f75r.9) · [Transcription · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Method and data](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)

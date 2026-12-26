@@ -1,0 +1,8 @@
+https://collections.library.yale.edu/iiif/2/1006152/1100,900,1100,1000/full/0/default.png 2374355 dd96ba1dd3e7da3883c585d1ee31f22331476008b4ce3a130d3b62d766abd717
+https://collections.library.yale.edu/iiif/2/1006271/150,930,2350,1000/full/0/default.png 5295172 cc2702c584eeae70b086b0d99a628fff2dd69a24d7fd2334eb739dff5fc8caea
+https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg
+https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg
+dd96ba1dd3e7da3883c585d1ee31f22331476008b4ce3a130d3b62d766abd717  40r.png
+cc2702c584eeae70b086b0d99a628fff2dd69a24d7fd2334eb739dff5fc8caea  113v.png
+9634634c4f2e3d1158cdbbcb24c81ffa686ec7658f450cfa1a8e1e148a3ae31f  113v-jpeg.png
+4ff17be4c644b5a74592e8d4d7375662fbc24a04eb3a2e2afb53cbbfe6893341  40r-jpeg.png

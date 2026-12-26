@@ -4,6 +4,12 @@
 
 [Дальше ли тянутся к звезде фигуры рядом с oky?](https://astra-voynich.burblingblock8.chatgpt.site/rings.ru.html) · [Руки и звёзды · CSV + Python](collaboration/rings/README.ru.md) · [Сравнение трёх разметок](collaboration/rings/COMPARISON.md)
 
+## [Что удалось установить при расшифровке](https://astra-voynich.burblingblock8.chatgpt.site/progress.ru.html)
+
+Основной текст пока не прочитан. Мы выявили закономерности в начале абзацев и измерили различия между знаками, которые в транскрипции выглядят одинаково.
+
+[Сравнить знаки · f40r / f113v](https://astra-voynich.burblingblock8.chatgpt.site/progress.ru.html#ink) · [Исследование, данные и код](collaboration/ink/README.ru.md)
+
 ## XIII тетрадь · Транскрипция 0.3
 
 [Открыть просмотрщик](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.ru.html#f75r.9) · [Транскрипция · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Методика и данные](https://astra-voynich.burblingblock8.chatgpt.site/q13.ru.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
