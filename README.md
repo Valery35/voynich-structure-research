@@ -26,6 +26,7 @@ ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century m
 | [Words and labels](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#desk573) | What can one word tell us? |
 | [Numbers and measures](https://astra-voynich.burblingblock8.chatgpt.site/report.html#numbers) | Do four strokes mean four units? |
 | [Medicine and bathing](https://astra-voynich.burblingblock8.chatgpt.site/baths.html) | Why direct a jet at someone already in a bath? |
+| [Four physicians and the fifth star](https://astra-voynich.burblingblock8.chatgpt.site/regimen.html) · [GitHub](research/regimen/README.md) | Do the 15 stars on f107v mark successive steps in one course of treatment? |
 | [Calendar and zodiac](https://astra-voynich.burblingblock8.chatgpt.site/report.html#calendar) | Why twelve diagrams but ten months? |
 | [Language and Currier A/B](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.html#language573) | Can we separate language from hand and subject? |
 

@@ -26,6 +26,7 @@
 | [Слова и подписи](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#desk573) | Что можно узнать по одному слову? |
 | [Числа и меры](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#numbers) | Четыре штриха означают четыре единицы? |
 | [Медицина и купальни](https://astra-voynich.burblingblock8.chatgpt.site/baths.ru.html) | Зачем направлять струю на человека в ванне? |
+| [Четыре врача и пятая звезда](https://astra-voynich.burblingblock8.chatgpt.site/regimen.ru.html) · [GitHub](research/regimen/README.ru.md) | Могли ли 15 звёзд на f107v обозначать этапы одного курса лечения? |
 | [Календарь и зодиак](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#calendar) | Почему диаграмм двенадцать, а месяцев десять? |
 | [Язык и Currier A/B](https://astra-voynich.burblingblock8.chatgpt.site/lexicon.ru.html#language573) | Можно ли отделить язык от почерка и темы? |
 
