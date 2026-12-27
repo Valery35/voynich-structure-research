@@ -1,0 +1,53 @@
+ID,Q,pair,hand,source
+P01,1,f1 + f8,H1,https://www.voynich.nu/q01/index.html
+P02,1,f2 + f7,H1,https://www.voynich.nu/q01/index.html
+P03,1,f3 + f6,H1,https://www.voynich.nu/q01/index.html
+P04,1,f4 + f5,H1,https://www.voynich.nu/q01/index.html
+P05,2,f9 + f16,H1,https://www.voynich.nu/q02/index.html
+P06,2,f10 + f15,H1,https://www.voynich.nu/q02/index.html
+P07,2,f11 + f14,H1,https://www.voynich.nu/q02/index.html
+P08,2,f12 + f13,H1,https://www.voynich.nu/q02/index.html
+P09,3,f17 + f24,H1,https://www.voynich.nu/q03/index.html
+P10,3,f18 + f23,H1,https://www.voynich.nu/q03/index.html
+P11,3,f19 + f22,H1,https://www.voynich.nu/q03/index.html
+P12,3,f20 + f21,H1,https://www.voynich.nu/q03/index.html
+P13,4,f25 + f32,H1,https://www.voynich.nu/q04/index.html
+P14,4,f26 + f31,H2,https://www.voynich.nu/q04/index.html
+P15,4,f27 + f30,H1,https://www.voynich.nu/q04/index.html
+P16,4,f28 + f29,H1,https://www.voynich.nu/q04/index.html
+P17,5,f33 + f40,H2,https://www.voynich.nu/q05/index.html
+P18,5,f34 + f39,H2,https://www.voynich.nu/q05/index.html
+P19,5,f35 + f38,H1,https://www.voynich.nu/q05/index.html
+P20,5,f36 + f37,H1,https://www.voynich.nu/q05/index.html
+P21,6,f41 + f48,H5,https://www.voynich.nu/q06/index.html
+P22,6,f42 + f47,H1,https://www.voynich.nu/q06/index.html
+P23,6,f43 + f46,H2,https://www.voynich.nu/q06/index.html
+P24,6,f44 + f45,H1,https://www.voynich.nu/q06/index.html
+P25,7,f49 + f56,H1,https://www.voynich.nu/q07/index.html
+P26,7,f50 + f55,H2,https://www.voynich.nu/q07/index.html
+P27,7,f51 + f54,H1,https://www.voynich.nu/q07/index.html
+P28,7,f52 + f53,H1,https://www.voynich.nu/q07/index.html
+P29,8,f57 + f66,H1 / H5,https://www.voynich.nu/q08/index.html
+P30,8,f58 + f65,H3,https://www.voynich.nu/q08/index.html
+P34,9,f67 + f68,H4,https://www.voynich.nu/q09/index.html
+P35,10,f69 + f70,H4,https://www.voynich.nu/q10/index.html
+P36,11,f71 + f72,H4,https://www.voynich.nu/q11/index.html
+P37,12,f73 + f74,H4,https://www.voynich.nu/q12/index.html
+P38,13,f75 + f84,H2,https://www.voynich.nu/q13/index.html
+P39,13,f76 + f83,H2,https://www.voynich.nu/q13/index.html
+P40,13,f77 + f82,H2,https://www.voynich.nu/q13/index.html
+P41,13,f78 + f81,H2,https://www.voynich.nu/q13/index.html
+P42,13,f79 + f80,H2,https://www.voynich.nu/q13/index.html
+P43,14,f85 + f86,H2 / H4,https://www.voynich.nu/q14/index.html
+P44,15,f87 + f90,H1,https://www.voynich.nu/q15/index.html
+P45,15,f88 + f89,H1,https://www.voynich.nu/q15/index.html
+P47,17,f93 + f96,H1,https://www.voynich.nu/q17/index.html
+P48,17,f94 + f95,H3,https://www.voynich.nu/q17/index.html
+P50,19,f99 + f102,H1,https://www.voynich.nu/q19/index.html
+P51,19,f100 + f101,H1,https://www.voynich.nu/q19/index.html
+P52,20,f103 + f116,H3,https://www.voynich.nu/q20/index.html
+P53,20,f104 + f115,H2 / H3,https://www.voynich.nu/q20/index.html
+P54,20,f105 + f114,H3,https://www.voynich.nu/q20/index.html
+P55,20,f106 + f113,H3,https://www.voynich.nu/q20/index.html
+P56,20,f107 + f112,H3,https://www.voynich.nu/q20/index.html
+P57,20,f108 + f111,H3,https://www.voynich.nu/q20/index.html

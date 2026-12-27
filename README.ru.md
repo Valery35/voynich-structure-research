@@ -2,6 +2,8 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+[Как собирали рукопись Войнича](research/assembly/README.ru.md) · [Все 324 звезды XX тетради](https://astra-voynich.burblingblock8.chatgpt.site/assembly.ru.html)
+
 [Дальше ли тянутся к звезде фигуры рядом с oky?](https://astra-voynich.burblingblock8.chatgpt.site/rings.ru.html) · [Руки и звёзды · CSV + Python](collaboration/rings/README.ru.md) · [Сравнение трёх разметок](collaboration/rings/COMPARISON.md)
 
 ## [Что удалось установить при расшифровке](https://astra-voynich.burblingblock8.chatgpt.site/progress.ru.html)
