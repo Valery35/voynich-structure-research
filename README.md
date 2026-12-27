@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+[P17, P21 and P51 · Plant comparisons and the Oxford dating evidence](research/herbal-sheets/README.md) · [Discussion with Kim Svedberg](https://github.com/Valery35/voynich-structure-research/issues/6)
+
 [How the Voynich manuscript was assembled](research/assembly/README.md) · [All 324 stars in Quire XX](https://astra-voynich.burblingblock8.chatgpt.site/assembly.html)
 
 [Do figures beside oky reach farther?](https://astra-voynich.burblingblock8.chatgpt.site/rings.html) · [Hands and stars · CSV + Python](collaboration/rings/README.md) · [Compare three annotations](collaboration/rings/COMPARISON.en.md)

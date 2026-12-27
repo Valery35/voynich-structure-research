@@ -2,6 +2,8 @@
 
 [EN / RU](README.ru.md) · [ASTRA](https://astra-voynich.burblingblock8.chatgpt.site/assembly.html)
 
+[P17, P21 and P51 · Plant comparisons and the Oxford dating evidence](../herbal-sheets/README.md) · [Discussion with Kim Svedberg](https://github.com/Valery35/voynich-structure-research/issues/6)
+
 On f115r one scribe finished the fourth entry and another began the fifth. The page still has thirteen entries, just like each of the other three pages on the same piece of parchment. What stayed constant when the writer changed?
 
 ## From skin to sheet
