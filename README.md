@@ -32,6 +32,7 @@ ASTRA proposes that the Voynich manuscript is an illustrated fifteenth-century m
 
 | Topic | Question |
 |---|---|
+| [The medical book as professional capital](https://astra-voynich.burblingblock8.chatgpt.site/capital.html) · [GitHub](research/capital/README.md) | How do we know a plant reference leads to the right treatment? |
 | [Parchment and binding](https://astra-voynich.burblingblock8.chatgpt.site/overview.html#binding) | How were the leaves folded? |
 | [Scribes and workshop](https://astra-voynich.burblingblock8.chatgpt.site/report.html#compilation) | Did five scribes share an exemplar? |
 | [Entry structure](https://astra-voynich.burblingblock8.chatgpt.site/entries.html#guide) | Where does an entry begin? |
@@ -212,4 +213,4 @@ python scripts/run.py 42
 
 ---
 
-**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.md) — all seven parts in English and Russian, revised by the author for the second edition. [The 1986 field notebook](stories/seventh-spring.md#part-5) · [The right bank](stories/seventh-spring.md#part-6) · [The seventh spring](stories/seventh-spring.md#part-7).
+**For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [The Lending Library](https://astra-voynich.burblingblock8.chatgpt.site/library.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.md) — all seven parts in English and Russian, revised by the author for the second edition. [The 1986 field notebook](stories/seventh-spring.md#part-5) · [The right bank](stories/seventh-spring.md#part-6) · [The seventh spring](stories/seventh-spring.md#part-7).

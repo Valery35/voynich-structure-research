@@ -68,6 +68,10 @@
 
 [Читать повесть](seventh-spring.ru.md) · [Бельгийское пиво](seventh-spring.ru.md#part-1) · [Повторные измерения](seventh-spring.ru.md#part-2) · [Кратчайшее расстояние](seventh-spring.ru.md#part-3) · [Прага и бочонок за двадцать четыре гульдена](seventh-spring.ru.md#part-4) · [Полевая книжка 1986 года](seventh-spring.ru.md#part-5) · [Правый берег](seventh-spring.ru.md#part-6) · [Седьмой источник](seventh-spring.ru.md#part-7)
 
+## Абонемент
+
+[Читать](library.ru.md) · [PDF · RU + EN](../docs/Apocrypha-Library.pdf)
+
 ## Для наружного применения
 
 Зденка нашла в монастырской книге расходов запись.

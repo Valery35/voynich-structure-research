@@ -32,6 +32,7 @@
 
 | Тема | Вопрос |
 |---|---|
+| [Медицинская книга как профессиональный капитал](https://astra-voynich.burblingblock8.chatgpt.site/capital.ru.html) · [GitHub](research/capital/README.ru.md) | Как проверить, что отсылка у растения ведёт к нужному назначению? |
 | [Пергамент и сборка](https://astra-voynich.burblingblock8.chatgpt.site/overview.ru.html#binding) | Как складывали листы? |
 | [Писцы и мастерская](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html#compilation) | Был ли у пяти писцов общий оригинал? |
 | [Структура записей](https://astra-voynich.burblingblock8.chatgpt.site/entries.ru.html#guide) | Где начинается новая статья? |
@@ -212,4 +213,4 @@ python scripts/run.py 42
 
 ---
 
-**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — вторая авторская редакция. Все семь частей на русском и английском языках. [Полевая книжка 1986 года](stories/seventh-spring.ru.md#part-5) · [Правый берег](stories/seventh-spring.ru.md#part-6) · [Седьмой источник](stories/seventh-spring.ru.md#part-7).
+**Для отдыха** · [Апокрифы](https://astra-voynich.burblingblock8.chatgpt.site/literature.ru.html) · [Абонемент](https://astra-voynich.burblingblock8.chatgpt.site/library.ru.html) · [Все тексты на GitHub](stories/README.ru.md) · [Апокрифы седьмого источника](stories/seventh-spring.ru.md) — вторая авторская редакция. Все семь частей на русском и английском языках. [Полевая книжка 1986 года](stories/seventh-spring.ru.md#part-5) · [Правый берег](stories/seventh-spring.ru.md#part-6) · [Седьмой источник](stories/seventh-spring.ru.md#part-7).
