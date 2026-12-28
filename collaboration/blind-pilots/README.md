@@ -1,5 +1,7 @@
 # ASTRA · two separate masked pilots
 
+**Unblinded · 28 December 2026.** [ASTRA measurements and mapping keys](Results.md) · [Результаты на русском](Results.ru.md). The original protocol below is retained for reference. Record any new ratings separately from the pre-release submissions.
+
 [Download R.html](https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/blind-pilots/R.html) · [Download I.html](https://raw.githubusercontent.com/Valery35/voynich-structure-research/main/collaboration/blind-pilots/I.html)
 
 Save each page locally, open it in a browser and save its CSV before closing. Each HTML embeds the images. For programmatic access the JSON array between `const data=` and `,fields=` holds pairs of card ID and base64 WebP. Use only these cards and the supplied fields. No external lookup. Work independently. Submit only the hash of each completed CSV, method, assistance and prior exposure until all participating readers have frozen their files. Use `sha256sum`, `shasum -a 256` or PowerShell `Get-FileHash`. Report any later reassessment separately. Do not edit the first files. Use only NA for an unscorable observation, never zero or an empty cell. Recognized and unsure cards stay flagged.
