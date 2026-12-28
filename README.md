@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+[What we can read in the Voynich manuscript](research/reading-evidence/README.md) · [Recurring forms · 101 pairs](https://astra-voynich.burblingblock8.chatgpt.site/readings.html)
+
 [Elitropia, 16 herbs and Mancinelli’s catalogue](research/elitropia/README.md) · [Illustrated comparison](https://astra-voynich.burblingblock8.chatgpt.site/elitropia.html)
 
 [P17, P21 and P51 · Plant comparisons and the Oxford dating evidence](research/herbal-sheets/README.md) · [Discussion with Kim Svedberg](https://github.com/Valery35/voynich-structure-research/issues/6)
