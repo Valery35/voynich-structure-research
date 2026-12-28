@@ -1,0 +1,41 @@
+no colours False
+1 Elitropia 5/7 2 f9v,f46v
+2 Urtica 4/4 5 f25r,f30v,f46v,f53r,f95v2
+3 Virga pastoris 4/5 2 f37r,f53r
+4 Chelidonia 3/5 15 f2r,f15r,f32v,f33v,f34r,f35v,f36v,f44v,f48r
+5 Provincia 5/6 2 f10r,f47v
+6 Nepta 3/5 16 f15r,f22r,f29v,f30v,f33v,f37r,f39v,f41v,f45v
+7 Lingua canis 4/6 2 f37r,f96v
+8 Iusquiamus 3/5 10 f2r,f3v,f6r,f10v,f28r,f32v,f34r,f37v,f52v
+9 Lilium 4/5 5 f17r,f27r-a,f37v,f87r,f90v2
+10 Viscus quercinus 5/5 4 f17v,f30v,f45v,f95v2
+11 Centaurea 4/6 7 f9v,f33r,f39v,f43r,f45v,f47v,f53r
+12 Salvia 4/5 5 f10r,f15v,f17v,f22r,f51v
+13 Verbena 3/4 10 f9r,f9v,f15r,f17v,f20r,f22r,f33v,f48r,f51r
+14 Melisophilos 4/6 8 f15r,f33v,f39v,f46v,f50r,f53r,f54r,f95v2
+15 Rosa 5/5 1 f54r
+16 Serpentina 5/6 1 f14r
+adjacent [(7, 8, 'f37r', 'f37v'), (9, 10, 'f17r', 'f17v'), (11, 12, 'f9v', 'f10r')]
+3 2.8117 0.5817709114544273
+no colours True
+1 Elitropia 4/6 7 f9v,f20r,f30v,f46v,f53r,f95v2,f96v
+2 Urtica 4/4 5 f25r,f30v,f46v,f53r,f95v2
+3 Virga pastoris 4/5 2 f37r,f53r
+4 Chelidonia 3/4 15 f2r,f15r,f32v,f33v,f34r,f35v,f36v,f44v,f48r
+5 Provincia 4/5 5 f10r,f33r,f43r,f47v,f53r
+6 Nepta 3/5 16 f15r,f22r,f29v,f30v,f33v,f37r,f39v,f41v,f45v
+7 Lingua canis 4/6 2 f37r,f96v
+8 Iusquiamus 3/5 10 f2r,f3v,f6r,f10v,f28r,f32v,f34r,f37v,f52v
+9 Lilium 4/5 5 f17r,f27r-a,f37v,f87r,f90v2
+10 Viscus quercinus 5/5 4 f17v,f30v,f45v,f95v2
+11 Centaurea 4/6 7 f9v,f33r,f39v,f43r,f45v,f47v,f53r
+12 Salvia 4/5 5 f10r,f15v,f17v,f22r,f51v
+13 Verbena 3/4 10 f9r,f9v,f15r,f17v,f20r,f22r,f33v,f48r,f51r
+14 Melisophilos 3/5 16 f15r,f22r,f29v,f30v,f33v,f37r,f39v,f41v,f45v
+15 Rosa 4/4 1 f54r
+16 Serpentina 5/6 1 f14r
+adjacent [(4, 5, 'f32v', 'f33r'), (5, 6, 'f33r', 'f33v'), (7, 8, 'f37r', 'f37v'), (9, 10, 'f17r', 'f17v'), (11, 12, 'f9v', 'f10r')]
+5 3.24805 0.17024148792560373
+intersection retained 16
+index 1493 3
+index 1493 4

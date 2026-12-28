@@ -2,6 +2,8 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+[Элиотропия, 16 трав и каталог Манджинелли](research/elitropia/README.ru.md) · [Сравнение с иллюстрациями](https://astra-voynich.burblingblock8.chatgpt.site/elitropia.ru.html)
+
 [P17, P21 и P51 · Сравнение растений и датировка оксфордского сборника](research/herbal-sheets/README.ru.md) · [Обсуждение с Кимом Сведбергом](https://github.com/Valery35/voynich-structure-research/issues/6)
 
 [Как собирали рукопись Войнича](research/assembly/README.ru.md) · [Все 324 звезды XX тетради](https://astra-voynich.burblingblock8.chatgpt.site/assembly.ru.html)
