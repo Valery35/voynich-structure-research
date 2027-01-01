@@ -4,6 +4,8 @@
 
 [Направления исследований](https://astra-voynich.burblingblock8.chatgpt.site/directions.ru.html) · [Вода и растения на f78r](https://astra-voynich.burblingblock8.chatgpt.site/directions.ru.html#water) · [English](README.md)
 
+**[Итоги исследования ASTRA](../conclusion/README.ru.md)**
+
 ## С чего начиналось исследование
 
 ### Структура текста

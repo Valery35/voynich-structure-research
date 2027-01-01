@@ -4,6 +4,8 @@ How might this book have worked? We test the medical handbook hypothesis against
 
 [Research directions](https://astra-voynich.burblingblock8.chatgpt.site/directions.html) · [Water and plants on f78r](https://astra-voynich.burblingblock8.chatgpt.site/directions.html#water) · [Русский](README.ru.md)
 
+**[ASTRA research conclusions](../conclusion/README.md)**
+
 ## Foundations
 
 ### Text structure

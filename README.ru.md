@@ -2,6 +2,10 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+## [Итоги исследования ASTRA](research/conclusion/README.ru.md)
+
+[Результаты и контрольные проверки](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.ru.html) · [Что дальше](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.ru.html#next)
+
 **[Направления исследований · 12](research/directions/README.ru.md)** · [Вода и растения на f78r](https://astra-voynich.burblingblock8.chatgpt.site/directions.ru.html#water) · [Обзор на сайте](https://astra-voynich.burblingblock8.chatgpt.site/directions.ru.html)
 
 [Что удалось прочитать в рукописи Войнича](research/reading-evidence/README.ru.md) · [Повторяющиеся формы · 101 пара](https://astra-voynich.burblingblock8.chatgpt.site/readings.ru.html)

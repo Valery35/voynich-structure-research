@@ -1,0 +1,57 @@
+# ASTRA research conclusions
+
+How was the Voynich manuscript made, and how might a reader have used it? We can partly answer the first question. For the second, we still lack a way to move reliably from a drawing to the intended entry.
+
+[Online edition](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html) · [Русский](README.ru.md)
+
+## What stayed the same when scribes changed?
+
+On f115r one scribe finished the fourth entry and another began the fifth. The page carries 13 starred entries, as does each of the other three pages on the same parchment sheet, P53. Two people could have followed a common layout plan.
+
+Under the five-hand model, 49 of 52 surviving complete or partial supports have one assigned main-text hand per support. The exceptions are P29, P43 and P53. This count cannot tell us how many animals, artists or workshops were involved. The radiocarbon interval of 1404–1438 applies to four parchment samples. It does not date the writing or paint.
+
+[Book assembly](https://astra-voynich.burblingblock8.chatgpt.site/assembly.html) · [Sheet register](https://github.com/Valery35/voynich-structure-research/blob/main/research/assembly/sheets.csv) · [Yale scans](https://collections.library.yale.edu/catalog/2002046)
+
+Our review of Quire 13 separates visible strokes from transcription decisions. On f75r.9, the choice between checkhy and sheckhy depends on where a small hook belongs. Both readings should remain available beside the image. A revision can change a search result without establishing a word’s meaning.
+
+[Quire 13](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [Comparing strokes](https://astra-voynich.burblingblock8.chatgpt.site/progress.html)
+
+## Is there an index from plants to entries?
+
+We compared 246 herbal text blocks with 324 entries in Quire 20. Each passage selected its unique closest match in the other set by shared written forms. There were 101 reciprocal choices. With fixed boundaries, 30 pairs held up when tested separately in ZL and IT.
+
+**In 147 of 999 control runs, the count reached or exceeded 101.**
+
+The controls rotated lines within each herbal page while preserving block lengths. The mean was 95.62 pairs, with a plus-one corrected p = 0.148. The count alone gives insufficient evidence of deliberate cross-references. This test addresses one particular matching method.
+
+Only f90v1.7–11 and the fourth entry on f105r.14–16 survived every single-line and single-form omission. Across 101 pairs we checked 888 line omissions and 392 form omissions. This example was selected retrospectively. We have yet to predict the right entry from a new drawing.
+
+[Scans and method](https://astra-voynich.burblingblock8.chatgpt.site/readings.html) · [999 controls](https://github.com/Valery35/voynich-structure-research/blob/main/research/reading-evidence/rotation.tsv) · [Recount the tables](https://github.com/Valery35/voynich-structure-research/blob/main/research/conclusion/check.py)
+
+## What the book may have been for
+
+**Evidence for coordinated production is stronger than evidence for how the book was read.**
+
+One possibility is a handbook for a physician choosing a spa and planning treatment before a journey. Ugolino describes a Florentine merchant discussing a visit to Porretta with several physicians and citing a book he had read. This documents a plausible use for a book. No direct link to MS 408 is known.
+
+A band connects two basins with seven and eight figures on f78r. We compared BTTP’s observation of four cylinders on one branch and one on the other with branch lengths. The bodies occupy about 35% and 38% of those lengths. Available space could explain the different counts. Flow direction, filtration and herbal contents remain unverified.
+
+On f107v adjacent entries share more forms than in shuffled order. The two pages tested yielded no demonstrable common 15-day sequence. Zodiac figures beside oky also showed no consistent advantage in reach. Counts and visual resemblance alone cannot identify a treatment.
+
+[Consultations](https://astra-voynich.burblingblock8.chatgpt.site/regimen.html) · [Seven cylinders](https://astra-voynich.burblingblock8.chatgpt.site/directions.html#water) · [Zodiac](https://astra-voynich.burblingblock8.chatgpt.site/rings.html)
+
+The medical interpretation remains a working hypothesis. Other compilations could also combine plants, calendar diagrams and short entries. We have not established the language of the main text, its writing system, why it looks unusual, its place of production, patron or a particular spa. Italian workshops and court libraries provide historical comparisons. Authorship and intentional secrecy remain open questions.
+
+[Geography](https://astra-voynich.burblingblock8.chatgpt.site/waters.html) · [Physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html) · [Historical parallels](https://astra-voynich.burblingblock8.chatgpt.site/history.html)
+
+## Priorities for a future phase
+
+1. Test the method on known answers. Hide names and numbers in Italian herbals with surviving references. Measure correct links against random choices within sections. If the method misses known links, a negative Voynich result tells us little.
+
+2. Fix the rules in advance and hold out entire bifolia. Compare against controls matched by hand and section. Vary transcription and paragraph boundaries. Without an independent answer key this tests prediction stability, leaving meaning unresolved.
+
+3. Test the workshop hypothesis. Independently record paint transfers, intersecting strokes and drawings crossing folds. Compare those observations with hand assignments and specify which leaf orders they exclude.
+
+4. Compare cylinder shapes without contextual labels. Score rims, dots and outlets against pharmaceutical vessels and unrelated objects of similar shape. For a herbal filter, seek a source describing plants inside a vessel, water passing through them and an outlet to a bath together.
+
+[All 12 research areas](https://astra-voynich.burblingblock8.chatgpt.site/directions.html) · [Folio viewer](https://astra-voynich.burblingblock8.chatgpt.site/leaves.html) · [Issues](https://github.com/Valery35/voynich-structure-research/issues)
