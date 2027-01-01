@@ -1,10 +1,20 @@
 # ASTRA research conclusions
 
-How was the Voynich manuscript made, and how might a reader have used it? We can partly answer the first question. For the second, we still lack a way to move reliably from a drawing to the intended entry.
+How far can a stroke on parchment take us towards the purpose of the book? We separate four questions. Readings can be checked against images, production against the sheets, and textual structure against controls. Historical parallels support further study of the medical hypothesis.
 
 [Online edition](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html) · [Русский](README.ru.md)
 
-## What stayed the same when scribes changed?
+## 1. ASTRA-EVA · Recording uncertain signs
+
+Our first contribution is a reviewable edition of Quire 13. Readers can trace a proposed reading back to the image and recover the original transcription. This remains useful whichever interpretation of the manuscript proves correct.
+
+ASTRA-EVA names our diplomatic transcription work. We retain the EVA alphabet and line identifiers. Of 917 loci in Q13 v0.3, six proposed readings differ from ZL 3b. Machine comparison covered 772 previously outstanding loci with selected visual checks. A full independent manual review remains open.
+
+On f75r.9, the choice between checkhy and sheckhy depends on where a small hook belongs. Both readings should remain available beside the image. A revision can change a search result without establishing a word’s meaning.
+
+[ASTRA-EVA · six readings](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.html) · [Quire 13](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [Comparing strokes](https://astra-voynich.burblingblock8.chatgpt.site/progress.html)
+
+## 2. Book production · What stayed the same when scribes changed?
 
 On f115r one scribe finished the fourth entry and another began the fifth. The page carries 13 starred entries, as does each of the other three pages on the same parchment sheet, P53. Two people could have followed a common layout plan.
 
@@ -12,11 +22,9 @@ Under the five-hand model, 49 of 52 surviving complete or partial supports have 
 
 [Book assembly](https://astra-voynich.burblingblock8.chatgpt.site/assembly.html) · [Sheet register](https://github.com/Valery35/voynich-structure-research/blob/main/research/assembly/sheets.csv) · [Yale scans](https://collections.library.yale.edu/catalog/2002046)
 
-Our review of Quire 13 separates visible strokes from transcription decisions. On f75r.9, the choice between checkhy and sheckhy depends on where a small hook belongs. Both readings should remain available beside the image. A revision can change a search result without establishing a word’s meaning.
+## 3. Structure · Can a plant lead us to an entry?
 
-[Quire 13](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [Comparing strokes](https://astra-voynich.burblingblock8.chatgpt.site/progress.html)
-
-## Is there an index from plants to entries?
+Entry boundaries, paragraph openings and position on the page help explain repetition. We tested a stronger claim. Could shared forms guide a reader between sections?
 
 We compared 246 herbal text blocks with 324 entries in Quire 20. Each passage selected its unique closest match in the other set by shared written forms. There were 101 reciprocal choices. With fixed boundaries, 30 pairs held up when tested separately in ZL and IT.
 
@@ -28,15 +36,15 @@ Only f90v1.7–11 and the fourth entry on f105r.14–16 survived every single-li
 
 [Scans and method](https://astra-voynich.burblingblock8.chatgpt.site/readings.html) · [999 controls](https://github.com/Valery35/voynich-structure-research/blob/main/research/reading-evidence/rotation.tsv) · [Recount the tables](https://github.com/Valery35/voynich-structure-research/blob/main/research/conclusion/check.py)
 
-## What the book may have been for
+On f107v adjacent entries share more forms than in shuffled order. The two pages tested yielded no demonstrable common 15-day sequence. Zodiac figures beside oky also showed no consistent advantage in reach. Counts and visual resemblance alone cannot identify a treatment.
+
+## 4. Medical reconstruction · A working hypothesis
 
 **Evidence for coordinated production is stronger than evidence for how the book was read.**
 
 One possibility is a handbook for a physician choosing a spa and planning treatment before a journey. Ugolino describes a Florentine merchant discussing a visit to Porretta with several physicians and citing a book he had read. This documents a plausible use for a book. No direct link to MS 408 is known.
 
 A band connects two basins with seven and eight figures on f78r. We compared BTTP’s observation of four cylinders on one branch and one on the other with branch lengths. The bodies occupy about 35% and 38% of those lengths. Available space could explain the different counts. Flow direction, filtration and herbal contents remain unverified.
-
-On f107v adjacent entries share more forms than in shuffled order. The two pages tested yielded no demonstrable common 15-day sequence. Zodiac figures beside oky also showed no consistent advantage in reach. Counts and visual resemblance alone cannot identify a treatment.
 
 [Consultations](https://astra-voynich.burblingblock8.chatgpt.site/regimen.html) · [Seven cylinders](https://astra-voynich.burblingblock8.chatgpt.site/directions.html#water) · [Zodiac](https://astra-voynich.burblingblock8.chatgpt.site/rings.html)
 
@@ -45,6 +53,8 @@ The medical interpretation remains a working hypothesis. Other compilations coul
 [Geography](https://astra-voynich.burblingblock8.chatgpt.site/waters.html) · [Physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html) · [Historical parallels](https://astra-voynich.burblingblock8.chatgpt.site/history.html)
 
 ## Priorities for a future phase
+
+The first priority for ASTRA-EVA is an independent reading of the six disputed passages interspersed with controls. Record the stroke and spacing separately before revealing alternatives. Publish disagreements and measure how each revision affects the counts.
 
 1. Test the method on known answers. Hide names and numbers in Italian herbals with surviving references. Measure correct links against random choices within sections. If the method misses known links, a negative Voynich result tells us little.
 

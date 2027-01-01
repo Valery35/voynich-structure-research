@@ -2,6 +2,10 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+## [ASTRA-EVA · Diplomatic transcription](transcriptions/astra-eva/README.md)
+
+Quire 13 · 917 loci · 6 proposed revisions to ZL 3b · [Compare readings](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.html#six) · [TSV](transcriptions/astra-eva/comparisons.tsv)
+
 ## [ASTRA research conclusions](research/conclusion/README.md)
 
 [Findings and controls](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html) · [Next studies](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html#next)
@@ -24,7 +28,7 @@ The main text remains unread. We can identify recurring patterns in paragraph op
 
 [Compare the signs · f40r / f113v](https://astra-voynich.burblingblock8.chatgpt.site/progress.html#ink) · [Study, data and code](collaboration/ink/README.md)
 
-## Quire XIII · Transcription 0.3
+## ASTRA-EVA · Quire 13 data, version 0.3
 
 [Open the viewer](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.html#f75r.9) · [Transcription · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Method and data](https://astra-voynich.burblingblock8.chatgpt.site/q13.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
 

@@ -14,7 +14,7 @@
 
 [Научный отчёт](https://astra-voynich.burblingblock8.chatgpt.site/report.ru.html) · [BTTP и Ципф](https://astra-voynich.burblingblock8.chatgpt.site/bttp.ru.html) · [Логика](https://astra-voynich.burblingblock8.chatgpt.site/logic.ru.html)
 
-### Пять рук и транскрипция EVA
+### [ASTRA-EVA · Дипломатическая транскрипция](../../transcriptions/astra-eva/README.ru.md)
 
 Сопоставляем формы знаков у пяти предполагаемых писцов, проверяем надстрочные штрихи, петли и повторную подводку. На f75r.9 спорный крючок меняет предлагаемое чтение checkhy → sheckhy. В просмотрщике XIII тетради можно сравнить снимок с вариантами записи.
 

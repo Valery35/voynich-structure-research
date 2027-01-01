@@ -2,6 +2,10 @@
 
 **Русский** · [English](README.md) · [Сайт проекта](https://astra-voynich.burblingblock8.chatgpt.site/) · [Главная на русском](https://astra-voynich.burblingblock8.chatgpt.site/ru.html) · Beinecke MS 408 · [Карты и хронология](https://astra-voynich.burblingblock8.chatgpt.site/history.ru.html) · [Путь рукописи и книги врачей](https://astra-voynich.burblingblock8.chatgpt.site/court-books.ru.html)
 
+## [ASTRA-EVA · Дипломатическая транскрипция](transcriptions/astra-eva/README.ru.md)
+
+XIII тетрадь · 917 записей · 6 предложений к чтению ZL 3b · [Сравнить чтения](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.ru.html#six) · [TSV](transcriptions/astra-eva/comparisons.tsv)
+
 ## [Итоги исследования ASTRA](research/conclusion/README.ru.md)
 
 [Результаты и контрольные проверки](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.ru.html) · [Что дальше](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.ru.html#next)
@@ -24,7 +28,7 @@
 
 [Сравнить знаки · f40r / f113v](https://astra-voynich.burblingblock8.chatgpt.site/progress.ru.html#ink) · [Исследование, данные и код](collaboration/ink/README.ru.md)
 
-## XIII тетрадь · Транскрипция 0.3
+## ASTRA-EVA · Данные XIII тетради, версия 0.3
 
 [Открыть просмотрщик](https://astra-voynich.burblingblock8.chatgpt.site/q13-reader.ru.html#f75r.9) · [Транскрипция · TXT](transcriptions/q13-v0.3/ASTRA-Q13-0.3.txt) · [Методика и данные](https://astra-voynich.burblingblock8.chatgpt.site/q13.ru.html) · [TSV](transcriptions/q13-v0.3/data/lines.tsv)
 

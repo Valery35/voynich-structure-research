@@ -14,7 +14,7 @@ We began by asking where one entry ends and another begins. Paragraph openings a
 
 [Report](https://astra-voynich.burblingblock8.chatgpt.site/report.html) · [BTTP and Zipf](https://astra-voynich.burblingblock8.chatgpt.site/bttp.html) · [Logic](https://astra-voynich.burblingblock8.chatgpt.site/logic.html)
 
-### Five hands and EVA transcription
+### [ASTRA-EVA · Diplomatic transcription](../../transcriptions/astra-eva/README.md)
 
 We compare letter shapes across five proposed hands, checking raised strokes, loops and retracing. On f75r.9 a disputed hook motivates the proposed revision checkhy → sheckhy. The Quire 13 reader puts competing readings alongside the image.
 
