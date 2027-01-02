@@ -2,6 +2,31 @@
 
 **English** · [Русский](README.ru.md) · [Project site](https://astra-voynich.burblingblock8.chatgpt.site/) · Beinecke MS 408 · [Maps and chronology](https://astra-voynich.burblingblock8.chatgpt.site/history.html) · [Provenance and physicians’ books](https://astra-voynich.burblingblock8.chatgpt.site/court-books.html)
 
+## [Six revisions in Quire 13](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html)
+
+Six of 917 records in ASTRA 0.3 differ from ZL 3b. We read sh in place of ch in all six. Five local readings follow IT 2a. On f75r.9 both sources read checkhy.
+
+| Locus | ZL 3b | ASTRA 0.3 |
+|---|---|---|
+| [f75r.9](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f76v.19](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f77r.12](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg) | `chedaiin` | `shedaiin` |
+| [f79r.40](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg) | `oltchey` | `oltshey` |
+| [f82v.10](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg) | `qotalchedy` | `qotal.shedy` |
+| [f83v.1](https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg) | `chedy` | `shedy` |
+
+[TSV](https://astra-voynich.burblingblock8.chatgpt.site/eva-six.tsv) · [ASTRA-EVA](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.html)
+
+Five of the 52 sheets in the register make up Quire 13. The same face of the outer bifolium P38 carries f75v and f84r. Ten bands reach heads or headwear on f75v. Seven bands run among the raised arms of twelve figures on f84r.
+
+Petriolo farmed out the collection of shower fees in 1411. A record from San Filippo mentions a shower house in 1425. [Petriolo](https://books.openedition.org/efr/310#ftn134) · [San Filippo](https://books.openedition.org/efr/304#para-7)
+
+We propose a medical reference book for selecting procedures and remedies. The drawings allow comparisons of water delivery. They do not identify a particular spa or establish what the labels mean.
+
+<details>
+<summary>Earlier reports and conclusions</summary>
+
+
 ## [ASTRA-EVA · Diplomatic transcription](transcriptions/astra-eva/README.md)
 
 Quire 13 · 917 loci · 6 proposed revisions to ZL 3b · [Compare readings](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.html#six) · [TSV](transcriptions/astra-eva/comparisons.tsv)
@@ -226,3 +251,6 @@ python scripts/run.py 42
 ---
 
 **For a change of pace** · [Apocrypha](https://astra-voynich.burblingblock8.chatgpt.site/literature.html) · [The Lending Library](https://astra-voynich.burblingblock8.chatgpt.site/library.html) · [All stories on GitHub](stories/README.md) · [Apocrypha of the Seventh Spring](stories/seventh-spring.md) — all seven parts in English and Russian, revised by the author for the second edition. [The 1986 field notebook](stories/seventh-spring.md#part-5) · [The right bank](stories/seventh-spring.md#part-6) · [The seventh spring](stories/seventh-spring.md#part-7).
+
+
+</details>

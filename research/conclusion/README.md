@@ -1,3 +1,31 @@
+# ASTRA · Six revisions in Quire 13
+
+[English](README.md) · [Русский](README.ru.md)
+
+## [Six revisions in Quire 13](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.html)
+
+Six of 917 records in ASTRA 0.3 differ from ZL 3b. We read sh in place of ch in all six. Five local readings follow IT 2a. On f75r.9 both sources read checkhy.
+
+| Locus | ZL 3b | ASTRA 0.3 |
+|---|---|---|
+| [f75r.9](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f76v.19](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f77r.12](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg) | `chedaiin` | `shedaiin` |
+| [f79r.40](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg) | `oltchey` | `oltshey` |
+| [f82v.10](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg) | `qotalchedy` | `qotal.shedy` |
+| [f83v.1](https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg) | `chedy` | `shedy` |
+
+[TSV](https://astra-voynich.burblingblock8.chatgpt.site/eva-six.tsv) · [ASTRA-EVA](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.html)
+
+Five of the 52 sheets in the register make up Quire 13. The same face of the outer bifolium P38 carries f75v and f84r. Ten bands reach heads or headwear on f75v. Seven bands run among the raised arms of twelve figures on f84r.
+
+Petriolo farmed out the collection of shower fees in 1411. A record from San Filippo mentions a shower house in 1425. [Petriolo](https://books.openedition.org/efr/310#ftn134) · [San Filippo](https://books.openedition.org/efr/304#para-7)
+
+We propose a medical reference book for selecting procedures and remedies. The drawings allow comparisons of water delivery. They do not identify a particular spa or establish what the labels mean.
+
+<details>
+<summary>Earlier reports and conclusions</summary>
+
 # ASTRA research conclusions
 
 How far can a stroke on parchment take us towards the purpose of the book? We separate four questions. Readings can be checked against images, production against the sheets, and textual structure against controls. Historical parallels support further study of the medical hypothesis.
@@ -65,3 +93,6 @@ The first priority for ASTRA-EVA is an independent reading of the six disputed p
 4. Compare cylinder shapes without contextual labels. Score rims, dots and outlets against pharmaceutical vessels and unrelated objects of similar shape. For a herbal filter, seek a source describing plants inside a vessel, water passing through them and an outlet to a bath together.
 
 [All 12 research areas](https://astra-voynich.burblingblock8.chatgpt.site/directions.html) · [Folio viewer](https://astra-voynich.burblingblock8.chatgpt.site/leaves.html) · [Issues](https://github.com/Valery35/voynich-structure-research/issues)
+
+
+</details>

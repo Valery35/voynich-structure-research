@@ -1,3 +1,31 @@
+# ASTRA · Шесть правок в XIII тетради
+
+[English](README.md) · [Русский](README.ru.md)
+
+## [Шесть правок в XIII тетради](https://astra-voynich.burblingblock8.chatgpt.site/conclusion.ru.html)
+
+Из 917 записей в ASTRA 0.3 шесть отличаются от ZL 3b. Во всех шести мы прочли sh вместо ch. В пяти местах это чтение есть у IT 2a. На f75r.9 обе исходные транскрипции дают checkhy.
+
+| Строка | ZL 3b | ASTRA 0.3 |
+|---|---|---|
+| [f75r.9](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f76v.19](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg) | `checkhy` | `sheckhy` |
+| [f77r.12](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg) | `chedaiin` | `shedaiin` |
+| [f79r.40](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg) | `oltchey` | `oltshey` |
+| [f82v.10](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg) | `qotalchedy` | `qotal.shedy` |
+| [f83v.1](https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg) | `chedy` | `shedy` |
+
+[TSV](https://astra-voynich.burblingblock8.chatgpt.site/eva-six.tsv) · [ASTRA-EVA](https://astra-voynich.burblingblock8.chatgpt.site/astra-eva.ru.html)
+
+Из 52 заготовок в реестре пять составляют XIII тетрадь. На одной стороне внешнего бифолия P38 находятся f75v и f84r. На f75v десять полос доходят до голов или головных уборов. На f84r семь полос проходят среди поднятых рук двенадцати фигур.
+
+В Петриоло в 1411 году сбор за души отдали на откуп. В Сан-Филиппо дом душей упоминается в 1425 году. [Petriolo](https://books.openedition.org/efr/310#ftn134) · [San Filippo](https://books.openedition.org/efr/304#para-7)
+
+Рабочая гипотеза — врачебный справочник для выбора процедур и средств. Изображения позволяют сравнивать способы подачи воды. Они не устанавливают конкретную лечебницу или смысл подписей.
+
+<details>
+<summary>Архив обзоров и прежних выводов</summary>
+
 # Итоги исследования ASTRA
 
 Как перейти от штриха на пергаменте к гипотезе о назначении книги? Мы разделили четыре вопроса. Чтения можно сверить со снимками, распределение работы — с устройством листов, структуру — с контрольными опытами. Для медицинской версии пока есть исторические параллели.
@@ -65,3 +93,6 @@ ASTRA-EVA — название нашего направления диплом�
 4. Проверить цилиндры вслепую по форме. Сравнить ободы, точки и выходы с аптекарскими сосудами и нерелевантными предметами сходной формы. Для версии травяного фильтра искать документ, где одновременно описаны растения внутри сосуда, прохождение воды через них и выпуск в купальню.
 
 [Все 12 направлений](https://astra-voynich.burblingblock8.chatgpt.site/directions.ru.html) · [Просмотрщик](https://astra-voynich.burblingblock8.chatgpt.site/leaves.ru.html) · [Обсуждения](https://github.com/Valery35/voynich-structure-research/issues)
+
+
+</details>
